@@ -1,7 +1,7 @@
 /* 由 scripts/sync_gh.py 自动生成，请勿手工编辑 */
 window.GHDATA = {
   "user": "chuYL666",
-  "updatedAt": "2026-11-29 18:42",
+  "updatedAt": "2026-11-29 19:01",
   "excluded": [
     "Mihome-PC",
     "OES-NPU"
@@ -9,7 +9,7 @@ window.GHDATA = {
   "stats": {
     "repos": 4,
     "files": 8,
-    "mirrored": 3
+    "mirrored": 0
   },
   "repos": [
     {
@@ -28,7 +28,7 @@ window.GHDATA = {
       "stars": 0,
       "url": "https://github.com/chuYL666/iDuanJu",
       "files": 2,
-      "mirrored": 2,
+      "mirrored": 0,
       "featured": [
         {
           "line": "Android",
@@ -41,10 +41,10 @@ window.GHDATA = {
               "size": 62775189,
               "kind": "安卓安装包",
               "url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.6.47-android/iDuanJu-1.6.47-android.apk",
-              "mirror": "gh/iDuanJu-1.6.47-android.apk",
-              "mirrorSize": 62775189,
-              "sha256": "52aad0b096c21742e6210383bfa41dd10bbd7cb66453cbca9444ff9e7435c10a",
-              "hits": 776
+              "mirror": "",
+              "mirrorSize": 0,
+              "sha256": "",
+              "hits": 786
             }
           ]
         },
@@ -59,10 +59,10 @@ window.GHDATA = {
               "size": 57771555,
               "kind": "iOS 安装包",
               "url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.6b47/STV-1.6b47-unsigned.ipa",
-              "mirror": "gh/STV-1.6b47-unsigned.ipa",
-              "mirrorSize": 57771555,
-              "sha256": "7c3ea7991fa1cb173d373b2de2bd07cc15751a6c2a759236a5d89c016f1617eb",
-              "hits": 161
+              "mirror": "",
+              "mirrorSize": 0,
+              "sha256": "",
+              "hits": 163
             }
           ]
         }
@@ -80,10 +80,10 @@ window.GHDATA = {
               "size": 62775189,
               "kind": "安卓安装包",
               "url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.6.47-android/iDuanJu-1.6.47-android.apk",
-              "mirror": "gh/iDuanJu-1.6.47-android.apk",
-              "mirrorSize": 62775189,
-              "sha256": "52aad0b096c21742e6210383bfa41dd10bbd7cb66453cbca9444ff9e7435c10a",
-              "hits": 776
+              "mirror": "",
+              "mirrorSize": 0,
+              "sha256": "",
+              "hits": 786
             }
           ]
         },
@@ -99,10 +99,10 @@ window.GHDATA = {
               "size": 57771555,
               "kind": "iOS 安装包",
               "url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.6b47/STV-1.6b47-unsigned.ipa",
-              "mirror": "gh/STV-1.6b47-unsigned.ipa",
-              "mirrorSize": 57771555,
-              "sha256": "7c3ea7991fa1cb173d373b2de2bd07cc15751a6c2a759236a5d89c016f1617eb",
-              "hits": 161
+              "mirror": "",
+              "mirrorSize": 0,
+              "sha256": "",
+              "hits": 163
             }
           ]
         },
@@ -313,7 +313,7 @@ window.GHDATA = {
       "stars": 1,
       "url": "https://github.com/chuYL666/mijia-win",
       "files": 1,
-      "mirrored": 1,
+      "mirrored": 0,
       "featured": [
         {
           "line": "通用",
@@ -326,9 +326,9 @@ window.GHDATA = {
               "size": 40278400,
               "kind": "压缩包",
               "url": "https://github.com/chuYL666/mijia-win/releases/download/v0.1.0/mijia-desktop-0.1.0-portable.zip",
-              "mirror": "gh/mijia-desktop-0.1.0-portable.zip",
-              "mirrorSize": 40277609,
-              "sha256": "4b0c89dc118a464d7132b3a320456d3c8f68b393c2e77cb8cbd8c3025993c919",
+              "mirror": "",
+              "mirrorSize": 0,
+              "sha256": "",
               "hits": 0
             }
           ]
@@ -347,9 +347,9 @@ window.GHDATA = {
               "size": 40278400,
               "kind": "压缩包",
               "url": "https://github.com/chuYL666/mijia-win/releases/download/v0.1.0/mijia-desktop-0.1.0-portable.zip",
-              "mirror": "gh/mijia-desktop-0.1.0-portable.zip",
-              "mirrorSize": 40277609,
-              "sha256": "4b0c89dc118a464d7132b3a320456d3c8f68b393c2e77cb8cbd8c3025993c919",
+              "mirror": "",
+              "mirrorSize": 0,
+              "sha256": "",
               "hits": 0
             }
           ]
@@ -397,7 +397,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 924
+              "hits": 925
             }
           ]
         }
@@ -428,7 +428,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 924
+              "hits": 925
             }
           ]
         }
@@ -466,7 +466,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 694
+              "hits": 720
             },
             {
               "file": "hongguo-v1.2.34-windows-amd64.exe",
@@ -476,7 +476,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 1835
+              "hits": 1907
             },
             {
               "file": "hongguo-v1.2.34-windows-amd64.zip",
@@ -486,7 +486,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 4880
+              "hits": 5084
             }
           ]
         }
@@ -507,7 +507,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 694
+              "hits": 720
             },
             {
               "file": "hongguo-v1.2.34-windows-amd64.exe",
@@ -517,7 +517,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 1835
+              "hits": 1907
             },
             {
               "file": "hongguo-v1.2.34-windows-amd64.zip",
@@ -527,7 +527,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 4880
+              "hits": 5084
             }
           ]
         },
@@ -575,7 +575,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 2615
+              "hits": 2616
             },
             {
               "file": "hongguo-v1.2.33-windows-amd64.exe",
@@ -585,7 +585,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 5724
+              "hits": 5727
             },
             {
               "file": "hongguo-v1.2.33-windows-amd64.zip",
@@ -595,7 +595,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 18709
+              "hits": 18776
             }
           ]
         },
@@ -614,7 +614,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 4889
+              "hits": 4891
             },
             {
               "file": "hongguo-v1.2.32-windows-amd64.exe",
@@ -634,7 +634,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 35899
+              "hits": 35928
             }
           ]
         },
@@ -731,7 +731,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 4095
+              "hits": 4096
             },
             {
               "file": "hongguo-v1.2.29-macos-universal.zip",
@@ -761,7 +761,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 42899
+              "hits": 42900
             }
           ]
         },
@@ -819,7 +819,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 829
+              "hits": 831
             },
             {
               "file": "hevc_x64.appx",
@@ -868,7 +868,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 63397
+              "hits": 63400
             }
           ]
         },
