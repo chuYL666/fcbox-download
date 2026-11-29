@@ -37,6 +37,9 @@ TITLES = {
     'AVBox': 'AVBox（TVBox 改版）',
     'hongguo-player': '红果短剧电脑版',
     'iDuanJu': 'i短剧',
+    'novel-sound': '什锦铺',
+    'aerial-tv': 'Aerial TV 桌面',
+    'gkd': 'GKD 跳广告',
     'fcbox-download': '丰巢软件下载站',
     'fujun309.github.io': '个人主页',
     'Mihome-PC': 'MijiaDesk 定制版',
@@ -49,6 +52,9 @@ PLATFORMS = {
     'AVBox': ['Android TV'],
     'hongguo-player': ['Windows', 'macOS'],
     'iDuanJu': ['iOS', 'Android'],
+    'novel-sound': ['Android', 'Windows', 'macOS'],
+    'aerial-tv': ['Android TV'],
+    'gkd': ['Android', 'Windows'],
     'fcbox-download': ['Web'],
     'fujun309.github.io': ['Web'],
     'Mihome-PC': ['Windows'],
@@ -58,21 +64,36 @@ PLATFORMS = {
 # 仓库级备注（卡片副标题下方的一行灰字）
 NOTES = {
     'iDuanJu': 'iOS / Android 双端，安装包由原作者发布',
+    'novel-sound': '小说 / 短剧 / 漫剧 / 听书 / 漫画聚合，三端安装包由原作者发布',
+    'aerial-tv': '电视桌面，分完整版 / 守护版 / 老电视精简版',
+    'gkd': '安卓自动跳过开屏广告，附 Windows 版',
 }
 
-# 不算「软件包」的附件：校验清单、说明文件之类
-SKIP_ASSET_EXT = ('.txt', '.sha256', '.sha1', '.md5', '.sig', '.asc', '.md', '.json')
+# 只认这些后缀的附件当软件包：校验清单（SHA256SUMS 这种没后缀的）、说明文件、
+# 构建产物一律不上站，免得卡片里混进用户根本装不了的东西
+PKG_EXT = (
+    '.zip', '.7z', '.rar', '.tar.gz', '.tgz',
+    '.exe', '.msi', '.dmg', '.pkg', '.appimage',
+    '.apk', '.ipa', '.fpk', '.deb', '.rpm', '.iso', '.img', '.bin',
+)
+
+# 构建产物、符号表之类，用户装了也没用（gkd 的 *.outputs.zip 就是）
+SKIP_ASSET_PART = ('.outputs.', 'outputs.zip', 'symbols', '-dsym')
 
 EXT_KIND = [
     ('.zip', '压缩包'), ('.7z', '压缩包'), ('.rar', '压缩包'),
     ('.exe', '安装程序'), ('.msi', '安装程序'), ('.dmg', '磁盘映像'),
     ('.apk', '安卓安装包'), ('.ipa', 'iOS 安装包'),
-    ('.fpk', '飞牛应用包'), ('.pkg', '安装包'), ('.sha256', '校验文件'),
+    ('.fpk', '飞牛应用包'), ('.pkg', '安装包'), ('.appimage', 'AppImage'),
+    ('.deb', 'deb 包'), ('.rpm', 'rpm 包'), ('.iso', '镜像'), ('.img', '镜像'),
 ]
 
 
 def is_pkg(name):
-    return not name.lower().endswith(SKIP_ASSET_EXT)
+    low = name.lower()
+    if not low.endswith(PKG_EXT):
+        return False
+    return not any(p in low for p in SKIP_ASSET_PART)
 
 
 def line_of(rel):
@@ -206,6 +227,7 @@ def main():
                 'date': (rel.get('published_at') or '')[:10],
                 'body': (rel.get('body') or '').strip().split('\n')[0][:90],
                 'url': rel['html_url'],
+                'pre': bool(rel.get('prerelease')),
                 'assets': assets,
             })
 
@@ -215,21 +237,25 @@ def main():
 
         releases.sort(key=lambda x: x['date'], reverse=True)
 
-        # 每个平台线只保留最新一次发布（安卓 / iOS 各一条）
+        # 每个平台线只保留最新一次发布（安卓 / iOS 各一条）；
+        # 先挑正式版，正式版没有该平台时才退到预发布（滚动 preview 之类）
         featured = []
         seen_lines = set()
-        for rel in releases:
-            ln = line_of(rel)
-            if ln in seen_lines:
-                continue
-            seen_lines.add(ln)
-            featured.append({
-                'line': ln,
-                'tag': rel['tag'],
-                'date': rel['date'],
-                'url': rel['url'],
-                'assets': rel['assets'],
-            })
+        for want_pre in (False, True):
+            for rel in releases:
+                if rel['pre'] != want_pre:
+                    continue
+                ln = line_of(rel)
+                if ln in seen_lines:
+                    continue
+                seen_lines.add(ln)
+                featured.append({
+                    'line': ln,
+                    'tag': rel['tag'],
+                    'date': rel['date'],
+                    'url': rel['url'],
+                    'assets': rel['assets'],
+                })
 
         files = sum(len(x['assets']) for x in featured)
         mirrored = sum(1 for x in featured for a in x['assets'] if a['mirror'])

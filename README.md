@@ -34,6 +34,11 @@ assets/cloud.js       云服务接入层（下载计数 / 问题反馈，SDK 惰
 - **fork 的仓库**：自己没发版时，脚本自动改用原作者仓库（`source` / `parent`）的 Release，
   卡片上标「原作者发布」，按钮直接指向对方的安装包。
 - **同仓库多平台发版**：安卓 / iOS 各发一条 release 的，每个平台只取最新那条展示。
+- **预发布不顶掉正式版**：优先挑非 prerelease 的发布；某个平台只有 pre-release（滚动 preview 之类）时才用它。
+- **只认安装包后缀**：`.apk/.ipa/.zip/.exe/.msi/.dmg/.pkg/.fpk/...` 之外的附件（`SHA256SUMS`、
+  `VALIDATION.md`、`*.outputs.zip` 这类构建产物）不会进卡片。
+- **板块默认折叠**：进入页面时「GitHub 软件」只显示标题行与统计，点标题（或页签 `#gh`）才展开；
+  刷新后回到折叠态。
 - **要在站内镜像某个包**：把文件按 Release 资产的原名放进 `gh/`，再跑一次 sync_gh.py + stamp.py 发版。
   单文件别超过 100MB（GitHub 单文件硬上限），仓库总量也别把 Pages 的 1GB 撑爆。
 - **不想上站的仓库**：写进 `scripts/sync_gh.py` 顶部的 `EXCLUDED` 列表（当前是 `Mihome-PC`、`OES-NPU`），
