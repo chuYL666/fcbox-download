@@ -58,7 +58,8 @@
   var state = {
     scene: 'all',
     q: '',
-    chipsOpen: false            // 场景筛选默认收起，点「全部场景」展开
+    chipsOpen: false,          // 场景筛选默认收起，点「全部场景」展开
+    ghOpen: false              // GitHub 软件默认折叠，点标题展开
   };
 
   var els = {
@@ -84,7 +85,9 @@
     heroMeta: document.getElementById('heroMeta'),
     gh: document.getElementById('gh'),
     ghGrid: document.getElementById('ghGrid'),
-    ghStat: document.getElementById('ghStat')
+    ghStat: document.getElementById('ghStat'),
+    ghHead: document.getElementById('ghHead'),
+    ghToggle: document.getElementById('ghToggle')
   };
 
   /* ------------------------------------------------------------ helpers */
@@ -489,12 +492,20 @@
     '</article>';
   }
 
+  /* GitHub 板块默认折叠：标题行可点，展开状态只记在内存里，刷新即回到折叠 */
+  function applyGhOpen() {
+    if (!els.gh) return;
+    els.gh.classList.toggle('is-collapsed', !state.ghOpen);
+    if (els.ghToggle) els.ghToggle.setAttribute('aria-expanded', String(state.ghOpen));
+  }
+
   function renderGh() {
     if (!els.gh) return;
     var show = !!(GH && GH.repos && GH.repos.length) &&
       (state.scene === 'all' || state.scene === 'gh');
     els.gh.hidden = !show;
     if (!show) return;
+    applyGhOpen();
 
     var q = state.q.trim().toLowerCase();
     var apps = GH.repos.filter(function (r) { return ghMatch(r, q); });
@@ -767,6 +778,8 @@
     if (btn.dataset.gh) {
       /* 再点一次「GitHub 软件」退回全部，避免卡在单一板块里 */
       state.scene = (state.scene === 'gh') ? 'all' : 'gh';
+      /* 主动筛到 GH 就展开，回到全部就收回折叠，页面不留一大片卡片 */
+      state.ghOpen = state.scene === 'gh';
     } else {
       state.scene = btn.dataset.scene;
     }
@@ -785,6 +798,14 @@
       window.scrollTo({ top: y, behavior: 'smooth' });
     }
   });
+
+  if (els.ghHead) {
+    els.ghHead.addEventListener('click', function (e) {
+      if (e.target.closest('.gh-user')) return;   // @chuYL666 是外链，别抢它的点击
+      state.ghOpen = !state.ghOpen;
+      applyGhOpen();
+    });
+  }
 
   if (els.ghGrid) {
     els.ghGrid.addEventListener('click', function (e) {
@@ -884,6 +905,7 @@
     if (h === 'gh' && GH) {
       state.scene = 'gh';
       state.chipsOpen = true;
+      state.ghOpen = true;      // 链接直接指向 GitHub 软件，默认给展开
       return;
     }
     if (h && sceneMap[h]) {
