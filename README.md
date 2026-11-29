@@ -8,15 +8,33 @@
 index.html            页面入口
 build.json            构建号（页面比对它判断是否被缓存了旧副本）
 data.js               构建产物：页面运行时读取的数据
+gh.js                 构建产物：GitHub 软件板块数据（window.GHDATA）
+gh/                   站内镜像的安装包（文件名与 Release 资产名一致）
 data/snapshot.json    数据快照（含下载链接、版本、适配机型）
 data/raw_gui.json     源数据原始记录
+data/gh.json          GitHub 板块数据快照（JSON 备份，便于 diff）
 scripts/sync_data.py  从源文档同步数据并生成 data.js
+scripts/sync_gh.py    从 GitHub API 同步仓库 / Release 并生成 gh.js
 scripts/stamp.py      发版前刷新 build.json 与 index.html 的 ?v= 号
 assets/styles.css     样式
 assets/app.js         交互逻辑（场景筛选、搜索、分组折叠、计数展示、反馈弹窗）
 assets/auth.js        资产烧录授权（HMAC-SHA1 动态密码，纯本地计算）
 assets/cloud.js       云服务接入层（下载计数 / 问题反馈，SDK 惰性加载）
 ```
+
+## GitHub 软件板块
+
+首页「配套工具」下方是「GitHub 软件」，把账号 `chuYL666` 下各仓库的安装包集中列出，
+筛选区最后多一个「个人作品 → GitHub 软件」页签（也可直接开 `index.html#gh`）。
+
+- 数据由 `python scripts/sync_gh.py` 生成：拉 GitHub API 的仓库 + Release，
+  识别 `gh/` 目录里有没有同名文件，有就标「本站镜像」并算 sha256，没有就只给 GitHub 直链。
+- **要在站内镜像某个包**：把文件按 Release 资产的原名放进 `gh/`，再跑一次 sync_gh.py + stamp.py 发版。
+  单文件别超过 100MB（GitHub 单文件硬上限），仓库总量也别把 Pages 的 1GB 撑爆。
+- **不想上站的仓库**：写进 `scripts/sync_gh.py` 顶部的 `EXCLUDED` 列表（当前是 `Mihome-PC`、`OES-NPU`），
+  它们不会出现在页面上，也不会被镜像。
+- 展示名 / 平台 / 备注在脚本的 `TITLES`、`PLATFORMS`、`NOTES` 三张表里改，别直接改 gh.js。
+
 
 ## 本地预览
 
