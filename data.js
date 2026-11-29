@@ -713,6 +713,6 @@ window.FCBOXDATA = {
     "scenarios": 10,
     "packages": 76
   },
-  "updatedAt": "2026-11-28 09:14",
+  "updatedAt": "2026-11-29 09:16",
   "digest": "bb35b8663138"
 };
