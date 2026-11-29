@@ -678,12 +678,21 @@ button { font-family: inherit; cursor: pointer; }
 .gh-user:hover { border-color: #cbd6e6; color: var(--brand); }
 
 .gh-grid {
+  /* 只当容器：卡片按「安装包个数」分组，每组自己是一层网格，
+     这样同一行里的卡片高度一致，不会出现 1 个包陪 5 个包那种参差 */
+  display: block;
+}
+.gh-rowset {
   display: grid;
-  /* 与柜机清单同一套列宽/间距：卡片大小、左右边界都能对得上 */
-  grid-template-columns: repeat(auto-fill, minmax(430px, 1fr));
+  /* auto-fit + 340 起步：一组里有几张卡就铺几列，行里不留空格
+     （3 张就三列各 ~380，2 张就两列各 ~580，跟柜机卡片同一档大小） */
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
   gap: 18px;
   align-items: start;
 }
+.gh-rowset + .gh-rowset { margin-top: 18px; }
+/* 整组只有一张卡时别拉成通栏横幅，保持和两列时一样的宽度 */
+.gh-rowset[data-count="1"] { max-width: 580px; }
 .gh-card {
   position: relative;
   background: var(--soft, var(--card));
@@ -924,7 +933,9 @@ body.gh-only .extras { display: none; }
   .gh-head .gh-user { order: 2; margin-left: auto; }
   .gh-head p { order: 3; flex: 0 0 auto; }
   .gh-head .gh-more { order: 4; }
-  .gh-grid { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .gh-grid { display: block; }
+  .gh-rowset { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .gh-rowset + .gh-rowset { margin-top: 12px; }
   .gh-card { border-radius: 14px; }
   .gh-card .card-head { padding: 14px 14px 12px; gap: 10px; }
   .gh-card .card-icon { width: 36px; height: 36px; border-radius: 10px; }
