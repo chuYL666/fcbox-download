@@ -48,7 +48,7 @@ PLATFORMS = {
     '-TV': ['Android TV'],
     'AVBox': ['Android TV'],
     'hongguo-player': ['Windows', 'macOS'],
-    'iDuanJu': ['iOS'],
+    'iDuanJu': ['iOS', 'Android'],
     'fcbox-download': ['Web'],
     'fujun309.github.io': ['Web'],
     'Mihome-PC': ['Windows'],
@@ -57,13 +57,11 @@ PLATFORMS = {
 
 # 仓库级备注（卡片副标题下方的一行灰字）
 NOTES = {
-    '-TV': '只提供源码与技术记录，作者未发布安装包',
-    'AVBox': '源码仓库，未发布安装包',
-    'hongguo-player': '源码仓库，安装包走作者自己的分发渠道',
-    'iDuanJu': 'iOS 工程，未发布 IPA',
-    'fcbox-download': '就是本站的源码仓库',
-    'fujun309.github.io': 'GitHub Pages 静态站，不是软件',
+    'iDuanJu': 'iOS / Android 双端，安装包由原作者发布',
 }
+
+# 不算「软件包」的附件：校验清单、说明文件之类
+SKIP_ASSET_EXT = ('.txt', '.sha256', '.sha1', '.md5', '.sig', '.asc', '.md', '.json')
 
 EXT_KIND = [
     ('.zip', '压缩包'), ('.7z', '压缩包'), ('.rar', '压缩包'),
@@ -71,6 +69,23 @@ EXT_KIND = [
     ('.apk', '安卓安装包'), ('.ipa', 'iOS 安装包'),
     ('.fpk', '飞牛应用包'), ('.pkg', '安装包'), ('.sha256', '校验文件'),
 ]
+
+
+def is_pkg(name):
+    return not name.lower().endswith(SKIP_ASSET_EXT)
+
+
+def line_of(rel):
+    """把一次发布归到某个平台线上：Android / iOS / 通用。
+
+    同一个仓库常常安卓、iOS 各发一条 release，只取每个平台最新那条做卡片。
+    """
+    s = ((rel.get('tag') or '') + ' ' + (rel.get('name') or '')).lower()
+    if 'android' in s or 'apk' in s:
+        return 'Android'
+    if 'ios' in s or 'ipa' in s:
+        return 'iOS'
+    return '通用'
 
 
 def token():
@@ -142,10 +157,36 @@ def main():
             continue
         rels_raw = api('https://api.github.com/repos/%s/%s/releases?per_page=20'
                        % (USER, name), tok)
+
+        # fork 没自己发版 → 直接用原作者仓库的 Release（安装包挂在原作者那边）
+        upstream = ''
+        if not any(rel.get('assets') for rel in rels_raw):
+            src = r.get('source') or r.get('parent') or {}
+            up = src.get('full_name') or ''
+            if not up and r.get('fork'):
+                # 列表接口不返回 source/parent，fork 要单独查一次详情
+                try:
+                    det = api('https://api.github.com/repos/%s/%s' % (USER, name), tok)
+                    src = det.get('source') or det.get('parent') or {}
+                    up = src.get('full_name') or ''
+                except Exception:
+                    up = ''
+            if up and up != '%s/%s' % (USER, name):
+                try:
+                    up_rels = api('https://api.github.com/repos/%s/releases?per_page=20'
+                                  % up, tok)
+                except Exception:
+                    up_rels = []
+                if any(rel.get('assets') for rel in up_rels):
+                    rels_raw = up_rels
+                    upstream = up
+
         releases = []
         for rel in rels_raw:
             assets = []
             for a in rel.get('assets', []):
+                if not is_pkg(a['name']):
+                    continue
                 m = mirror.get(a['name'])
                 assets.append({
                     'file': a['name'],
@@ -172,12 +213,31 @@ def main():
         if not releases:
             continue
 
-        files = sum(len(x['assets']) for x in releases)
-        mirrored = sum(1 for x in releases for a in x['assets'] if a['mirror'])
+        releases.sort(key=lambda x: x['date'], reverse=True)
+
+        # 每个平台线只保留最新一次发布（安卓 / iOS 各一条）
+        featured = []
+        seen_lines = set()
+        for rel in releases:
+            ln = line_of(rel)
+            if ln in seen_lines:
+                continue
+            seen_lines.add(ln)
+            featured.append({
+                'line': ln,
+                'tag': rel['tag'],
+                'date': rel['date'],
+                'url': rel['url'],
+                'assets': rel['assets'],
+            })
+
+        files = sum(len(x['assets']) for x in featured)
+        mirrored = sum(1 for x in featured for a in x['assets'] if a['mirror'])
         items.append({
             'id': name,
             'title': TITLES.get(name, name),
             'repo': '%s/%s' % (USER, name),
+            'upstream': upstream,
             'desc': r.get('description') or '',
             'note': NOTES.get(name, ''),
             'lang': r.get('language') or '',
@@ -187,6 +247,7 @@ def main():
             'url': r['html_url'],
             'files': files,
             'mirrored': mirrored,
+            'featured': featured,
             'releases': releases,
         })
 
