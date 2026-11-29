@@ -499,6 +499,22 @@
     if (els.ghToggle) els.ghToggle.setAttribute('aria-expanded', String(state.ghOpen));
   }
 
+  /* 按「几个安装包」分组：同一个数量的卡片才并排，行高天然对齐
+     （1 个包 / 2 个包 / 3 个包各自一层网格，以后新增仓库也照这个规则排） */
+  function ghRowSets(apps) {
+    var by = {};
+    var order = [];
+    apps.forEach(function (r) {
+      var n = r.files || (r.featured || []).reduce(function (s, f) {
+        return s + (f.assets || []).length;
+      }, 0);
+      if (!by[n]) { by[n] = []; order.push(n); }
+      by[n].push(r);
+    });
+    order.sort(function (a, b) { return a - b; });
+    return order.map(function (n) { return { n: n, items: by[n] }; });
+  }
+
   function renderGh() {
     if (!els.gh) return;
     var show = !!(GH && GH.repos && GH.repos.length) &&
@@ -517,8 +533,13 @@
         (mirrored ? '（' + mirrored + ' 个本站镜像）' : '');
     }
 
-    els.ghGrid.innerHTML = apps.map(ghCard).join('') ||
-      '<div class="empty-state"><b>没有匹配的 GitHub 软件</b>换个关键词，或点「全部场景」再试。</div>';
+    var sets = ghRowSets(apps);
+    els.ghGrid.innerHTML = sets.length
+      ? sets.map(function (s) {
+        return '<div class="gh-rowset" data-n="' + s.n + '" data-count="' + s.items.length + '">' +
+          s.items.map(ghCard).join('') + '</div>';
+      }).join('')
+      : '<div class="empty-state"><b>没有匹配的 GitHub 软件</b>换个关键词，或点「全部场景」再试。</div>';
   }
 
   /* ----------------------------------------------------------- scene note */
