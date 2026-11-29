@@ -661,7 +661,8 @@ button { font-family: inherit; cursor: pointer; }
 
 .gh-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  /* auto-fit：只剩一张卡时让它占满整行，避免文件名被挤到截断 */
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
   gap: 14px;
 }
 .gh-card {
@@ -710,63 +711,6 @@ button { font-family: inherit; cursor: pointer; }
 .gh-sub b { font-weight: 600; }
 .gh-sub .gh-ok { color: #0b8f4d; }
 .gh-sub .gh-ext { color: var(--muted); }
-
-.gh-src {
-  margin-top: 14px;
-  border: 1px dashed var(--line);
-  border-radius: 14px;
-  background: #fbfcfe;
-  overflow: hidden;
-}
-.gh-src-head {
-  padding: 11px 16px 3px;
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: .2px;
-  color: var(--muted);
-}
-.gh-src-row {
-  display: flex; align-items: center; gap: 12px;
-  padding: 9px 16px;
-  border-top: 1px solid var(--line-2);
-}
-#ghSrcList > .gh-src-row:first-child { border-top: 0; }
-.gh-src-main { flex: 1; min-width: 0; }
-.gh-src-title {
-  display: flex; align-items: center; gap: 8px;
-  font-size: 13.5px; font-weight: 600; color: var(--ink);
-}
-.gh-src-title em {
-  font-style: normal;
-  font-size: 11px;
-  font-weight: 500;
-  color: var(--muted);
-  padding: 0 6px;
-  border: 1px solid var(--line);
-  border-radius: 5px;
-  background: var(--card);
-}
-.gh-src-desc {
-  display: block;
-  margin-top: 1px;
-  font-size: 11.5px;
-  color: var(--faint);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-.gh-src-btn {
-  flex: none;
-  font-size: 12px;
-  font-weight: 500;
-  padding: 5px 11px;
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  color: var(--ink-2);
-  background: var(--card);
-  transition: all .15s;
-}
-.gh-src-btn:hover { border-color: #c9d8ea; background: var(--card-2); }
 
 /* 筛选到「GitHub 软件」时，配套工具跟柜机清单都让位 */
 body.gh-only .extras { display: none; }
@@ -1413,9 +1357,6 @@ body.gh-only .extras { display: none; }
   .gh-tag.plat { background: rgba(88, 166, 255, .13); border-color: rgba(88, 166, 255, .3); color: #8cbaff; }
   .gh-tag.link { color: var(--ink-2); }
   .gh-sub .gh-ok { color: #56d364; }
-  .gh-src { background: rgba(255, 255, 255, .02); border-color: var(--line); }
-  .gh-src-title em { background: var(--card-2); border-color: var(--line); }
-  .gh-src-btn { background: var(--card-2); }
   .chip.gh-chip[aria-pressed="true"] { background: #e6ecf6; border-color: #e6ecf6; color: #0b0f16; }
   .chip.gh-chip[aria-pressed="true"]::before { background: #0b0f16; }
   .chip.gh-chip[aria-pressed="true"] .n { background: rgba(0, 0, 0, .12); color: #0b0f16; }

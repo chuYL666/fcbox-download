@@ -29,6 +29,8 @@ assets/cloud.js       云服务接入层（下载计数 / 问题反馈，SDK 惰
 
 - 数据由 `python scripts/sync_gh.py` 生成：拉 GitHub API 的仓库 + Release，
   识别 `gh/` 目录里有没有同名文件，有就标「本站镜像」并算 sha256，没有就只给 GitHub 直链。
+- **只上「有安装包」的仓库**：fork 过来只有源码、没发过 Release 附件（没 exe/zip/apk/ipa）的仓库，
+  脚本直接跳过，页面上不会出现（当前就只剩米家桌面版一项）。
 - **要在站内镜像某个包**：把文件按 Release 资产的原名放进 `gh/`，再跑一次 sync_gh.py + stamp.py 发版。
   单文件别超过 100MB（GitHub 单文件硬上限），仓库总量也别把 Pages 的 1GB 撑爆。
 - **不想上站的仓库**：写进 `scripts/sync_gh.py` 顶部的 `EXCLUDED` 列表（当前是 `Mihome-PC`、`OES-NPU`），

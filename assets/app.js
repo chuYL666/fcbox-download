@@ -84,8 +84,6 @@
     heroMeta: document.getElementById('heroMeta'),
     gh: document.getElementById('gh'),
     ghGrid: document.getElementById('ghGrid'),
-    ghSrc: document.getElementById('ghSrc'),
-    ghSrcList: document.getElementById('ghSrcList'),
     ghStat: document.getElementById('ghStat')
   };
 
@@ -492,36 +490,17 @@
     if (!show) return;
 
     var q = state.q.trim().toLowerCase();
-    var apps = [];
-    var srcs = [];
-    GH.repos.forEach(function (r) {
-      if (!ghMatch(r, q)) return;
-      (r.files > 0 ? apps : srcs).push(r);
-    });
+    var apps = GH.repos.filter(function (r) { return ghMatch(r, q); });
 
     if (els.ghStat) {
       var mirrored = GH.stats ? GH.stats.mirrored : 0;
-      els.ghStat.textContent = GH.repos.length + ' 个仓库 · ' + apps.length + ' 个可直接下载' +
-        (mirrored ? '（' + mirrored + ' 个站内镜像）' : '');
+      var files = GH.stats ? GH.stats.files : 0;
+      els.ghStat.textContent = apps.length + ' 个软件 · ' + files + ' 个安装包' +
+        (mirrored ? '（' + mirrored + ' 个本站镜像）' : '');
     }
 
     els.ghGrid.innerHTML = apps.map(ghCard).join('') ||
       '<div class="empty-state"><b>没有匹配的 GitHub 软件</b>换个关键词，或点「全部场景」再试。</div>';
-
-    if (els.ghSrc && els.ghSrcList) {
-      els.ghSrc.hidden = !srcs.length;
-      els.ghSrcList.innerHTML = srcs.map(function (r) {
-        return '<div class="gh-src-row">' +
-          '<div class="gh-src-main">' +
-            '<span class="gh-src-title">' + esc(r.title) +
-              ((r.platforms || []).length
-                ? '<em>' + esc(r.platforms.join(' / ')) + '</em>' : '') + '</span>' +
-            '<span class="gh-src-desc">' + esc(r.note || r.desc || r.repo) + '</span>' +
-          '</div>' +
-          '<a class="gh-src-btn" href="' + esc(r.url) + '" target="_blank" rel="noopener">源码 ↗</a>' +
-        '</div>';
-      }).join('');
-    }
   }
 
   /* ----------------------------------------------------------- scene note */

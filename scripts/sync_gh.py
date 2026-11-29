@@ -168,6 +168,10 @@ def main():
                 'assets': assets,
             })
 
+        # 只有源码、没发布任何安装包的仓库不上站
+        if not releases:
+            continue
+
         files = sum(len(x['assets']) for x in releases)
         mirrored = sum(1 for x in releases for a in x['assets'] if a['mirror'])
         items.append({
@@ -186,9 +190,9 @@ def main():
             'releases': releases,
         })
 
-    # 有站内镜像的排前面，其次有附件的，最后纯源码；同档按更新时间倒序（稳定排序）
+    # 有站内镜像的排前面，其余按更新时间倒序（稳定排序）
     items.sort(key=lambda x: x['updated'], reverse=True)
-    items.sort(key=lambda x: 0 if x['mirrored'] else (1 if x['files'] else 2))
+    items.sort(key=lambda x: 0 if x['mirrored'] else 1)
 
     data = {
         'user': USER,
