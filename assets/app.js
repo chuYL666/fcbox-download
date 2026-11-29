@@ -454,16 +454,23 @@
     if (r.lang) tags.push('<span class="gh-tag">' + esc(r.lang) + '</span>');
     if (r.updated) tags.push('<span class="gh-tag">更新 ' + esc(r.updated) + '</span>');
 
-    var rels = r.releases || [];
-    var latest = rels[0];
-    var rows = latest ? latest.assets.map(function (a) { return ghRelRow(latest, a); }) : [];
-    var older = rels.length - 1;
+    var feats = r.featured || [];
+    var rows = [];
+    feats.forEach(function (f) {
+      (f.assets || []).forEach(function (a) { rows.push(ghRelRow(f, a)); });
+    });
+    var older = (r.releases || []).length - feats.length;
 
     tags.push('<a class="gh-tag link" href="' + esc(r.url) +
       '" target="_blank" rel="noopener">源码仓库 ↗</a>');
+    if (r.upstream) {
+      tags.push('<span class="gh-tag up" title="安装包由原作者 ' + esc(r.upstream) +
+        ' 发布">原作者发布</span>');
+    }
     if (older > 0) {
-      tags.push('<a class="gh-tag link" href="' + esc(r.url) + '/releases" target="_blank" ' +
-        'rel="noopener">另有 ' + older + ' 个旧版本 ↗</a>');
+      tags.push('<a class="gh-tag link" href="' +
+        esc(r.upstream ? 'https://github.com/' + r.upstream + '/releases' : r.url + '/releases') +
+        '" target="_blank" rel="noopener">另有 ' + older + ' 个旧版本 ↗</a>');
     }
 
     return '<article class="gh-card" style="--accent:' + pal.c + ';--accent-2:' + pal.c2 +

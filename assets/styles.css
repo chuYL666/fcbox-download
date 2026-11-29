@@ -661,29 +661,45 @@ button { font-family: inherit; cursor: pointer; }
 
 .gh-grid {
   display: grid;
-  /* auto-fit：只剩一张卡时让它占满整行，避免文件名被挤到截断 */
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-  gap: 14px;
+  /* 与柜机清单同一套列宽/间距：卡片大小、左右边界都能对得上 */
+  grid-template-columns: repeat(auto-fill, minmax(430px, 1fr));
+  gap: 18px;
+  align-items: start;
 }
 .gh-card {
   position: relative;
-  background: var(--card);
-  border: 1px solid var(--line);
+  background: var(--soft, var(--card));
+  border: 1px solid var(--accent-line, var(--line));
   border-radius: var(--radius);
   box-shadow: var(--shadow-sm);
   overflow: hidden;
   transition: box-shadow .2s, border-color .2s, transform .2s;
+}
+.gh-card::before {
+  content: "";
+  position: absolute;
+  left: 0; right: 0; top: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--accent, var(--brand)), var(--accent-2, var(--accent, var(--brand))));
+  opacity: .95;
 }
 .gh-card:hover {
   box-shadow: var(--shadow-md);
   border-color: var(--accent-line, var(--line));
   transform: translateY(-2px);
 }
-.gh-card .card-head { padding: 16px 16px 10px; }
-.gh-card .card-icon { border-radius: 50%; }
+.gh-card .card-head { padding: 18px 18px 14px; }
+.gh-card .card-icon { border-radius: 11px; }
+/* 仓库描述常常很长（还带网盘地址），限制两行，卡片高度才整齐 */
+.gh-card .card-desc {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
 .gh-tags {
   display: flex; flex-wrap: wrap; gap: 6px;
-  padding: 0 16px 13px;
+  padding: 0 18px 14px;
 }
 .gh-tag {
   font-size: 11px;
@@ -696,6 +712,7 @@ button { font-family: inherit; cursor: pointer; }
   white-space: nowrap;
 }
 .gh-tag.plat { background: #f2f7ff; border-color: #d8e6ff; color: #0b5fff; }
+.gh-tag.up { background: #fff7ed; border-color: #fbe2c0; color: #a35a08; }
 .gh-tag.link { color: var(--ink-2); font-weight: 500; }
 .gh-tag.link:hover { border-color: #c9d8ea; background: var(--card-2); }
 
@@ -1352,9 +1369,13 @@ body.gh-only .extras { display: none; }
 
   /* GitHub 板块：浅底贴片在夜间会刺眼，统一改成深底 + 强调色微染 */
   .gh-user { background: var(--card-2); border-color: var(--line); }
+  /* 卡片底色来自内联 --soft（浅色强调底），夜间必须压回深色，否则整块白板 */
+  .gh-card { background: var(--card); border-color: var(--line); }
+  .gh-card .card-head { background: var(--card-2); }
   .gh-card .card-icon { color: #e6ecf6; border-color: var(--line); }
   .gh-tag { background: rgba(255, 255, 255, .04); border-color: var(--line); color: var(--muted); }
   .gh-tag.plat { background: rgba(88, 166, 255, .13); border-color: rgba(88, 166, 255, .3); color: #8cbaff; }
+  .gh-tag.up { background: rgba(240, 160, 60, .14); border-color: rgba(240, 160, 60, .32); color: #f0b25c; }
   .gh-tag.link { color: var(--ink-2); }
   .gh-sub .gh-ok { color: #56d364; }
   .chip.gh-chip[aria-pressed="true"] { background: #e6ecf6; border-color: #e6ecf6; color: #0b0f16; }
