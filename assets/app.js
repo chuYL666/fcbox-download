@@ -3,6 +3,7 @@
   'use strict';
 
   var DATA = window.FCBOXDATA;
+  var GH = window.GHDATA || null;   // 「GitHub 软件」板块数据（gh.js，可选）
   if (!DATA) {
     document.getElementById('grid').innerHTML =
       '<div class="empty-state"><b>数据未载入</b>未找到 data.js，请先运行 scripts/sync_data.py。</div>';
@@ -80,7 +81,12 @@
     wxGuideFile: document.getElementById('wxGuideFile'),
     wxGuideCopy: document.getElementById('wxGuideCopy'),
     wxGuideClose: document.getElementById('wxGuideClose'),
-    heroMeta: document.getElementById('heroMeta')
+    heroMeta: document.getElementById('heroMeta'),
+    gh: document.getElementById('gh'),
+    ghGrid: document.getElementById('ghGrid'),
+    ghSrc: document.getElementById('ghSrc'),
+    ghSrcList: document.getElementById('ghSrcList'),
+    ghStat: document.getElementById('ghStat')
   };
 
   /* ------------------------------------------------------------ helpers */
@@ -95,6 +101,7 @@
     monitor: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12s3.5-6 9-6 9 6 9 6-3.5 6-9 6-9-6-9-6z"></path><circle cx="12" cy="12" r="2.5"></circle></svg>',
     camera: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8.5h3l1.6-2h6.8L17 8.5h3v9.5H4z"></path><circle cx="12" cy="13" r="3"></circle></svg>',
     dl: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v10"></path><path d="M8 10.5 12 14.5l4-4"></path><path d="M5 19h14"></path></svg>',
+    gh: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55v-2.1c-3.2.7-3.88-1.41-3.88-1.41-.53-1.34-1.29-1.7-1.29-1.7-1.06-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.78 2.73 1.27 3.4.97.11-.76.41-1.27.74-1.56-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .96-.31 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.19-1.49 3.15-1.18 3.15-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.4-5.25 5.68.42.36.79 1.08.79 2.18v3.23c0 .31.21.67.8.55A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5z"></path></svg>',
     copy: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="10" height="10" rx="2"></rect><path d="M14.5 5.5A1.5 1.5 0 0 0 13 4H6a2 2 0 0 0-2 2v7a1.5 1.5 0 0 0 1.5 1.5"></path></svg>',
     chevron: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"></path></svg>'
   };
@@ -227,6 +234,14 @@
       });
     });
 
+    if (GH && GH.repos && GH.repos.length) {
+      html.push('<span class="chip-group-label">个人作品</span>');
+      html.push('<button class="chip gh-chip" data-gh="1" style="--tag:#24292f" title="' +
+        '我 GitHub 上的仓库与安装包" aria-pressed="' + (state.scene === 'gh') + '">' +
+        'GitHub 软件<span class="n">' + (GH.stats ? GH.stats.files : GH.repos.length) +
+        '</span></button>');
+    }
+
     els.chips.innerHTML = html.join('');
     els.chips.classList.toggle('collapsed', !open);
   }
@@ -268,7 +283,20 @@
     });
   }
 
+  /* 渲染入口：先画柜机卡片（或 GitHub 模式隐藏），再同步 GitHub 板块 */
   function renderGrid() {
+    document.body.classList.toggle('gh-only', state.scene === 'gh');
+    if (state.scene === 'gh') {
+      els.grid.hidden = true;
+      els.grid.innerHTML = '';
+    } else {
+      els.grid.hidden = false;
+      renderCards();
+    }
+    renderGh();
+  }
+
+  function renderCards() {
     var q = state.q.trim().toLowerCase();
     var cards = [];
     var totalShown = 0;
@@ -363,6 +391,137 @@
         '</span>' +
       '</div>';
     }).join('');
+  }
+
+  /* ------------------------------------------------------- GitHub 软件板块 */
+  /* 数据来自 gh.js（scripts/sync_gh.py 生成）：站内镜像的文件在 gh/ 目录里，
+     没有镜像的资产只给 GitHub Release 直链。 */
+  var GH_PALETTE = [
+    { c: '#24292f', c2: '#57606a', soft: '#f8fafd', line: '#e3e9f2' },
+    { c: '#0b5fff', c2: '#58a6ff', soft: '#f2f7ff', line: '#d8e6ff' },
+    { c: '#1a7f37', c2: '#4ac26b', soft: '#f1faf3', line: '#d1eed9' },
+    { c: '#8250df', c2: '#a475f9', soft: '#f8f3ff', line: '#e6dbff' }
+  ];
+
+  function fmtSize(n) {
+    if (!n) return '—';
+    if (n >= 1073741824) return (n / 1073741824).toFixed(2) + ' GB';
+    if (n >= 1048576) return (n / 1048576).toFixed(1) + ' MB';
+    return Math.max(1, Math.round(n / 1024)) + ' KB';
+  }
+
+  /* 复制到剪贴板的链接必须是完整地址：GitHub Pages 镜像挂在子路径下，
+     用相对路径拼上当前页面地址才是对的。 */
+  function absUrl(p) {
+    try { return new URL(p, location.href).href; } catch (e) { return p; }
+  }
+
+  function ghMatch(r, q) {
+    if (!q) return true;
+    var hay = [r.title, r.desc, r.note, r.repo, (r.platforms || []).join(' ')];
+    (r.releases || []).forEach(function (rel) {
+      hay.push(rel.tag);
+      rel.assets.forEach(function (a) { hay.push(a.file); });
+    });
+    return hay.join(' ').toLowerCase().indexOf(q) >= 0;
+  }
+
+  function ghRelRow(rel, a) {
+    var local = !!a.mirror;
+    var href = local ? a.mirror : a.url;
+    return '<div class="pkg no-scene gh-row">' +
+      '<span class="pkg-main">' +
+        '<code class="pkg-file" title="' + esc(a.file) + '">' + esc(a.file) + '</code>' +
+        '<span class="gh-sub"' + (a.sha256 ? ' title="sha256: ' + esc(a.sha256) + '"' : '') + '>' +
+          esc(rel.tag) + ' · ' + fmtSize(a.size) + ' · ' +
+          '<b class="' + (local ? 'gh-ok' : 'gh-ext') + '">' +
+          (local ? '本站镜像' : 'GitHub 直链') + '</b></span>' +
+      '</span>' +
+      '<span class="pkg-actions">' +
+        '<button class="cp-btn js-copy" type="button" data-copy="' + esc(absUrl(href)) +
+          '" title="复制下载链接" aria-label="复制下载链接">' + ICONS.copy + '复制</button>' +
+        '<a class="dl-btn" href="' + esc(href) + '"' + (local ? ' download' : '') +
+          ' target="_blank" rel="noopener" data-copy="' + esc(absUrl(href)) +
+          '" data-file="' + esc(a.file) + '">' + ICONS.dl + (local ? '下载' : 'GitHub') + '</a>' +
+      '</span>' +
+    '</div>';
+  }
+
+  function ghCard(r, i) {
+    var pal = GH_PALETTE[i % GH_PALETTE.length];
+    var tags = [];
+    (r.platforms || []).forEach(function (p) {
+      tags.push('<span class="gh-tag plat">' + esc(p) + '</span>');
+    });
+    if (r.lang) tags.push('<span class="gh-tag">' + esc(r.lang) + '</span>');
+    if (r.updated) tags.push('<span class="gh-tag">更新 ' + esc(r.updated) + '</span>');
+
+    var rels = r.releases || [];
+    var latest = rels[0];
+    var rows = latest ? latest.assets.map(function (a) { return ghRelRow(latest, a); }) : [];
+    var older = rels.length - 1;
+
+    tags.push('<a class="gh-tag link" href="' + esc(r.url) +
+      '" target="_blank" rel="noopener">源码仓库 ↗</a>');
+    if (older > 0) {
+      tags.push('<a class="gh-tag link" href="' + esc(r.url) + '/releases" target="_blank" ' +
+        'rel="noopener">另有 ' + older + ' 个旧版本 ↗</a>');
+    }
+
+    return '<article class="gh-card" style="--accent:' + pal.c + ';--accent-2:' + pal.c2 +
+        ';--soft:' + pal.soft + ';--accent-line:' + pal.line + '">' +
+      '<div class="card-head">' +
+        '<span class="card-icon">' + ICONS.gh + '</span>' +
+        '<div class="card-titles">' +
+          '<h3 class="card-name">' + esc(r.title) + '</h3>' +
+          '<p class="card-desc">' + esc(r.desc || r.repo) + '</p>' +
+        '</div>' +
+      '</div>' +
+      '<div class="gh-tags">' + tags.join('') + '</div>' +
+      (rows.length
+        ? '<div class="pkgs">' + rows.join('') + '</div>'
+        : '<div class="card-empty">这个仓库没有发布安装包，只能从源码构建</div>') +
+    '</article>';
+  }
+
+  function renderGh() {
+    if (!els.gh) return;
+    var show = !!(GH && GH.repos && GH.repos.length) &&
+      (state.scene === 'all' || state.scene === 'gh');
+    els.gh.hidden = !show;
+    if (!show) return;
+
+    var q = state.q.trim().toLowerCase();
+    var apps = [];
+    var srcs = [];
+    GH.repos.forEach(function (r) {
+      if (!ghMatch(r, q)) return;
+      (r.files > 0 ? apps : srcs).push(r);
+    });
+
+    if (els.ghStat) {
+      var mirrored = GH.stats ? GH.stats.mirrored : 0;
+      els.ghStat.textContent = GH.repos.length + ' 个仓库 · ' + apps.length + ' 个可直接下载' +
+        (mirrored ? '（' + mirrored + ' 个站内镜像）' : '');
+    }
+
+    els.ghGrid.innerHTML = apps.map(ghCard).join('') ||
+      '<div class="empty-state"><b>没有匹配的 GitHub 软件</b>换个关键词，或点「全部场景」再试。</div>';
+
+    if (els.ghSrc && els.ghSrcList) {
+      els.ghSrc.hidden = !srcs.length;
+      els.ghSrcList.innerHTML = srcs.map(function (r) {
+        return '<div class="gh-src-row">' +
+          '<div class="gh-src-main">' +
+            '<span class="gh-src-title">' + esc(r.title) +
+              ((r.platforms || []).length
+                ? '<em>' + esc(r.platforms.join(' / ')) + '</em>' : '') + '</span>' +
+            '<span class="gh-src-desc">' + esc(r.note || r.desc || r.repo) + '</span>' +
+          '</div>' +
+          '<a class="gh-src-btn" href="' + esc(r.url) + '" target="_blank" rel="noopener">源码 ↗</a>' +
+        '</div>';
+      }).join('');
+    }
   }
 
   /* ----------------------------------------------------------- scene note */
@@ -619,16 +778,36 @@
   els.chips.addEventListener('click', function (e) {
     var btn = e.target.closest('.chip');
     if (!btn) return;
-    state.scene = btn.dataset.scene;
+    if (btn.dataset.gh) {
+      /* 再点一次「GitHub 软件」退回全部，避免卡在单一板块里 */
+      state.scene = (state.scene === 'gh') ? 'all' : 'gh';
+    } else {
+      state.scene = btn.dataset.scene;
+    }
     state.chipsOpen = true;
     Array.prototype.forEach.call(els.chips.querySelectorAll('.chip'), function (c) {
-      c.setAttribute('aria-pressed', String(c.dataset.scene === state.scene));
+      var id = c.dataset.gh ? 'gh' : c.dataset.scene;
+      c.setAttribute('aria-pressed', String(id === state.scene));
     });
-    els.allChip.setAttribute('aria-pressed', 'false');
-    history.replaceState(null, '', '#' + state.scene);
+    els.allChip.setAttribute('aria-pressed', String(state.scene === 'all'));
+    history.replaceState(null, '', state.scene === 'all'
+      ? location.pathname + location.search : '#' + state.scene);
     renderSceneNote();
     renderGrid();
+    if (state.scene === 'gh' && els.gh) {
+      var y = els.gh.getBoundingClientRect().top + window.pageYOffset - 64;
+      window.scrollTo({ top: y, behavior: 'smooth' });
+    }
   });
+
+  if (els.ghGrid) {
+    els.ghGrid.addEventListener('click', function (e) {
+      var copyBtn = e.target.closest('.js-copy');
+      if (!copyBtn) return;
+      e.preventDefault();
+      copyText(copyBtn.dataset.copy || '', '下载链接已复制');
+    });
+  }
 
   var qTimer;
   els.q.addEventListener('input', function () {
@@ -716,6 +895,11 @@
 
   function initScene() {
     var h = (location.hash || '').replace('#', '');
+    if (h === 'gh' && GH) {
+      state.scene = 'gh';
+      state.chipsOpen = true;
+      return;
+    }
     if (h && sceneMap[h]) {
       state.scene = h;
       state.chipsOpen = true;   // 直接定位到某个柜型时，把筛选区展开显示选中项

@@ -1406,6 +1406,20 @@ body.gh-only .extras { display: none; }
   .extra-card .cp-btn { background: rgba(255, 255, 255, .06); border-color: var(--line); color: var(--ink-2); }
   .extra-card .icon-btn:hover { background: rgba(255, 255, 255, .08); }
 
+  /* GitHub 板块：浅底贴片在夜间会刺眼，统一改成深底 + 强调色微染 */
+  .gh-user { background: var(--card-2); border-color: var(--line); }
+  .gh-card .card-icon { color: #e6ecf6; border-color: var(--line); }
+  .gh-tag { background: rgba(255, 255, 255, .04); border-color: var(--line); color: var(--muted); }
+  .gh-tag.plat { background: rgba(88, 166, 255, .13); border-color: rgba(88, 166, 255, .3); color: #8cbaff; }
+  .gh-tag.link { color: var(--ink-2); }
+  .gh-sub .gh-ok { color: #56d364; }
+  .gh-src { background: rgba(255, 255, 255, .02); border-color: var(--line); }
+  .gh-src-title em { background: var(--card-2); border-color: var(--line); }
+  .gh-src-btn { background: var(--card-2); }
+  .chip.gh-chip[aria-pressed="true"] { background: #e6ecf6; border-color: #e6ecf6; color: #0b0f16; }
+  .chip.gh-chip[aria-pressed="true"]::before { background: #0b0f16; }
+  .chip.gh-chip[aria-pressed="true"] .n { background: rgba(0, 0, 0, .12); color: #0b0f16; }
+
   /* 搜索行卡片：靠 --card / --line 自动跟随，这里只把输入框占位色调暗一档 */
   .search input::placeholder { color: #7f8ea4; }
 
