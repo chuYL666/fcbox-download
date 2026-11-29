@@ -634,6 +634,158 @@ button { font-family: inherit; cursor: pointer; }
 .extra-card .card-name { font-size: 14px; }
 .extra-card .card-desc { font-family: var(--mono); font-size: 11px; }
 
+/* ------------------------------------------------------------ GitHub 软件 */
+.gh { margin-top: 46px; }
+.gh-head { align-items: center; flex-wrap: wrap; }
+.gh-head h2::before {
+  content: "";
+  display: inline-block;
+  width: 7px; height: 7px;
+  margin-right: 8px;
+  border-radius: 50%;
+  background: #24292f;
+  vertical-align: 3px;
+}
+.gh-user {
+  margin-left: auto;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ink-2);
+  padding: 4px 10px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--card);
+  white-space: nowrap;
+}
+.gh-user:hover { border-color: #cbd6e6; color: var(--brand); }
+
+.gh-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 14px;
+}
+.gh-card {
+  position: relative;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  transition: box-shadow .2s, border-color .2s, transform .2s;
+}
+.gh-card:hover {
+  box-shadow: var(--shadow-md);
+  border-color: var(--accent-line, var(--line));
+  transform: translateY(-2px);
+}
+.gh-card .card-head { padding: 16px 16px 10px; }
+.gh-card .card-icon { border-radius: 50%; }
+.gh-tags {
+  display: flex; flex-wrap: wrap; gap: 6px;
+  padding: 0 16px 13px;
+}
+.gh-tag {
+  font-size: 11px;
+  line-height: 1.6;
+  padding: 1px 7px;
+  border-radius: 6px;
+  background: var(--card-2);
+  border: 1px solid var(--line);
+  color: var(--muted);
+  white-space: nowrap;
+}
+.gh-tag.plat { background: #f2f7ff; border-color: #d8e6ff; color: #0b5fff; }
+.gh-tag.link { color: var(--ink-2); font-weight: 500; }
+.gh-tag.link:hover { border-color: #c9d8ea; background: var(--card-2); }
+
+.gh-row .pkg-main { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+.gh-sub {
+  font-size: 11px;
+  color: var(--faint);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.gh-sub b { font-weight: 600; }
+.gh-sub .gh-ok { color: #0b8f4d; }
+.gh-sub .gh-ext { color: var(--muted); }
+
+.gh-src {
+  margin-top: 14px;
+  border: 1px dashed var(--line);
+  border-radius: 14px;
+  background: #fbfcfe;
+  overflow: hidden;
+}
+.gh-src-head {
+  padding: 11px 16px 3px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .2px;
+  color: var(--muted);
+}
+.gh-src-row {
+  display: flex; align-items: center; gap: 12px;
+  padding: 9px 16px;
+  border-top: 1px solid var(--line-2);
+}
+#ghSrcList > .gh-src-row:first-child { border-top: 0; }
+.gh-src-main { flex: 1; min-width: 0; }
+.gh-src-title {
+  display: flex; align-items: center; gap: 8px;
+  font-size: 13.5px; font-weight: 600; color: var(--ink);
+}
+.gh-src-title em {
+  font-style: normal;
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--muted);
+  padding: 0 6px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: var(--card);
+}
+.gh-src-desc {
+  display: block;
+  margin-top: 1px;
+  font-size: 11.5px;
+  color: var(--faint);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.gh-src-btn {
+  flex: none;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 5px 11px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  color: var(--ink-2);
+  background: var(--card);
+  transition: all .15s;
+}
+.gh-src-btn:hover { border-color: #c9d8ea; background: var(--card-2); }
+
+/* 筛选到「GitHub 软件」时，配套工具跟柜机清单都让位 */
+body.gh-only .extras { display: none; }
+
+.chip.gh-chip::before {
+  content: "";
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  background: var(--tag, #24292f);
+  flex: none;
+}
+.chip.gh-chip[aria-pressed="true"] {
+  background: #24292f;
+  border-color: #24292f;
+  color: #fff;
+  box-shadow: 0 8px 18px -10px rgba(36, 41, 47, .9);
+}
+.chip.gh-chip[aria-pressed="true"]::before { background: rgba(255, 255, 255, .9); }
+
 /* ------------------------------------------------------------------ foot */
 .foot {
   margin-top: 56px;

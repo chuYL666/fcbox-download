@@ -3,9 +3,10 @@
    复用 auth.js 的 aPad2 / authTip / authCopyText。ES5，纯本地计算。
    ========================================================================== */
 
-/* ================= 智莱驱动口令计算器（ES5 / 老 WebView 兼容） =================
-   全部本地计算，不联网、不依赖原生：登录口令 = 设备日期 yyyyMMdd；
-   管理员口令 = md5(弹窗标题时间戳 + 1) 的前 6 位（与 MainActivity.md5 一致）。 */
+/* ================= 智莱V6.9驱动超级权限口令计算器（ES5 / 老 WebView 兼容） =============
+   全部本地计算，不联网、不依赖原生：
+   管理员口令 = md5(弹窗标题时间戳 + 1) 的前 6 位（与 MainActivity.md5 一致）。
+   启动登录的账号 zhilai / 日期密码写在卡片下方「注意事项」里，不再单独出卡。 */
 
 /* 十进制字符串 +1：不走 Number，避免超出精度后被写成科学计数法 */
 function pInc(s) {
@@ -70,55 +71,12 @@ function pMd5(input) {
   return hx(a0) + hx(b0) + hx(c0) + hx(d0);
 }
 
-function pToday() {
-  var d = new Date();
-  return "" + d.getFullYear() + aPad2(d.getMonth() + 1) + aPad2(d.getDate());
-}
-
 var PWD_OPEN = true;   /* 网页端默认展开 */
 function pwdToggle() {
   PWD_OPEN = !PWD_OPEN;
   var el = document.getElementById("pwd");
   if (el) el.className = PWD_OPEN ? "pw on" : "pw";
 }
-
-function pwdSetLogin(v) {
-  var el = document.getElementById("pwLogin");
-  if (el) { el.innerHTML = v; el.className = "pval"; }
-}
-
-function pwdDateInput() {
-  var i = document.getElementById("pwDate");
-  if (!i) return;
-  var v = (i.value || "").replace(/[^0-9]/g, "");
-  if (v !== i.value) i.value = v;
-  if (v.length === 8) {
-    i.setAttribute("data-manual", "1");
-    pwdSetLogin(v);
-  } else {
-    i.setAttribute("data-manual", "0");
-    pwdSetLogin(pToday());
-  }
-  var h = document.getElementById("pwLoginHint");
-  if (h) {
-    h.innerHTML = v.length === 8
-      ? "已按输入日期计算（柜体掉电、日期不准时用这个）"
-      : "密码 = 柜体当天日期 yyyyMMdd，以设备显示日期为准";
-    h.className = "phint";
-  }
-}
-
-function pwdDateToday() {
-  var i = document.getElementById("pwDate");
-  var t = pToday();
-  if (i) { i.value = t; i.setAttribute("data-manual", "0"); }
-  pwdSetLogin(t);
-  var h = document.getElementById("pwLoginHint");
-  if (h) { h.innerHTML = "密码 = 柜体当天日期 yyyyMMdd，以设备显示日期为准"; h.className = "phint"; }
-  authTip("已恢复为今天：" + t);
-}
-
-function pwdDateApply() { pwdDateInput(); }
 
 function pwdAdminCalc() {
   var i = document.getElementById("pwTitle");
@@ -166,10 +124,6 @@ function pwdCopy(id) {
 }
 
 function pwdInit() {
-  var t = pToday();
-  var i = document.getElementById("pwDate");
-  if (i) { i.value = t; i.setAttribute("data-manual", "0"); }
-  pwdSetLogin(t);
   var el = document.getElementById("pwd");
   if (el) el.className = PWD_OPEN ? "pw on" : "pw";
   /* 自检：算法不对就明确报警，避免现场拿着错误口令去试 */
@@ -177,14 +131,6 @@ function pwdInit() {
     var h = document.getElementById("pwAdminHint");
     if (h) { h.innerHTML = "注意：算法自检未通过，请勿使用计算结果"; h.className = "phint warn"; }
   }
-  /* 柜机长期不关机，跨天自动纠正登录日期（手动改过日期就不覆盖） */
-  setInterval(function () {
-    var j = document.getElementById("pwDate");
-    if (j && j.getAttribute("data-manual") !== "1") {
-      var d = pToday();
-      if (j.value !== d) { j.value = d; pwdSetLogin(d); }
-    }
-  }, 60000);
 }
 
 /* 必须放在最后调用：上面这些 var 未赋值前（函数声明已提升）跑会读到 undefined */
