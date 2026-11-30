@@ -1,7 +1,7 @@
 /* 由 scripts/sync_gh.py 自动生成，请勿手工编辑 */
 window.GHDATA = {
   "user": "chuYL666",
-  "updatedAt": "2026-11-30 17:59",
+  "updatedAt": "2026-11-30 18:37",
   "excluded": [
     "Mihome-PC",
     "OES-NPU"
@@ -31,15 +31,15 @@ window.GHDATA = {
       "featured": [
         {
           "line": "通用",
-          "tag": "v0.2.3",
+          "tag": "v0.2.4",
           "date": "2026-11-30",
-          "url": "https://github.com/chuYL666/mijia-win/releases/tag/v0.2.3",
+          "url": "https://github.com/chuYL666/mijia-win/releases/tag/v0.2.4",
           "assets": [
             {
-              "file": "mijia-desktop-0.2.3-portable.zip",
-              "size": 40306518,
+              "file": "mijia-desktop-0.2.4-portable.zip",
+              "size": 40305812,
               "kind": "压缩包",
-              "url": "https://github.com/chuYL666/mijia-win/releases/download/v0.2.3/mijia-desktop-0.2.3-portable.zip",
+              "url": "https://github.com/chuYL666/mijia-win/releases/download/v0.2.4/mijia-desktop-0.2.4-portable.zip",
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
@@ -49,6 +49,26 @@ window.GHDATA = {
         }
       ],
       "releases": [
+        {
+          "tag": "v0.2.4",
+          "name": "米家Desktop 0.2.4",
+          "date": "2026-11-30",
+          "body": "## 0.2.4 修复",
+          "url": "https://github.com/chuYL666/mijia-win/releases/tag/v0.2.4",
+          "pre": false,
+          "assets": [
+            {
+              "file": "mijia-desktop-0.2.4-portable.zip",
+              "size": 40305812,
+              "kind": "压缩包",
+              "url": "https://github.com/chuYL666/mijia-win/releases/download/v0.2.4/mijia-desktop-0.2.4-portable.zip",
+              "mirror": "",
+              "mirrorSize": 0,
+              "sha256": "",
+              "hits": 0
+            }
+          ]
+        },
         {
           "tag": "v0.2.3",
           "name": "米家Desktop 0.2.3",
@@ -65,7 +85,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 0
+              "hits": 2
             }
           ]
         },
@@ -183,7 +203,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 11
+              "hits": 60
             }
           ]
         },
@@ -201,7 +221,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 6
+              "hits": 32
             }
           ]
         }
@@ -223,7 +243,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 11
+              "hits": 60
             }
           ]
         },
@@ -243,7 +263,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 6
+              "hits": 32
             }
           ]
         },
@@ -263,7 +283,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 105
+              "hits": 107
             }
           ]
         },
@@ -283,7 +303,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 111
+              "hits": 114
             }
           ]
         }
@@ -322,7 +342,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 3176
+              "hits": 3186
             },
             {
               "file": "app-armeabi-v7a-release.apk",
@@ -332,7 +352,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 232
+              "hits": 233
             },
             {
               "file": "fqapp-macos-arm64.zip",
@@ -342,7 +362,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 68
+              "hits": 70
             },
             {
               "file": "fqapp-macos-x64.zip",
@@ -352,7 +372,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 56
+              "hits": 57
             },
             {
               "file": "fqapp-windows-v1.0.207.zip",
@@ -362,7 +382,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 571
+              "hits": 574
             }
           ]
         }
@@ -384,7 +404,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 214
+              "hits": 221
             },
             {
               "file": "app-armeabi-v7a-release.apk",
@@ -394,7 +414,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 13
+              "hits": 14
             },
             {
               "file": "fqapp-windows-v1.0.207.zip",
@@ -404,7 +424,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 34
+              "hits": 35
             }
           ]
         },
@@ -424,7 +444,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 3176
+              "hits": 3186
             },
             {
               "file": "app-armeabi-v7a-release.apk",
@@ -434,7 +454,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 232
+              "hits": 233
             },
             {
               "file": "fqapp-macos-arm64.zip",
@@ -444,7 +464,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 68
+              "hits": 70
             },
             {
               "file": "fqapp-macos-x64.zip",
@@ -454,7 +474,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 56
+              "hits": 57
             },
             {
               "file": "fqapp-windows-v1.0.207.zip",
@@ -464,7 +484,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 571
+              "hits": 574
             }
           ]
         },
@@ -851,7 +871,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 229
+              "hits": 241
             },
             {
               "file": "aerial-lite.apk",
@@ -861,7 +881,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 130
+              "hits": 136
             },
             {
               "file": "aerial-standard.apk",
@@ -871,7 +891,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 491
+              "hits": 538
             }
           ]
         }
@@ -893,7 +913,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 229
+              "hits": 241
             },
             {
               "file": "aerial-lite.apk",
@@ -903,7 +923,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 130
+              "hits": 136
             },
             {
               "file": "aerial-standard.apk",
@@ -913,7 +933,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 491
+              "hits": 538
             }
           ]
         },
@@ -953,7 +973,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 5313
+              "hits": 5314
             }
           ]
         },
@@ -983,7 +1003,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 801
+              "hits": 804
             },
             {
               "file": "aerial-standard.apk",
@@ -1113,7 +1133,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 2473
+              "hits": 2474
             }
           ]
         },
@@ -1173,7 +1193,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 1010
+              "hits": 1011
             },
             {
               "file": "aerial-lite.apk",
@@ -1193,7 +1213,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 2546
+              "hits": 2547
             }
           ]
         },
@@ -1333,7 +1353,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 1092
+              "hits": 1093
             },
             {
               "file": "aerial-lite.apk",
@@ -1343,7 +1363,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 580
+              "hits": 581
             },
             {
               "file": "aerial-standard.apk",
@@ -1353,7 +1373,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 2322
+              "hits": 2324
             }
           ]
         },
@@ -1710,7 +1730,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 1779
+              "hits": 1780
             },
             {
               "file": "AVBox_1.4.0_win-x64.zip",
@@ -1720,7 +1740,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 981
+              "hits": 983
             }
           ]
         }
@@ -1742,7 +1762,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 1779
+              "hits": 1780
             },
             {
               "file": "AVBox_1.4.0_win-x64.zip",
@@ -1752,7 +1772,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 981
+              "hits": 983
             }
           ]
         }
@@ -1790,7 +1810,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 24302
+              "hits": 24331
             },
             {
               "file": "gkd-v1.13.2.win-x86_64.zip",
@@ -1800,7 +1820,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 639
+              "hits": 640
             }
           ]
         }
@@ -1822,7 +1842,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 24302
+              "hits": 24331
             },
             {
               "file": "gkd-v1.13.2.win-x86_64.zip",
@@ -1832,7 +1852,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 639
+              "hits": 640
             }
           ]
         },
@@ -2440,7 +2460,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 1830
+              "hits": 1873
             },
             {
               "file": "hongguo-v1.2.34-windows-amd64.exe",
@@ -2450,7 +2470,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 4462
+              "hits": 4555
             },
             {
               "file": "hongguo-v1.2.34-windows-amd64.zip",
@@ -2460,7 +2480,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 12095
+              "hits": 12396
             }
           ]
         }
@@ -2482,7 +2502,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 1830
+              "hits": 1873
             },
             {
               "file": "hongguo-v1.2.34-windows-amd64.exe",
@@ -2492,7 +2512,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 4462
+              "hits": 4555
             },
             {
               "file": "hongguo-v1.2.34-windows-amd64.zip",
@@ -2502,7 +2522,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 12095
+              "hits": 12396
             }
           ]
         },
@@ -2522,7 +2542,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 2765
+              "hits": 2769
             },
             {
               "file": "hongguo-v1.2.33-windows-amd64.exe",
@@ -2542,7 +2562,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 21090
+              "hits": 21187
             }
           ]
         },
@@ -2582,7 +2602,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 36425
+              "hits": 36451
             }
           ]
         },
@@ -2602,7 +2622,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 3735
+              "hits": 3736
             },
             {
               "file": "hongguo-v1.2.31-windows-amd64.exe",
@@ -2612,7 +2632,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 13539
+              "hits": 13540
             },
             {
               "file": "hongguo-v1.2.31-windows-amd64.zip",
@@ -2622,7 +2642,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 27031
+              "hits": 27033
             }
           ]
         },
@@ -2662,7 +2682,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 1558
+              "hits": 1559
             }
           ]
         },
@@ -2682,7 +2702,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 4176
+              "hits": 4178
             },
             {
               "file": "hongguo-v1.2.29-macos-universal.zip",
@@ -2712,7 +2732,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 42911
+              "hits": 42912
             }
           ]
         },
@@ -2752,7 +2772,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 23052
+              "hits": 23053
             }
           ]
         },
@@ -2772,7 +2792,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 870
+              "hits": 871
             }
           ]
         },
@@ -2812,7 +2832,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 63875
+              "hits": 63891
             }
           ]
         },
@@ -3012,7 +3032,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 30471
+              "hits": 30472
             }
           ]
         },
@@ -3252,7 +3272,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 14999
+              "hits": 15000
             }
           ]
         }
