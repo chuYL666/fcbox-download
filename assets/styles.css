@@ -677,6 +677,20 @@ button { font-family: inherit; cursor: pointer; }
 }
 .gh-user:hover { border-color: #cbd6e6; color: var(--brand); }
 
+/* 蓝奏云镜像：与 GitHub 主页胶囊同款，但排在它右边、不抢 auto 外边距 */
+.gh-mirror {
+  margin-left: 8px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ink-2);
+  padding: 4px 10px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--card);
+  white-space: nowrap;
+}
+.gh-mirror:hover { border-color: #cbd6e6; color: var(--brand); }
+
 .gh-grid {
   /* 只当容器：卡片按「安装包个数」分组，每组自己是一层网格，
      这样同一行里的卡片高度一致，不会出现 1 个包陪 5 个包那种参差 */
@@ -800,6 +814,11 @@ body.gh-only .extras { display: none; }
   font-variant-numeric: tabular-nums;
 }
 /* 页脚一行：最后同步 · 本站累计下载 N 次 · 反馈问题 */
+#footLanzou::before {
+  content: '·';
+  margin-right: 18px;
+  color: var(--line);
+}
 #footHits::before {
   content: '·';
   margin-right: 18px;
