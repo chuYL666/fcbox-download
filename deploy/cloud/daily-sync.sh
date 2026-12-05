@@ -14,10 +14,12 @@
 set -uo pipefail
 
 HERE="$(cd "$(dirname "$0")" && pwd)"
-ROOT="$(dirname "$HERE")"
-[ -f "$ROOT/env.sh" ] || { echo "找不到 $ROOT/env.sh，先跑 setup-cloud.sh"; exit 2; }
+# env.sh 由 setup-cloud.sh 写在安装根目录，默认 ~/fcbox/env.sh；也可用 FCBOX_ENV 指定
+ENVF="${FCBOX_ENV:-$HOME/fcbox/env.sh}"
+[ -f "$ENVF" ] || ENVF="$HERE/../env.sh"
+[ -f "$ENVF" ] || { echo "找不到 env.sh（试过 ~/fcbox/env.sh 与 $HERE/../env.sh），先跑 setup-cloud.sh"; exit 2; }
 # shellcheck disable=SC1090
-. "$ROOT/env.sh"
+. "$ENVF"
 
 SITE="${FCBOX_SITE_DIR:?}"; APP="${FCBOX_APP_DIR:?}"; PY="${FCBOX_PY:-python3}"
 DO_APP=1; [ "${1:-}" = "--no-app" ] && DO_APP=0
