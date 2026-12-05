@@ -9,3 +9,9 @@ __pycache__/
 *.pyc
 .idea/
 .vscode/
+
+# 云电脑部署包：密钥与压缩包不入库
+deploy/cloud/secrets/
+deploy/cloud/*.tar.gz
+deploy/cloud/.pending-deploy
+deploy/cloud/.last-sync
