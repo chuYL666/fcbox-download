@@ -706,6 +706,11 @@ window.FCBOXDATA = {
       "label": "ES 文件浏览器",
       "file": "EsFileBrowser.apk",
       "url": "https://fchibox-1251779293.cos.ap-guangzhou.myqcloud.com/factory/EsFileBrowser.apk"
+    },
+    {
+      "label": "格兰达驱动",
+      "file": "grandar_driver_v1.16.apk",
+      "url": "./app/grandar_driver_v1.16.apk"
     }
   ],
   "stats": {
@@ -713,6 +718,6 @@ window.FCBOXDATA = {
     "scenarios": 10,
     "packages": 76
   },
-  "updatedAt": "2026-11-29 09:16",
-  "digest": "bb35b8663138"
+  "updatedAt": "2026-12-08 17:27",
+  "digest": "18d7f342118c"
 };
