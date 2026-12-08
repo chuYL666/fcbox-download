@@ -45,6 +45,11 @@ MANUAL_EXTRAS = [
         "url": ("https://fchibox-1251779293.cos.ap-guangzhou.myqcloud.com"
                 "/factory/EsFileBrowser.apk"),
     },
+    {
+        "label": "格兰达驱动",
+        "file": "grandar_driver_v1.16.apk",
+        "url": "./app/grandar_driver_v1.16.apk",
+    },
 ]
 
 # 源文档里没有、但现场需要用到的手工维护应用（每次同步都会保留，追加在表体应用之后）
