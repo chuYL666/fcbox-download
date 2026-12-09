@@ -1,10 +1,10 @@
 {
   "name": "运维通",
   "package": "com.fcbox.apkcatalog",
-  "version": "1.9.58",
-  "versionCode": "69",
-  "size": 12815741,
-  "md5": "649ee00ae74a1a6a50ebc607f5ab6de1",
-  "updatedAt": "2026-12-01T20:37:08+08:00",
+  "version": "1.9.59",
+  "versionCode": "70",
+  "size": 12815786,
+  "md5": "52edc56830264a3d7814e9a8f3e4e3bd",
+  "updatedAt": "2026-12-09T20:31:31+08:00",
   "url": "app/fcbox-catalog.apk"
 }
