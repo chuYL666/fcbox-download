@@ -1,15 +1,15 @@
 {
-  "version": "1.3.22",
-  "notes": "1.3.22 — 2026-12-11\n\n- 共享设备改成和其他设备一样的独立卡片，直接显示在首页网格里：图标、名称、圆形电源键都和自家设备一致，右上角电源键可直接开关（走对方家庭的控制上下文，没给控制权时禁用）。卡片名称后带浅蓝「共享」小标签，一眼和自家设备区分；副标题写明施主与房间。共享设备不再占用底部列表。\n- 数据看板的灯光 / 空调 / 插座清单里，共享设备也能直接开关；带功率统计的设备在副标题末尾追加实时功率（约 10 秒刷新，不额外增加云端请求）。只读的共享设备开关会禁用并提示无控制权。\n- 别人共享过来的摄像头现在也进监控九宫格：以前「跟随单个家庭」时会把虚拟家庭下的共享摄像头过滤掉，现在单家庭模式也保留共享分组，并带「共享」标签与来源。\n- 修复单台共享设备控制读不到的问题：风扇、灯、空调、净化器的 `on` 属性可能不在 `switch` 服务里，现在扩展识别 `fan` / `air-conditioner` / `light` / `air-purifier` 服务，散热风扇等设备在看板里也能正确读状态并开关。\n- 关于页应用名改为 **MiJian-win**（托盘提示、全屏监控标题同步）；数据目录名与仓库地址保持不变。\n- 优化两处设备页错误提示：家庭/账号切换导致的过期提示改为「设备信息已更新，请点『重新连接』刷新」，账号与家庭仍有效时会自动重载并重开设备页（最多自动重试 2 次）；云端数据格式异常的提示改为「云端数据暂时无法解析，请点『重新连接』重试」。",
-  "pub_date": "2026-12-11T13:47:34.181Z",
+  "version": "1.3.24",
+  "notes": "1.3.24 — 2026-12-12\n\n- 「共享设备」入口移到数据看板房间标签行的最右侧并固定：房间再多、横向滚动时也始终可见，不用再拉到列表末尾去找；点击后只看别人共享过来的设备。\n- 房间栏顺序调整为：场景 / 全屋 / 各房间 / 未分配 / 共享设备，共享设备始终排最后一位。",
+  "pub_date": "2026-12-11T16:49:30.491Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://fcbox-apk-center.app.workbuddy.host/gh/mijia-desktop-v1.3.22-windows-x64-setup.exe?sharecode=53XWPMSNJ2",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTFNOTmZJMnFMdTMrQXBwQ0JVQ1pBTlU5UEFqeEJQVTVxQUd0NTRPOEJiYWdqVzNudmhsYXBkaTd3VWFOL1M5SzRieG44cWgrVENmR0xwc2Z3ZURnaXV6QlVBWUdnNHdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTk2ODQ3CWZpbGU6bWlqaWEtZGVza3RvcC12MS4zLjIyLXdpbmRvd3MteDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMy4yMgpGQzVDNWpLaC9SSlZEZnQvaG05bFRhNTUxcGFDT1JxWThWREJZR00yeGpidjlva0FZb1VMNzUzU1BGNzd4eGVia2xOQjZKcUxBNTA2V0ZzOW5JZjVDdz09Cg=="
+      "url": "https://fcbox-apk-center.app.workbuddy.host/gh/mijia-desktop-v1.3.24-windows-x64-setup.exe?sharecode=53XWPMSNJ2",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTFNOTmZJMnFMdXlWQUFla0k0UUhUbHBvaWRBY01WZmRQRXFPSXU2a2tZb1JzSFV0RS9tQjF6QTJ3aGw4UDlaajNGWEJCYktuZHVBaXdIZHR6YWh0bEd5UzM0TDFteUFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDA3NzY5CWZpbGU6bWlqaWEtZGVza3RvcC12MS4zLjI0LXdpbmRvd3MteDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMy4yNAppbG5EUnFxYXAzVTQ3TndSa1dQNDVTTTRTVUt4SUg5MVNCQ3RkeUwvYkE2Tnp3cThzYktYMDJoNWZjYWdsYWFMc0Q3RFFVMCtoM0hlbGJib3ZUblpEUT09Cg=="
     },
     "windows-x86_64-portable": {
-      "url": "https://fcbox-apk-center.app.workbuddy.host/gh/mijia-desktop-v1.3.22-windows-x64-portable.zip?sharecode=53XWPMSNJ2",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTFNOTmZJMnFMdTJJcXNvRlJucGFFd3QrbXI5MW45dzZPNGlaK1loR0JHMGMySUpnSGNjOFpKQ2txMWNXbU8weDJHUjR0ZGY5SHU3ZkE3OXlJNEVCaVVXNTRzWUh0VlFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTk2ODQ4CWZpbGU6bWlqaWEtZGVza3RvcC12MS4zLjIyLXdpbmRvd3MteDY0LXBvcnRhYmxlLnppcAl2ZXJzaW9uOjEuMy4yMgovY05NdkpIdWltM0cvU3NCaVlUdUdYd2c5UzRpYVVlRFk0dUg2dmhzdWZvUWhsU2NNeHplMXNTUEtDN1F3T0VlR21PMjR5bTU3TUpzS084cmgweXJDQT09Cg=="
+      "url": "https://fcbox-apk-center.app.workbuddy.host/gh/mijia-desktop-v1.3.24-windows-x64-portable.zip?sharecode=53XWPMSNJ2",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTFNOTmZJMnFMdXoycGc3WEgwcWhhNTR0ZDdtM21yMUQ0MzdTUEkybWNnTVhEZDNwZE9hSFE5Z3d3bUMzenIzaldlSm9sVVNrY0t5Ziszbnl6VUN3T2ppbVhqRkt3Rmd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDA3NzY5CWZpbGU6bWlqaWEtZGVza3RvcC12MS4zLjI0LXdpbmRvd3MteDY0LXBvcnRhYmxlLnppcAl2ZXJzaW9uOjEuMy4yNAp2VExKdXNVL2UzalNVT0FjQUJmRm5YWXkxUXluelE2ZWlMdHFPOHR6eGprek1mVmtBbHhEOVplaVIwY0dZTU0rd05iMXRsSzlXcDFFZmd4TEVQYnJBZz09Cg=="
     }
   }
 }
