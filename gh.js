@@ -1,14 +1,14 @@
 /* 由 scripts/sync_gh.py 自动生成，请勿手工编辑 */
 window.GHDATA = {
   "user": "chuYL666",
-  "updatedAt": "2026-12-12 09:29",
+  "updatedAt": "2026-12-12 10:36",
   "excluded": [
     "Mihome-PC",
     "OES-NPU"
   ],
   "stats": {
     "repos": 7,
-    "files": 28,
+    "files": 30,
     "mirrored": 3
   },
   "repos": [
@@ -77,6 +77,36 @@ window.GHDATA = {
         }
       ],
       "releases": [
+        {
+          "tag": "v1.3.27",
+          "name": "米家Desktop 1.3.27",
+          "date": "2026-12-12",
+          "body": "1.3.27 — 2026-12-12",
+          "url": "https://github.com/chuYL666/mijia-win/releases/tag/v1.3.27",
+          "pre": false,
+          "assets": [
+            {
+              "file": "mijia-desktop-v1.3.27-windows-x64-portable.zip",
+              "size": 43311847,
+              "kind": "压缩包",
+              "url": "https://github.com/chuYL666/mijia-win/releases/download/v1.3.27/mijia-desktop-v1.3.27-windows-x64-portable.zip",
+              "mirror": "gh/mijia-desktop-v1.3.27-windows-x64-portable.zip",
+              "mirrorSize": 43311847,
+              "sha256": "563f08bca74a04824bd8356c570309312f844da8e2a4469e41c8a1b22d1c9e40",
+              "hits": 0
+            },
+            {
+              "file": "mijia-desktop-v1.3.27-windows-x64-setup.exe",
+              "size": 38737321,
+              "kind": "安装程序",
+              "url": "https://github.com/chuYL666/mijia-win/releases/download/v1.3.27/mijia-desktop-v1.3.27-windows-x64-setup.exe",
+              "mirror": "gh/mijia-desktop-v1.3.27-windows-x64-setup.exe",
+              "mirrorSize": 38737321,
+              "sha256": "01a908acfbfb1f04d3dd53af8047a26ef6f3ae0dc395b8307fbbc6402282b35f",
+              "hits": 0
+            }
+          ]
+        },
         {
           "tag": "v1.3.26",
           "name": "米家Desktop 1.3.26",
