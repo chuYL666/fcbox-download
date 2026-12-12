@@ -1,7 +1,7 @@
 /* 由 scripts/sync_gh.py 自动生成，请勿手工编辑 */
 window.GHDATA = {
   "user": "chuYL666",
-  "updatedAt": "2026-12-12 02:24",
+  "updatedAt": "2026-12-12 09:29",
   "excluded": [
     "Mihome-PC",
     "OES-NPU"
@@ -23,7 +23,7 @@ window.GHDATA = {
       "platforms": [
         "Windows"
       ],
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "stars": 2,
       "url": "https://github.com/chuYL666/mijia-win",
       "files": 3,
@@ -77,6 +77,36 @@ window.GHDATA = {
         }
       ],
       "releases": [
+        {
+          "tag": "v1.3.26",
+          "name": "米家Desktop 1.3.26",
+          "date": "2026-12-12",
+          "body": "1.3.26 — 2026-12-12",
+          "url": "https://github.com/chuYL666/mijia-win/releases/tag/v1.3.26",
+          "pre": false,
+          "assets": [
+            {
+              "file": "mijia-desktop-v1.3.26-windows-x64-portable.zip",
+              "size": 43311105,
+              "kind": "压缩包",
+              "url": "https://github.com/chuYL666/mijia-win/releases/download/v1.3.26/mijia-desktop-v1.3.26-windows-x64-portable.zip",
+              "mirror": "gh/mijia-desktop-v1.3.26-windows-x64-portable.zip",
+              "mirrorSize": 43311105,
+              "sha256": "530efee452101527dd900e1dbc95ffd0bf8357375e132f4b4eb6e7495e90001b",
+              "hits": 0
+            },
+            {
+              "file": "mijia-desktop-v1.3.26-windows-x64-setup.exe",
+              "size": 38743191,
+              "kind": "安装程序",
+              "url": "https://github.com/chuYL666/mijia-win/releases/download/v1.3.26/mijia-desktop-v1.3.26-windows-x64-setup.exe",
+              "mirror": "gh/mijia-desktop-v1.3.26-windows-x64-setup.exe",
+              "mirrorSize": 38743191,
+              "sha256": "a5d5a3c36337400fc1c9e7068c1c518f5f2e42df1e1f10303c957619c81fd6ed",
+              "hits": 0
+            }
+          ]
+        },
         {
           "tag": "v1.3.25",
           "name": "米家Desktop 1.3.25",
