@@ -1,15 +1,15 @@
 {
-  "version": "1.3.27",
-  "notes": "1.3.27 — 2026-12-12\n\n- 共享设备页里的摄像头卡片不再显示绿色电源开关（摄像头无可开关通道），其它共享设备开关保持不变。\n- 共享设备卡片图标统一走云端产品图：单台共享设备也会补拉模型对应的产品图片，与家庭设备卡片同源，不再显示通用示意图。\n- 修复单独打开共享摄像头报「设备信息已更新，请点重新连接」的问题：为单台共享设备的虚拟家庭补等价上下文，并把读帧校验改为可查共享设备表；九宫格打开保持原有正常行为。",
-  "pub_date": "2026-12-12T02:34:06.393Z",
+  "version": "1.3.28",
+  "notes": "1.3.28 — 2026-12-12\n\n- 优化旧款摄像头（老 TUTK 协议，如 chuangmi.camera.ipc019）的提示：卡片页不再显示「此设备协商的视频传输协议尚未接入」，改为说明旧款设备暂不支持实时画面、可在看家助手查看云端录像，并把无效的「重新连接」按钮换成「看云端录像」入口。\n- 九宫格里的旧款摄像头不再误报「无法连接」并反复重试，改为显示「旧款设备 · 打开看云端录像」；这类设备的云端事件录像可正常查看。",
+  "pub_date": "2026-12-12T12:44:30.222Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://fcbox-apk-center.app.workbuddy.host/gh/mijia-desktop-v1.3.27-windows-x64-setup.exe?sharecode=53XWPMSNJ2",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTFNOTmZJMnFMdTFCdnhENW9BSmg3MVUramlOWVlCc3FPT2lQVGdOSTdJQXVFU0dsUkhpQTBzZmt2WkNuRlRrYVNrMnE4Qm9JS0QwSWRteFdhc01iM205MmsraGZHWVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDQyODM5CWZpbGU6bWlqaWEtZGVza3RvcC12MS4zLjI3LXdpbmRvd3MteDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMy4yNwpmbTFsZ3MvczlZOWdqREk3T1graDVVaFR0UnlnSWcrQkp1aHUzZ2pBWWdudHRQRFo1U1JPOEJuMm5TUkdmU3dJVFhKMjdWUmp2RFAzSStGd3kxd21CUT09Cg=="
+      "url": "https://fcbox-apk-center.app.workbuddy.host/gh/mijia-desktop-v1.3.28-windows-x64-setup.exe?sharecode=53XWPMSNJ2",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTFNOTmZJMnFMdTZUQ3ByWFlDVzNEQjJJdTVHZnBna0o2em1tNHhsWjlqMnhKUnNQUjM1QmVIVmp6eTV0RU1nckEwT3lUTUN2N1RHRmtDTXU4QmNIbStNMUdPMGt2dEFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDc5NDY4CWZpbGU6bWlqaWEtZGVza3RvcC12MS4zLjI4LXdpbmRvd3MteDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMy4yOAo2VHU5K0NqbXE5SnArUDhENVc2YnJLWXV0bGg0dTV5a3E0amtndm5UMS9jaFJTL1puM0NNZmlSdHM0Vk9POCt5Ykc1dFNtaU9IUVUzRGJta3diQ0tDZz09Cg=="
     },
     "windows-x86_64-portable": {
-      "url": "https://fcbox-apk-center.app.workbuddy.host/gh/mijia-desktop-v1.3.27-windows-x64-portable.zip?sharecode=53XWPMSNJ2",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTFNOTmZJMnFMdXd5bisrS0RuYU1BaTFTZEQ1UzFuRHAzUDlrZFlML3FvTGlLUXlHaWxyQjZpSEgzdVMwQkFSVVV1ekVrQnFvN3FUbDFFRUhRYUpvdGZJTUI4V01memdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDQyODQwCWZpbGU6bWlqaWEtZGVza3RvcC12MS4zLjI3LXdpbmRvd3MteDY0LXBvcnRhYmxlLnppcAl2ZXJzaW9uOjEuMy4yNwpLdyt4cEE2QUpyOUV1MFVIN1IxeDVnc1M5MmdsWHJ3ZXlKMExZWDkrc1B2dFRJVURiZHFlZ0pudlVrL2FET2ExaytaNEo3c2R3Sm5LUlQvZ2ZIMnREZz09Cg=="
+      "url": "https://fcbox-apk-center.app.workbuddy.host/gh/mijia-desktop-v1.3.28-windows-x64-portable.zip?sharecode=53XWPMSNJ2",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTFNOTmZJMnFMdS9RUmVGeDFVKzNzcWFaeUk0Y0tSZnBoU25KVEZUMVd3QzNXVERJREd3aTRnWFpnUnk4Z2NXcW5QZGcyUHBPL3RsWHBQNGNuZG9YTE1TN3g0NzdTdmdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDc5NDY5CWZpbGU6bWlqaWEtZGVza3RvcC12MS4zLjI4LXdpbmRvd3MteDY0LXBvcnRhYmxlLnppcAl2ZXJzaW9uOjEuMy4yOApaWmhxM0xMekhpT3dvaE01VG15bzU1K0ExMXRWd0FKWHUyeXVLZ0lwQTAxVnV4d2RaRDdlSXlnRk1mUHFXRzZiVDNHUTFGbHM3OGYxNjBhUXVPQ1REQT09Cg=="
     }
   }
 }
