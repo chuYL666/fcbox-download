@@ -1,0 +1,15 @@
+{
+  "version": "1.3.36",
+  "notes": "## 1.3.36 — 2026-12-14\n\n- 摄像头只有「自动 + 流畅」两档的型号（`chuangmi.camera.ipc019`、`021a04` 等）画质菜单把自动档改名为「全分辨率」：这类机型只有全分辨率主码流和流畅子码流两路，下发值 0 就是主码流，只有网络很差时设备才自己降到流畅。支持高清/超清的多档型号仍显示「自动」，因为那些型号的自动会真的动态换档。下发参数没变，工具栏画质按钮也跟着显示新名字。\n- 净水器详情页卡片顺序改为：用水统计 → 用水详情 → 滤芯。滤芯寿命变动慢，挪到最下面，进页面先看到今天的用水和本次出水量。\n- 牙刷类设备的首页卡片会显示剩余电量，如「出租屋客厅 | 电量 92%」。牙刷靠蓝牙上报，平时长期显示离线，电量取云端最近一次记录，所以离线也照样显示；没有读到电量时维持原来的房间 | 离线。\n- 洗衣机/干衣机在洗衣时会于卡片副标题显示「剩余 45 分钟」，暂停也算在洗；预约、待机、保温、完成这些结束态不显示，仍按原来的状态文本走。\n- 电饭锅在烹饪时同样在卡片上显示剩余分钟数，烹饪结束或待机后自动回到原状态文本。",
+  "pub_date": "2026-12-13T17:26:55.117Z",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.3.36/mijia-desktop-v1.3.36-windows-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTFNOTmZJMnFMdTlIVTZrV2xrME9YdDlrRmFiRDdzZmk4aUdJOWhiVjd3MG5yRTN1YkNPM2VyVUNsdFFEZjdmeVIzVmdMNlBxZTM4bkNRZmFsd0ZkQTdMOGdRRW1LSkFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTgyNzkwCWZpbGU6TWlIb21lLXdpbl8xLjMuMzZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMy4zNgpnMXlCYkxXdjhnZUovTElPSGlwNExTWmZjTTV6ZmNWN2tzdHlWNmQvNlJDM1E3VHBmQTZiVjBDOTdFRmVPRVBUelRFeGZ1dThYS2hoS0Q3dXdhcktDUT09Cg=="
+    },
+    "windows-x86_64-portable": {
+      "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.3.36/mijia-desktop-v1.3.36-windows-x64-portable.zip",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTFNOTmZJMnFMdXdpU1Zzd243aDhndlRaejVWMCtiTzc5cXFSbnNSeml5QmtoUEZ3VEdkWUkwVmc4SjZhWnZXVGtyMlZmaWZuYVhkbytZUkZIMkswSVZMQW1VZk40QlFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTgyODE0CWZpbGU6bWlqaWEtZGVza3RvcC12MS4zLjM2LXdpbmRvd3MteDY0LXBvcnRhYmxlLnppcAptZk1QOGVHS1BqdGNJL25LL25PdUdTeitVMEIvNkRYT3FTU0w5eVh5MjRkaWtmS3hHdElyQlFpcVM5Y05aM2xNKzUxblAybjNWUndNMHNzeHh6WjdCUT09Cg=="
+    }
+  }
+}
