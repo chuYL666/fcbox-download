@@ -32,6 +32,7 @@ EXCLUDED = ['Mihome-PC', 'OES-NPU']
 
 # 展示名 / 平台 / 备注：GitHub 描述里常带一长串说明，卡片上要短标题
 TITLES = {
+    'MiHome-win': '米家桌面版',
     'mijia-win': '米家桌面版',
     '-TV': '番茄 TV',
     'AVBox': 'AVBox（TVBox 改版）',
@@ -47,6 +48,7 @@ TITLES = {
 }
 
 PLATFORMS = {
+    'MiHome-win': ['Windows'],
     'mijia-win': ['Windows'],
     '-TV': ['Android TV'],
     'AVBox': ['Android TV'],
