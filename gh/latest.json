@@ -1,15 +1,15 @@
 {
-  "version": "1.3.34",
-  "notes": "1.3.34 — 2026-12-13\n\n- 九宫格入口卡的摄像头数量与数据看板对齐：以前只数本家庭的摄像头，漏掉共享家庭里那台，看板写「监控 6 台」、卡片却写「5 台摄像头」；现在看板、九宫格窗口和入口卡共用同一份名单（含共享摄像头）。\n- 监控墙的格子掉线后又恢复时不再卡在「摄像机离线」：设备重新上线会主动重连一次，离线期间的播放器已经拆掉，不重连就一直黑屏；同一波刷新只重连一次，避免抖动。\n- 监控窗口的花名册从 60 秒对一次改成 15 秒，摄像头掉线或恢复十几秒内就能反映出来。",
-  "pub_date": "2026-12-13T06:47:07.822Z",
+  "version": "1.3.35",
+  "notes": "1.3.35 — 2026-12-13\n\n- 体脂秤详情页接入小米健康云：以后体脂率、肌肉量不会再显示「-」。以前只读设备那一路接口，某次称重没踩到电极（只上传了体重和 BMI）就整片空着；现在缺的成分会用健康云里最近一次完整测量补上，并明确标注「体脂/肌肉为最近一次完整测量值」。同页新增「健康数据」区（近 30 天）：昨晚睡眠（深睡/浅睡/REM 分布、夜醒次数、平均心率血氧呼吸）、心率（均值与最低最高）、步数（今日与日均）、血氧、压力，数据直接来自你账号的小米健康云。\n- 路由器连接设备的列表里，设备名后面标出它连的是哪个频段：2.4G WiFi 或 5G WiFi，连哪个标哪个，离线设备不打标签。频段原本藏在设备的接入事件里，之前的字段一直是空的，所以以前看不到。\n- 小爱音箱播放卡片会显示正在播放的歌名和歌手，字号加大、排版重做；歌名太长时左右来回滚动，不截断。系统开了「减少动态效果」时改为省略号，不会晃。\n- 首页问候语改成五段：6–11 点早上好、11–13 点中午好、13–18 点下午好、18–23 点晚上好、23–6 点半夜好。以前 13 点到 18 点都还叫「中午好」。",
+  "pub_date": "2026-12-13T11:15:41.358Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://fcbox-apk-center.app.workbuddy.host/gh/mijia-desktop-v1.3.34-windows-x64-setup.exe?sharecode=53XWPMSNJ2",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTFNOTmZJMnFMdTZqNk1BNW5DSkRHbTlubkhhODlSYXVJbXNFUkJOalF5aDllTUFPZEdsMWdUSHRFYVVBNXRxTXlsQUFHTlhGa2NLVVJJVjYwbUpnU1NRWFN0S1RyR1FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTQ0MzY0CWZpbGU6bWlqaWEtZGVza3RvcC12MS4zLjM0LXdpbmRvd3MteDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMy4zNApGbGZUN01RQUI1d1dicHU4MGlPK2MzZE8yQ25MVFducm9pUGZTNTJwVXB1eDhGQTBUYWNDRTFLVHNta2Q5dGQzcE9qL0V6YmpxS2JKSXhUNS9Db1BEZz09Cg=="
+      "url": "https://fcbox-apk-center.app.workbuddy.host/gh/mijia-desktop-v1.3.35-windows-x64-setup.exe?sharecode=53XWPMSNJ2",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTFNOTmZJMnFMdTVEU0QvTk45MDFEbDcvZnV1SE1sR1Y0OWVXS3M5VHNvS2QyT2JSVi9NZVhyem1sVG1QYjhIOXkwdFNFR2NScWNFQm9tSHJNcS9mM21BTit2RkVmM2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTYwMjk1CWZpbGU6bWlqaWEtZGVza3RvcC12MS4zLjM1LXdpbmRvd3MteDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMy4zNQpiUVk4ZExjY3lFRmNtZms0OGg1bWdLWWltVFZUUUNrdThBcXZzVFZnWE1DdkNCR0JFOEMwWEErMklTYUJ2T2JuVDJQYk5PVWJieVdjOEtwSHdyL3NCZz09Cg=="
     },
     "windows-x86_64-portable": {
-      "url": "https://fcbox-apk-center.app.workbuddy.host/gh/mijia-desktop-v1.3.34-windows-x64-portable.zip?sharecode=53XWPMSNJ2",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTFNOTmZJMnFMdThSTFN2V3pIcVVPdjJRV2szYXIxNkE4djR2WHkvZ0JLeEgzN1Vsckg4bEJoTWtCZHZFbHNEaU40bWlSN0lHa3NSaEJNUzdjazN6ZGkwcVMyeVU3REF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTQ0MzY0CWZpbGU6bWlqaWEtZGVza3RvcC12MS4zLjM0LXdpbmRvd3MteDY0LXBvcnRhYmxlLnppcAl2ZXJzaW9uOjEuMy4zNApvWjJZeG81ZUZ2NVhjQXlsK0grc3MyQXlHOUV3V3cvQjZpWXZRV3ZFRkNWb1pOQVhZWklPbnduRGFubGNEb1lNZDNVSnRISTM0S3hRVmp3dmdrMVJCQT09Cg=="
+      "url": "https://fcbox-apk-center.app.workbuddy.host/gh/mijia-desktop-v1.3.35-windows-x64-portable.zip?sharecode=53XWPMSNJ2",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTFNOTmZJMnFMdXplNDMrbU1Rb1ZxNnVLOGpjeXdHVVlYeG5zMjh5QjYrbHYvZys2ZUdiYW14cHBacVRteUU3LzlwYVVmUVBkbDVYdkZiSk9vazFHOXF6Z2EzSUxIcVFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTYwMjk1CWZpbGU6bWlqaWEtZGVza3RvcC12MS4zLjM1LXdpbmRvd3MteDY0LXBvcnRhYmxlLnppcAl2ZXJzaW9uOjEuMy4zNQptV2p2Y3Y4bnZnZmhKSm8xWWNsenJqbEZEek5UM2hiREc1ZUswZkdwdHJvVlNUaGl0YVZnaDdUcE9BMmp1c1VUUHlWdlZuajM2U1haTUVYeUtMamFCUT09Cg=="
     }
   }
 }
