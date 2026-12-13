@@ -1,13 +1,13 @@
 {
   "user": "chuYL666",
-  "updatedAt": "2026-12-12 20:47",
+  "updatedAt": "2026-12-13 09:08",
   "excluded": [
     "Mihome-PC",
     "OES-NPU"
   ],
   "stats": {
     "repos": 7,
-    "files": 28,
+    "files": 30,
     "mirrored": 3
   },
   "repos": [
@@ -22,7 +22,7 @@
       "platforms": [
         "Windows"
       ],
-      "updated": "2026-12-12",
+      "updated": "2026-12-13",
       "stars": 2,
       "url": "https://github.com/chuYL666/mijia-win",
       "files": 3,
@@ -30,28 +30,28 @@
       "featured": [
         {
           "line": "通用",
-          "tag": "v1.3.28",
-          "date": "2026-12-12",
-          "url": "https://github.com/chuYL666/mijia-win/releases/tag/v1.3.28",
+          "tag": "v1.3.31",
+          "date": "2026-12-13",
+          "url": "https://github.com/chuYL666/mijia-win/releases/tag/v1.3.31",
           "assets": [
             {
-              "file": "mijia-desktop-v1.3.28-windows-x64-portable.zip",
-              "size": 43312004,
+              "file": "mijia-desktop-v1.3.31-windows-x64-portable.zip",
+              "size": 43336863,
               "kind": "压缩包",
-              "url": "https://github.com/chuYL666/mijia-win/releases/download/v1.3.28/mijia-desktop-v1.3.28-windows-x64-portable.zip",
-              "mirror": "gh/mijia-desktop-v1.3.28-windows-x64-portable.zip",
-              "mirrorSize": 43312004,
-              "sha256": "e2dda2b713df0f9d8137536d98ff20c83d83947d5c84931732ec0df6fd741cbf",
+              "url": "https://github.com/chuYL666/mijia-win/releases/download/v1.3.31/mijia-desktop-v1.3.31-windows-x64-portable.zip",
+              "mirror": "gh/mijia-desktop-v1.3.31-windows-x64-portable.zip",
+              "mirrorSize": 43336863,
+              "sha256": "866843d7b4776393656a90487a36a7ad15851d90470513f44a9a3ccd1c2e5c28",
               "hits": 0
             },
             {
-              "file": "mijia-desktop-v1.3.28-windows-x64-setup.exe",
-              "size": 38738414,
+              "file": "mijia-desktop-v1.3.31-windows-x64-setup.exe",
+              "size": 38758208,
               "kind": "安装程序",
-              "url": "https://github.com/chuYL666/mijia-win/releases/download/v1.3.28/mijia-desktop-v1.3.28-windows-x64-setup.exe",
-              "mirror": "gh/mijia-desktop-v1.3.28-windows-x64-setup.exe",
-              "mirrorSize": 38738414,
-              "sha256": "ec436f347c3c3a1e19ce4e146ff872eea2f0fb4af90a65fb96e548958b7edd93",
+              "url": "https://github.com/chuYL666/mijia-win/releases/download/v1.3.31/mijia-desktop-v1.3.31-windows-x64-setup.exe",
+              "mirror": "gh/mijia-desktop-v1.3.31-windows-x64-setup.exe",
+              "mirrorSize": 38758208,
+              "sha256": "ed05d16f7c513251c44f5d75249d072576448e6b2bb92a57edf7abe7bd9f59d3",
               "hits": 0
             }
           ]
@@ -76,6 +76,36 @@
         }
       ],
       "releases": [
+        {
+          "tag": "v1.3.31",
+          "name": "米家Desktop 1.3.31",
+          "date": "2026-12-13",
+          "body": "1.3.31 — 2026-12-13",
+          "url": "https://github.com/chuYL666/mijia-win/releases/tag/v1.3.31",
+          "pre": false,
+          "assets": [
+            {
+              "file": "mijia-desktop-v1.3.31-windows-x64-portable.zip",
+              "size": 43336863,
+              "kind": "压缩包",
+              "url": "https://github.com/chuYL666/mijia-win/releases/download/v1.3.31/mijia-desktop-v1.3.31-windows-x64-portable.zip",
+              "mirror": "gh/mijia-desktop-v1.3.31-windows-x64-portable.zip",
+              "mirrorSize": 43336863,
+              "sha256": "866843d7b4776393656a90487a36a7ad15851d90470513f44a9a3ccd1c2e5c28",
+              "hits": 0
+            },
+            {
+              "file": "mijia-desktop-v1.3.31-windows-x64-setup.exe",
+              "size": 38758208,
+              "kind": "安装程序",
+              "url": "https://github.com/chuYL666/mijia-win/releases/download/v1.3.31/mijia-desktop-v1.3.31-windows-x64-setup.exe",
+              "mirror": "gh/mijia-desktop-v1.3.31-windows-x64-setup.exe",
+              "mirrorSize": 38758208,
+              "sha256": "ed05d16f7c513251c44f5d75249d072576448e6b2bb92a57edf7abe7bd9f59d3",
+              "hits": 0
+            }
+          ]
+        },
         {
           "tag": "v1.3.28",
           "name": "米家Desktop 1.3.28",
