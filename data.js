@@ -657,6 +657,13 @@ window.FCBOXDATA = {
     },
     {
       "id": "a9",
+      "name": "软件白名单：https://fchibox-1251779293.file.myqcloud.com/factory/face/WhiteListControl_fc1.apk",
+      "desc": "",
+      "owner": "",
+      "packages": []
+    },
+    {
+      "id": "a10",
       "name": "丰巢老驱动",
       "desc": "智能柜5 旧版驱动，新版不兼容时回退用",
       "owner": "何晋",
@@ -671,7 +678,7 @@ window.FCBOXDATA = {
       ]
     },
     {
-      "id": "a10",
+      "id": "a11",
       "name": "智莱驱动",
       "desc": "智莱柜旧版驱动 V6.9.6，新版不兼容时回退用",
       "owner": "何晋",
@@ -687,16 +694,6 @@ window.FCBOXDATA = {
     }
   ],
   "extras": [
-    {
-      "label": "大华监控软件",
-      "file": "dahua.apk",
-      "url": "https://fchibox-1251779293.file.myqcloud.com/factory/fcMonitor/dahua.apk"
-    },
-    {
-      "label": "海康监控软件",
-      "file": "fc-ivms4500.apk",
-      "url": "http://common.fcbox.com/cdn/frontApk/ops/fc-ivms4500.apk"
-    },
     {
       "label": "飞思保活程序",
       "file": "LteKeepAlive_v1.0.7.apk",
@@ -714,10 +711,10 @@ window.FCBOXDATA = {
     }
   ],
   "stats": {
-    "apps": 10,
+    "apps": 11,
     "scenarios": 10,
     "packages": 76
   },
-  "updatedAt": "2026-12-08 17:27",
-  "digest": "18d7f342118c"
+  "updatedAt": "2026-12-14 01:58",
+  "digest": "fc7c299f75cb"
 };
