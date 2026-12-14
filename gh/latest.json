@@ -1,15 +1,15 @@
 {
-  "version": "1.3.36",
-  "notes": "## 1.3.36 — 2026-12-14\n\n- 摄像头只有「自动 + 流畅」两档的型号（`chuangmi.camera.ipc019`、`021a04` 等）画质菜单把自动档改名为「全分辨率」：这类机型只有全分辨率主码流和流畅子码流两路，下发值 0 就是主码流，只有网络很差时设备才自己降到流畅。支持高清/超清的多档型号仍显示「自动」，因为那些型号的自动会真的动态换档。下发参数没变，工具栏画质按钮也跟着显示新名字。\n- 净水器详情页卡片顺序改为：用水统计 → 用水详情 → 滤芯。滤芯寿命变动慢，挪到最下面，进页面先看到今天的用水和本次出水量。\n- 牙刷类设备的首页卡片会显示剩余电量，如「出租屋客厅 | 电量 92%」。牙刷靠蓝牙上报，平时长期显示离线，电量取云端最近一次记录，所以离线也照样显示；没有读到电量时维持原来的房间 | 离线。\n- 洗衣机/干衣机在洗衣时会于卡片副标题显示「剩余 45 分钟」，暂停也算在洗；预约、待机、保温、完成这些结束态不显示，仍按原来的状态文本走。\n- 电饭锅在烹饪时同样在卡片上显示剩余分钟数，烹饪结束或待机后自动回到原状态文本。",
-  "pub_date": "2026-12-13T17:26:55.117Z",
+  "version": "1.3.44",
+  "notes": "1.3.44 — 2026-12-14\n\n- 洗衣机、干衣机、电饭锅（含压力锅、电磁炉、空气炸锅等厨房烹饪设备）工作结束后也会在右下角弹气泡提醒了：在看板「在线设备」清单里，这类设备右侧多了一个铃铛开关（默认关闭，按账号和家庭分别记住，点亮后生效，生效期间可在清单里随时关掉）。打开后每 30 秒检查一次状态，先看到设备在工作、下一轮读到它已经结束且不是取消或故障时，弹一条「XXX 工作完成」气泡，点气泡直接打开这台设备的页面；电饭锅煮完进入保温会写「烹饪已完成，已进入保温」。气泡停留时长沿用监控清单里的 7 秒 / 25 秒设置。",
+  "pub_date": "2026-12-14T14:12:13.145Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.3.36/mijia-desktop-v1.3.36-windows-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTFNOTmZJMnFMdTlIVTZrV2xrME9YdDlrRmFiRDdzZmk4aUdJOWhiVjd3MG5yRTN1YkNPM2VyVUNsdFFEZjdmeVIzVmdMNlBxZTM4bkNRZmFsd0ZkQTdMOGdRRW1LSkFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTgyNzkwCWZpbGU6TWlIb21lLXdpbl8xLjMuMzZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMy4zNgpnMXlCYkxXdjhnZUovTElPSGlwNExTWmZjTTV6ZmNWN2tzdHlWNmQvNlJDM1E3VHBmQTZiVjBDOTdFRmVPRVBUelRFeGZ1dThYS2hoS0Q3dXdhcktDUT09Cg=="
+      "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.3.44/mijia-desktop-v1.3.44-windows-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTFNOTmZJMnFMdXluc1Y1TGQ2bU13aDlnUnR2Q0tQZGtFb0RzK2pMYkgxczhsZWlFMENVYnRPeVk2QkZDVlkrWG1WMVZKaVpNSE9YV21YaWVKRlc0MW51YnhMRUU2c1FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjU3NDU4CWZpbGU6bWlqaWEtZGVza3RvcC12MS4zLjQ0LXdpbmRvd3MteDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMy40NAo0OUw4SUNMVzVwQm8vVmdJNlp2TG5tMk5pZ2sycHgra1pydWtiMDUvU2Z1WDVVTzdGMFdka2x4cjF5Qm9JQzF0a1J6Y3ZTbGtIZXh4UFBDdmozZEdDdz09Cg=="
     },
     "windows-x86_64-portable": {
-      "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.3.36/mijia-desktop-v1.3.36-windows-x64-portable.zip",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTFNOTmZJMnFMdXdpU1Zzd243aDhndlRaejVWMCtiTzc5cXFSbnNSeml5QmtoUEZ3VEdkWUkwVmc4SjZhWnZXVGtyMlZmaWZuYVhkbytZUkZIMkswSVZMQW1VZk40QlFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTgyODE0CWZpbGU6bWlqaWEtZGVza3RvcC12MS4zLjM2LXdpbmRvd3MteDY0LXBvcnRhYmxlLnppcAptZk1QOGVHS1BqdGNJL25LL25PdUdTeitVMEIvNkRYT3FTU0w5eVh5MjRkaWtmS3hHdElyQlFpcVM5Y05aM2xNKzUxblAybjNWUndNMHNzeHh6WjdCUT09Cg=="
+      "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.3.44/mijia-desktop-v1.3.44-windows-x64-portable.zip",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTFNOTmZJMnFMdTd6NzVTbHFWTk5WYVhUSHVONGNLcG12TnZ5em9BUVJ4WXB0L0hyK3hRV2NxZFdDT3prS1Y0NUFsWktSL0ViZGFVZStrNTJEdnUzbVVzTWl2ZGNMR2c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjU3NDU4CWZpbGU6bWlqaWEtZGVza3RvcC12MS4zLjQ0LXdpbmRvd3MteDY0LXBvcnRhYmxlLnppcAl2ZXJzaW9uOjEuMy40NAppRStZb0MvWEVYc2dBeUpXWTFXbkh2V1BoYk4xQXlIbSsybFRNUWRXZFpNeTV1cVN6WmFFSEFtckRoL0t2K3FNZE9mNG93S0JTOENMZ1ZzVHpReG1Cdz09Cg=="
     }
   }
 }
