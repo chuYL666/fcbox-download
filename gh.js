@@ -1,7 +1,7 @@
 /* 由 scripts/sync_gh.py 自动生成，请勿手工编辑 */
 window.GHDATA = {
   "user": "chuYL666",
-  "updatedAt": "2026-12-15 08:56",
+  "updatedAt": "2026-12-16 02:33",
   "excluded": [
     "Mihome-PC",
     "OES-NPU"
@@ -23,7 +23,7 @@ window.GHDATA = {
       "platforms": [
         "Windows"
       ],
-      "updated": "2026-12-14",
+      "updated": "2026-12-15",
       "stars": 2,
       "url": "https://github.com/chuYL666/MiHome-win",
       "files": 2,
@@ -31,34 +31,64 @@ window.GHDATA = {
       "featured": [
         {
           "line": "通用",
-          "tag": "v1.3.45",
-          "date": "2026-12-14",
-          "url": "https://github.com/chuYL666/MiHome-win/releases/tag/v1.3.45",
+          "tag": "v1.3.59",
+          "date": "2026-12-15",
+          "url": "https://github.com/chuYL666/MiHome-win/releases/tag/v1.3.59",
           "assets": [
             {
-              "file": "mijia-desktop-v1.3.45-windows-x64-portable.zip",
-              "size": 43114981,
+              "file": "mijia-desktop-v1.3.59-windows-x64-portable.zip",
+              "size": 43236280,
               "kind": "压缩包",
-              "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.3.45/mijia-desktop-v1.3.45-windows-x64-portable.zip",
-              "mirror": "gh/mijia-desktop-v1.3.45-windows-x64-portable.zip",
-              "mirrorSize": 43114981,
-              "sha256": "f20e0817a40bc9030e9627114d58e5df223982f05895acf5921192d652755652",
+              "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.3.59/mijia-desktop-v1.3.59-windows-x64-portable.zip",
+              "mirror": "gh/mijia-desktop-v1.3.59-windows-x64-portable.zip",
+              "mirrorSize": 43236280,
+              "sha256": "381900028984b053b37c2679b6b1a33f3e28437ab8576f87d48a5646e64a4ed3",
               "hits": 0
             },
             {
-              "file": "mijia-desktop-v1.3.45-windows-x64-setup.exe",
-              "size": 38609950,
+              "file": "mijia-desktop-v1.3.59-windows-x64-setup.exe",
+              "size": 38696367,
               "kind": "安装程序",
-              "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.3.45/mijia-desktop-v1.3.45-windows-x64-setup.exe",
-              "mirror": "gh/mijia-desktop-v1.3.45-windows-x64-setup.exe",
-              "mirrorSize": 38609950,
-              "sha256": "21d000d98d7c44adec369689fed2c93777280e6f5fa3b726e990a52236933610",
+              "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.3.59/mijia-desktop-v1.3.59-windows-x64-setup.exe",
+              "mirror": "gh/mijia-desktop-v1.3.59-windows-x64-setup.exe",
+              "mirrorSize": 38696367,
+              "sha256": "cd79dd894c3e90191a8d0c10f0fec6ae2b6db527eef07af2b754d950598fd55d",
               "hits": 0
             }
           ]
         }
       ],
       "releases": [
+        {
+          "tag": "v1.3.59",
+          "name": "MiHome-win v1.3.59",
+          "date": "2026-12-15",
+          "body": "## 1.3.59 — 2026-12-16\r",
+          "url": "https://github.com/chuYL666/MiHome-win/releases/tag/v1.3.59",
+          "pre": false,
+          "assets": [
+            {
+              "file": "mijia-desktop-v1.3.59-windows-x64-portable.zip",
+              "size": 43236280,
+              "kind": "压缩包",
+              "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.3.59/mijia-desktop-v1.3.59-windows-x64-portable.zip",
+              "mirror": "gh/mijia-desktop-v1.3.59-windows-x64-portable.zip",
+              "mirrorSize": 43236280,
+              "sha256": "381900028984b053b37c2679b6b1a33f3e28437ab8576f87d48a5646e64a4ed3",
+              "hits": 0
+            },
+            {
+              "file": "mijia-desktop-v1.3.59-windows-x64-setup.exe",
+              "size": 38696367,
+              "kind": "安装程序",
+              "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.3.59/mijia-desktop-v1.3.59-windows-x64-setup.exe",
+              "mirror": "gh/mijia-desktop-v1.3.59-windows-x64-setup.exe",
+              "mirrorSize": 38696367,
+              "sha256": "cd79dd894c3e90191a8d0c10f0fec6ae2b6db527eef07af2b754d950598fd55d",
+              "hits": 0
+            }
+          ]
+        },
         {
           "tag": "v1.3.45",
           "name": "MiHome-win v1.3.45",
@@ -72,9 +102,9 @@ window.GHDATA = {
               "size": 43114981,
               "kind": "压缩包",
               "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.3.45/mijia-desktop-v1.3.45-windows-x64-portable.zip",
-              "mirror": "gh/mijia-desktop-v1.3.45-windows-x64-portable.zip",
-              "mirrorSize": 43114981,
-              "sha256": "f20e0817a40bc9030e9627114d58e5df223982f05895acf5921192d652755652",
+              "mirror": "",
+              "mirrorSize": 0,
+              "sha256": "",
               "hits": 0
             },
             {
@@ -82,9 +112,9 @@ window.GHDATA = {
               "size": 38609950,
               "kind": "安装程序",
               "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.3.45/mijia-desktop-v1.3.45-windows-x64-setup.exe",
-              "mirror": "gh/mijia-desktop-v1.3.45-windows-x64-setup.exe",
-              "mirrorSize": 38609950,
-              "sha256": "21d000d98d7c44adec369689fed2c93777280e6f5fa3b726e990a52236933610",
+              "mirror": "",
+              "mirrorSize": 0,
+              "sha256": "",
               "hits": 0
             }
           ]
