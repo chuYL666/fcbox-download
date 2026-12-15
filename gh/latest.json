@@ -1,15 +1,15 @@
 {
-  "version": "1.3.44",
-  "notes": "1.3.44 — 2026-12-14\n\n- 洗衣机、干衣机、电饭锅（含压力锅、电磁炉、空气炸锅等厨房烹饪设备）工作结束后也会在右下角弹气泡提醒了：在看板「在线设备」清单里，这类设备右侧多了一个铃铛开关（默认关闭，按账号和家庭分别记住，点亮后生效，生效期间可在清单里随时关掉）。打开后每 30 秒检查一次状态，先看到设备在工作、下一轮读到它已经结束且不是取消或故障时，弹一条「XXX 工作完成」气泡，点气泡直接打开这台设备的页面；电饭锅煮完进入保温会写「烹饪已完成，已进入保温」。气泡停留时长沿用监控清单里的 7 秒 / 25 秒设置。",
-  "pub_date": "2026-12-14T14:12:13.145Z",
+  "version": "1.3.45",
+  "notes": "1.3.45 — 2026-12-15\r\n\r\n- 数据看板「在线设备」标题右侧的台数改成显示实际在线数（如 23 / 33 台），不再跟着在线/离线筛选显示成 33 / 33 台；筛选按钮上的在线、离线数量不变。\r\n- 「在线设备」等清单里离线设备的铃铛和「离线」文字位置对调：离线行现在是铃铛在前、「离线」在最后，和在线设备的右侧区域保持统一排布。\r\n- 带变焦功能的摄像头（如小米室外摄像机 CW700S，`isa.camera.hlzoom`）支持在电脑上变焦了：设备页工具栏新增变焦按钮，点开是 1×–9× 倍率滑杆和 ±0.5× 微调，拖动松手后通过摄像机原生的变焦协议（命令 530，倍率×10）下发；1×–2.7× 用短焦、2.8× 起由摄像机固件自动切到长焦镜头，最多 9×。共享只读的摄像头不会开放变焦，其他没有核实变焦协议的机型也不显示这个按钮。",
+  "pub_date": "2026-12-14T20:21:20.901Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.3.44/mijia-desktop-v1.3.44-windows-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTFNOTmZJMnFMdXluc1Y1TGQ2bU13aDlnUnR2Q0tQZGtFb0RzK2pMYkgxczhsZWlFMENVYnRPeVk2QkZDVlkrWG1WMVZKaVpNSE9YV21YaWVKRlc0MW51YnhMRUU2c1FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjU3NDU4CWZpbGU6bWlqaWEtZGVza3RvcC12MS4zLjQ0LXdpbmRvd3MteDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMy40NAo0OUw4SUNMVzVwQm8vVmdJNlp2TG5tMk5pZ2sycHgra1pydWtiMDUvU2Z1WDVVTzdGMFdka2x4cjF5Qm9JQzF0a1J6Y3ZTbGtIZXh4UFBDdmozZEdDdz09Cg=="
+      "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.3.45/mijia-desktop-v1.3.45-windows-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTFNOTmZJMnFMdS83ZExRa3I4UjdrQmFHQ3Z0cWV1ZEJpSG9QK1AwVk45VVdmZU1rY3hpVDZkaVRHdWpaTVRZbU1Oamc0a09mOEd6ZjN2TjRiVVNzMGV5bmpIRHRZYkFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mjc5NjIzCWZpbGU6bWlqaWEtZGVza3RvcC12MS4zLjQ1LXdpbmRvd3MteDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMy40NQpEWWJEbVY4Kzl4RXJPcDNuN1pMZjlMclRXZm94a1RCaXZpQlJmNitZcEpIWjVTTzAxUmdoV0QyWlZZNFhaczNRbEwwcUY1MWpBK2x1UlRJTktmOVpBUT09Cg=="
     },
     "windows-x86_64-portable": {
-      "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.3.44/mijia-desktop-v1.3.44-windows-x64-portable.zip",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTFNOTmZJMnFMdTd6NzVTbHFWTk5WYVhUSHVONGNLcG12TnZ5em9BUVJ4WXB0L0hyK3hRV2NxZFdDT3prS1Y0NUFsWktSL0ViZGFVZStrNTJEdnUzbVVzTWl2ZGNMR2c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjU3NDU4CWZpbGU6bWlqaWEtZGVza3RvcC12MS4zLjQ0LXdpbmRvd3MteDY0LXBvcnRhYmxlLnppcAl2ZXJzaW9uOjEuMy40NAppRStZb0MvWEVYc2dBeUpXWTFXbkh2V1BoYk4xQXlIbSsybFRNUWRXZFpNeTV1cVN6WmFFSEFtckRoL0t2K3FNZE9mNG93S0JTOENMZ1ZzVHpReG1Cdz09Cg=="
+      "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.3.45/mijia-desktop-v1.3.45-windows-x64-portable.zip",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTFNOTmZJMnFMdTZmMWN6WXAwaWRGR2RaWEViSkpMVWJ5b0ZZRVNMMGlrcjJiTVZ6QjkrVFUrV3RSUm9kUEEvNnhmcElDbEdvcXdCVWNYN3pUTjBJc2prZHVjK24wdmdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mjc5NjI0CWZpbGU6bWlqaWEtZGVza3RvcC12MS4zLjQ1LXdpbmRvd3MteDY0LXBvcnRhYmxlLnppcAl2ZXJzaW9uOjEuMy40NQo0WHJBMzR6RW9jR1FONU5DOGw1VUNOY0JNelFqenhXaUE0YjY1djdyT0VTbGJ5TnRRKzhscnlsaHBMUVVxZXpUdGRESVBhbmxRS0tYWUs5dEJFUW5BUT09Cg=="
     }
   }
 }
