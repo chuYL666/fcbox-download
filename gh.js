@@ -1,7 +1,7 @@
 /* 由 scripts/sync_gh.py 自动生成，请勿手工编辑 */
 window.GHDATA = {
   "user": "chuYL666",
-  "updatedAt": "2026-12-16 02:33",
+  "updatedAt": "2026-12-16 02:42",
   "excluded": [
     "Mihome-PC",
     "OES-NPU"
@@ -24,7 +24,7 @@ window.GHDATA = {
         "Windows"
       ],
       "updated": "2026-12-15",
-      "stars": 2,
+      "stars": 3,
       "url": "https://github.com/chuYL666/MiHome-win",
       "files": 2,
       "mirrored": 2,
@@ -43,7 +43,7 @@ window.GHDATA = {
               "mirror": "gh/mijia-desktop-v1.3.59-windows-x64-portable.zip",
               "mirrorSize": 43236280,
               "sha256": "381900028984b053b37c2679b6b1a33f3e28437ab8576f87d48a5646e64a4ed3",
-              "hits": 0
+              "hits": 1
             },
             {
               "file": "mijia-desktop-v1.3.59-windows-x64-setup.exe",
@@ -53,7 +53,7 @@ window.GHDATA = {
               "mirror": "gh/mijia-desktop-v1.3.59-windows-x64-setup.exe",
               "mirrorSize": 38696367,
               "sha256": "cd79dd894c3e90191a8d0c10f0fec6ae2b6db527eef07af2b754d950598fd55d",
-              "hits": 0
+              "hits": 1
             }
           ]
         }
@@ -75,7 +75,7 @@ window.GHDATA = {
               "mirror": "gh/mijia-desktop-v1.3.59-windows-x64-portable.zip",
               "mirrorSize": 43236280,
               "sha256": "381900028984b053b37c2679b6b1a33f3e28437ab8576f87d48a5646e64a4ed3",
-              "hits": 0
+              "hits": 1
             },
             {
               "file": "mijia-desktop-v1.3.59-windows-x64-setup.exe",
@@ -85,37 +85,157 @@ window.GHDATA = {
               "mirror": "gh/mijia-desktop-v1.3.59-windows-x64-setup.exe",
               "mirrorSize": 38696367,
               "sha256": "cd79dd894c3e90191a8d0c10f0fec6ae2b6db527eef07af2b754d950598fd55d",
-              "hits": 0
+              "hits": 1
             }
           ]
         },
         {
-          "tag": "v1.3.45",
-          "name": "MiHome-win v1.3.45",
-          "date": "2026-12-14",
-          "body": "## 1.3.45 — 2026-12-15\r",
-          "url": "https://github.com/chuYL666/MiHome-win/releases/tag/v1.3.45",
+          "tag": "v1.3.58",
+          "name": "MiHome-win v1.3.58",
+          "date": "2026-12-15",
+          "body": "## 1.3.58 — 2026-12-16\r",
+          "url": "https://github.com/chuYL666/MiHome-win/releases/tag/v1.3.58",
           "pre": false,
           "assets": [
             {
-              "file": "mijia-desktop-v1.3.45-windows-x64-portable.zip",
-              "size": 43114981,
+              "file": "mijia-desktop-v1.3.58-windows-x64-portable.zip",
+              "size": 43236270,
               "kind": "压缩包",
-              "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.3.45/mijia-desktop-v1.3.45-windows-x64-portable.zip",
+              "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.3.58/mijia-desktop-v1.3.58-windows-x64-portable.zip",
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 0
+              "hits": 1
             },
             {
-              "file": "mijia-desktop-v1.3.45-windows-x64-setup.exe",
-              "size": 38609950,
+              "file": "mijia-desktop-v1.3.58-windows-x64-setup.exe",
+              "size": 38697807,
               "kind": "安装程序",
-              "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.3.45/mijia-desktop-v1.3.45-windows-x64-setup.exe",
+              "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.3.58/mijia-desktop-v1.3.58-windows-x64-setup.exe",
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 0
+              "hits": 1
+            }
+          ]
+        },
+        {
+          "tag": "v1.3.57",
+          "name": "MiHome-win v1.3.57",
+          "date": "2026-12-15",
+          "body": "## 1.3.57 — 2026-12-16\r",
+          "url": "https://github.com/chuYL666/MiHome-win/releases/tag/v1.3.57",
+          "pre": false,
+          "assets": [
+            {
+              "file": "mijia-desktop-v1.3.57-windows-x64-portable.zip",
+              "size": 43235039,
+              "kind": "压缩包",
+              "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.3.57/mijia-desktop-v1.3.57-windows-x64-portable.zip",
+              "mirror": "",
+              "mirrorSize": 0,
+              "sha256": "",
+              "hits": 1
+            },
+            {
+              "file": "mijia-desktop-v1.3.57-windows-x64-setup.exe",
+              "size": 38697549,
+              "kind": "安装程序",
+              "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.3.57/mijia-desktop-v1.3.57-windows-x64-setup.exe",
+              "mirror": "",
+              "mirrorSize": 0,
+              "sha256": "",
+              "hits": 2
+            }
+          ]
+        },
+        {
+          "tag": "v1.3.56",
+          "name": "MiHome-win v1.3.56",
+          "date": "2026-12-15",
+          "body": "## 1.3.56 — 2026-12-16\r",
+          "url": "https://github.com/chuYL666/MiHome-win/releases/tag/v1.3.56",
+          "pre": false,
+          "assets": [
+            {
+              "file": "mijia-desktop-v1.3.56-windows-x64-portable.zip",
+              "size": 43236675,
+              "kind": "压缩包",
+              "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.3.56/mijia-desktop-v1.3.56-windows-x64-portable.zip",
+              "mirror": "",
+              "mirrorSize": 0,
+              "sha256": "",
+              "hits": 1
+            },
+            {
+              "file": "mijia-desktop-v1.3.56-windows-x64-setup.exe",
+              "size": 38695568,
+              "kind": "安装程序",
+              "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.3.56/mijia-desktop-v1.3.56-windows-x64-setup.exe",
+              "mirror": "",
+              "mirrorSize": 0,
+              "sha256": "",
+              "hits": 4
+            }
+          ]
+        },
+        {
+          "tag": "v1.3.55",
+          "name": "MiHome-win v1.3.55",
+          "date": "2026-12-15",
+          "body": "## 1.3.55 — 2026-12-15\r",
+          "url": "https://github.com/chuYL666/MiHome-win/releases/tag/v1.3.55",
+          "pre": false,
+          "assets": [
+            {
+              "file": "mijia-desktop-v1.3.55-windows-x64-portable.zip",
+              "size": 43233368,
+              "kind": "压缩包",
+              "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.3.55/mijia-desktop-v1.3.55-windows-x64-portable.zip",
+              "mirror": "",
+              "mirrorSize": 0,
+              "sha256": "",
+              "hits": 2
+            },
+            {
+              "file": "mijia-desktop-v1.3.55-windows-x64-setup.exe",
+              "size": 38687881,
+              "kind": "安装程序",
+              "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.3.55/mijia-desktop-v1.3.55-windows-x64-setup.exe",
+              "mirror": "",
+              "mirrorSize": 0,
+              "sha256": "",
+              "hits": 3
+            }
+          ]
+        },
+        {
+          "tag": "v1.3.53",
+          "name": "MiHome-win v1.3.53",
+          "date": "2026-12-15",
+          "body": "## 1.3.53 — 2026-12-15\r",
+          "url": "https://github.com/chuYL666/MiHome-win/releases/tag/v1.3.53",
+          "pre": false,
+          "assets": [
+            {
+              "file": "mijia-desktop-v1.3.53-windows-x64-portable.zip",
+              "size": 43227750,
+              "kind": "压缩包",
+              "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.3.53/mijia-desktop-v1.3.53-windows-x64-portable.zip",
+              "mirror": "",
+              "mirrorSize": 0,
+              "sha256": "",
+              "hits": 2
+            },
+            {
+              "file": "mijia-desktop-v1.3.53-windows-x64-setup.exe",
+              "size": 38690721,
+              "kind": "安装程序",
+              "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.3.53/mijia-desktop-v1.3.53-windows-x64-setup.exe",
+              "mirror": "",
+              "mirrorSize": 0,
+              "sha256": "",
+              "hits": 5
             }
           ]
         }
@@ -141,69 +261,69 @@ window.GHDATA = {
       "featured": [
         {
           "line": "Android",
-          "tag": "v1.0.32-release",
-          "date": "2026-12-14",
-          "url": "https://github.com/my-name-is-alan/iDuanJu/releases/tag/v1.0.32-release",
+          "tag": "v1.0.34-release",
+          "date": "2026-12-15",
+          "url": "https://github.com/my-name-is-alan/iDuanJu/releases/tag/v1.0.34-release",
           "assets": [
             {
-              "file": "iDuanJu-1.0.32-release-android.apk",
-              "size": 63734785,
+              "file": "iDuanJu-1.0.34-release-android.apk",
+              "size": 65533532,
               "kind": "安卓安装包",
-              "url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.32-release/iDuanJu-1.0.32-release-android.apk",
+              "url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.34-release/iDuanJu-1.0.34-release-android.apk",
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 232
+              "hits": 548
             },
             {
-              "file": "iDuanJu-1.0.32-release-macos-arm64.dmg",
-              "size": 65585681,
+              "file": "iDuanJu-1.0.34-release-macos-arm64.dmg",
+              "size": 65168787,
               "kind": "磁盘映像",
-              "url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.32-release/iDuanJu-1.0.32-release-macos-arm64.dmg",
+              "url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.34-release/iDuanJu-1.0.34-release-macos-arm64.dmg",
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
               "hits": 6
             },
             {
-              "file": "iDuanJu-1.0.32-release-macos-x86_64.dmg",
-              "size": 65729700,
+              "file": "iDuanJu-1.0.34-release-macos-x86_64.dmg",
+              "size": 65306304,
               "kind": "磁盘映像",
-              "url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.32-release/iDuanJu-1.0.32-release-macos-x86_64.dmg",
+              "url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.34-release/iDuanJu-1.0.34-release-macos-x86_64.dmg",
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 6
+              "hits": 5
             },
             {
-              "file": "iDuanJu-1.0.32-release-windows-x64-setup.exe",
-              "size": 42033171,
+              "file": "iDuanJu-1.0.34-release-windows-x64-setup.exe",
+              "size": 41882948,
               "kind": "安装程序",
-              "url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.32-release/iDuanJu-1.0.32-release-windows-x64-setup.exe",
+              "url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.34-release/iDuanJu-1.0.34-release-windows-x64-setup.exe",
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 8
+              "hits": 44
             },
             {
-              "file": "iDuanJu-1.0.32-release-windows-x64.zip",
-              "size": 56531394,
+              "file": "iDuanJu-1.0.34-release-windows-x64.zip",
+              "size": 56294808,
               "kind": "压缩包",
-              "url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.32-release/iDuanJu-1.0.32-release-windows-x64.zip",
+              "url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.34-release/iDuanJu-1.0.34-release-windows-x64.zip",
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 19
+              "hits": 25
             },
             {
-              "file": "STV-1.0.32b33-unsigned.ipa",
-              "size": 62514322,
+              "file": "STV-1.0.34b35-unsigned.ipa",
+              "size": 55438470,
               "kind": "iOS 安装包",
-              "url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.32-release/STV-1.0.32b33-unsigned.ipa",
+              "url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.34-release/STV-1.0.34b35-unsigned.ipa",
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 67
+              "hits": 217
             }
           ]
         },
@@ -251,12 +371,152 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 90
+              "hits": 91
             }
           ]
         }
       ],
       "releases": [
+        {
+          "tag": "v1.0.34-release",
+          "name": "i短剧 1.0.34 (iOS / Android / macOS / Windows · v1.0.34-release)",
+          "date": "2026-12-15",
+          "body": "### 更新内容",
+          "url": "https://github.com/my-name-is-alan/iDuanJu/releases/tag/v1.0.34-release",
+          "pre": false,
+          "assets": [
+            {
+              "file": "iDuanJu-1.0.34-release-android.apk",
+              "size": 65533532,
+              "kind": "安卓安装包",
+              "url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.34-release/iDuanJu-1.0.34-release-android.apk",
+              "mirror": "",
+              "mirrorSize": 0,
+              "sha256": "",
+              "hits": 548
+            },
+            {
+              "file": "iDuanJu-1.0.34-release-macos-arm64.dmg",
+              "size": 65168787,
+              "kind": "磁盘映像",
+              "url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.34-release/iDuanJu-1.0.34-release-macos-arm64.dmg",
+              "mirror": "",
+              "mirrorSize": 0,
+              "sha256": "",
+              "hits": 6
+            },
+            {
+              "file": "iDuanJu-1.0.34-release-macos-x86_64.dmg",
+              "size": 65306304,
+              "kind": "磁盘映像",
+              "url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.34-release/iDuanJu-1.0.34-release-macos-x86_64.dmg",
+              "mirror": "",
+              "mirrorSize": 0,
+              "sha256": "",
+              "hits": 5
+            },
+            {
+              "file": "iDuanJu-1.0.34-release-windows-x64-setup.exe",
+              "size": 41882948,
+              "kind": "安装程序",
+              "url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.34-release/iDuanJu-1.0.34-release-windows-x64-setup.exe",
+              "mirror": "",
+              "mirrorSize": 0,
+              "sha256": "",
+              "hits": 44
+            },
+            {
+              "file": "iDuanJu-1.0.34-release-windows-x64.zip",
+              "size": 56294808,
+              "kind": "压缩包",
+              "url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.34-release/iDuanJu-1.0.34-release-windows-x64.zip",
+              "mirror": "",
+              "mirrorSize": 0,
+              "sha256": "",
+              "hits": 25
+            },
+            {
+              "file": "STV-1.0.34b35-unsigned.ipa",
+              "size": 55438470,
+              "kind": "iOS 安装包",
+              "url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.34-release/STV-1.0.34b35-unsigned.ipa",
+              "mirror": "",
+              "mirrorSize": 0,
+              "sha256": "",
+              "hits": 217
+            }
+          ]
+        },
+        {
+          "tag": "v1.0.33-release",
+          "name": "i短剧 1.0.33 (iOS / Android / macOS / Windows · v1.0.33-release)",
+          "date": "2026-12-15",
+          "body": "### 更新内容",
+          "url": "https://github.com/my-name-is-alan/iDuanJu/releases/tag/v1.0.33-release",
+          "pre": false,
+          "assets": [
+            {
+              "file": "iDuanJu-1.0.33-release-android.apk",
+              "size": 63734774,
+              "kind": "安卓安装包",
+              "url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.33-release/iDuanJu-1.0.33-release-android.apk",
+              "mirror": "",
+              "mirrorSize": 0,
+              "sha256": "",
+              "hits": 266
+            },
+            {
+              "file": "iDuanJu-1.0.33-release-macos-arm64.dmg",
+              "size": 65583727,
+              "kind": "磁盘映像",
+              "url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.33-release/iDuanJu-1.0.33-release-macos-arm64.dmg",
+              "mirror": "",
+              "mirrorSize": 0,
+              "sha256": "",
+              "hits": 4
+            },
+            {
+              "file": "iDuanJu-1.0.33-release-macos-x86_64.dmg",
+              "size": 66397369,
+              "kind": "磁盘映像",
+              "url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.33-release/iDuanJu-1.0.33-release-macos-x86_64.dmg",
+              "mirror": "",
+              "mirrorSize": 0,
+              "sha256": "",
+              "hits": 3
+            },
+            {
+              "file": "iDuanJu-1.0.33-release-windows-x64-setup.exe",
+              "size": 42034117,
+              "kind": "安装程序",
+              "url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.33-release/iDuanJu-1.0.33-release-windows-x64-setup.exe",
+              "mirror": "",
+              "mirrorSize": 0,
+              "sha256": "",
+              "hits": 47
+            },
+            {
+              "file": "iDuanJu-1.0.33-release-windows-x64.zip",
+              "size": 56531137,
+              "kind": "压缩包",
+              "url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.33-release/iDuanJu-1.0.33-release-windows-x64.zip",
+              "mirror": "",
+              "mirrorSize": 0,
+              "sha256": "",
+              "hits": 17
+            },
+            {
+              "file": "STV-1.0.33b34-unsigned.ipa",
+              "size": 62567903,
+              "kind": "iOS 安装包",
+              "url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.33-release/STV-1.0.33b34-unsigned.ipa",
+              "mirror": "",
+              "mirrorSize": 0,
+              "sha256": "",
+              "hits": 70
+            }
+          ]
+        },
         {
           "tag": "v1.0.32-release",
           "name": "i短剧 1.0.32 (iOS / Android / macOS / Windows · v1.0.32-release)",
@@ -273,7 +533,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 232
+              "hits": 991
             },
             {
               "file": "iDuanJu-1.0.32-release-macos-arm64.dmg",
@@ -283,7 +543,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 6
+              "hits": 18
             },
             {
               "file": "iDuanJu-1.0.32-release-macos-x86_64.dmg",
@@ -293,7 +553,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 6
+              "hits": 19
             },
             {
               "file": "iDuanJu-1.0.32-release-windows-x64-setup.exe",
@@ -303,7 +563,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 8
+              "hits": 156
             },
             {
               "file": "iDuanJu-1.0.32-release-windows-x64.zip",
@@ -313,7 +573,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 19
+              "hits": 109
             },
             {
               "file": "STV-1.0.32b33-unsigned.ipa",
@@ -323,7 +583,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 67
+              "hits": 287
             }
           ]
         },
@@ -343,7 +603,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 373
+              "hits": 376
             },
             {
               "file": "iDuanJu-1.0.31-release-macos-arm64.dmg",
@@ -393,7 +653,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 87
+              "hits": 88
             }
           ]
         },
@@ -413,7 +673,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 604
+              "hits": 621
             },
             {
               "file": "iDuanJu-1.0.30-release-macos-arm64.dmg",
@@ -423,7 +683,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 16
+              "hits": 17
             },
             {
               "file": "iDuanJu-1.0.30-release-macos-x86_64.dmg",
@@ -443,7 +703,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 81
+              "hits": 88
             },
             {
               "file": "iDuanJu-1.0.30-release-windows-x64.zip",
@@ -463,7 +723,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 220
+              "hits": 254
             }
           ]
         },
@@ -533,7 +793,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 128
+              "hits": 133
             }
           ]
         },
@@ -553,7 +813,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 537
+              "hits": 545
             },
             {
               "file": "iDuanJu-1.0.28-release-macos-arm64.dmg",
@@ -583,7 +843,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 71
+              "hits": 72
             },
             {
               "file": "iDuanJu-1.0.28-release-windows-x64.zip",
@@ -603,7 +863,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 209
+              "hits": 214
             }
           ]
         },
@@ -623,7 +883,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 789
+              "hits": 790
             },
             {
               "file": "iDuanJu-1.0.27-release-macos-arm64.dmg",
@@ -673,7 +933,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 291
+              "hits": 301
             }
           ]
         },
@@ -693,7 +953,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 951
+              "hits": 963
             },
             {
               "file": "iDuanJu-1.0.26-release-macos-arm64.dmg",
@@ -723,7 +983,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 135
+              "hits": 138
             },
             {
               "file": "iDuanJu-1.0.26-release-windows-x64.zip",
@@ -733,7 +993,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 50
+              "hits": 52
             },
             {
               "file": "STV-1.0.26b27-unsigned.ipa",
@@ -743,7 +1003,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 373
+              "hits": 375
             }
           ]
         },
@@ -813,7 +1073,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 49
+              "hits": 50
             }
           ]
         },
@@ -853,7 +1113,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 5
+              "hits": 6
             },
             {
               "file": "iDuanJu-1.0.23-release-windows-x64-setup.exe",
@@ -883,7 +1143,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 62
+              "hits": 63
             }
           ]
         },
@@ -903,7 +1163,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 645
+              "hits": 652
             },
             {
               "file": "iDuanJu-1.0.22-release-macos-arm64.dmg",
@@ -933,7 +1193,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 141
+              "hits": 147
             },
             {
               "file": "iDuanJu-1.0.22-release-windows-x64.zip",
@@ -953,7 +1213,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 347
+              "hits": 348
             }
           ]
         },
@@ -1023,7 +1283,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 363
+              "hits": 364
             }
           ]
         },
@@ -1043,7 +1303,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 3078
+              "hits": 3230
             }
           ]
         },
@@ -1093,7 +1353,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 90
+              "hits": 91
             }
           ]
         },
@@ -1113,7 +1373,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 2085
+              "hits": 2096
             }
           ]
         },
@@ -1133,7 +1393,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 65
+              "hits": 67
             },
             {
               "file": "iDuanJu-1.0.19-release-windows-x64.zip",
@@ -1143,7 +1403,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 190
+              "hits": 193
             },
             {
               "file": "STV-1.0.19b20-unsigned.ipa",
@@ -1153,7 +1413,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 352
+              "hits": 367
             }
           ]
         },
@@ -1213,7 +1473,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 530
+              "hits": 531
             }
           ]
         },
@@ -1233,67 +1493,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 531
-            }
-          ]
-        },
-        {
-          "tag": "v1.0.17-release",
-          "name": "i短剧 1.0.17 (iOS / macOS / Windows · v1.0.17-release)",
-          "date": "2026-12-07",
-          "body": "### i短剧 v1.0.17",
-          "url": "https://github.com/my-name-is-alan/iDuanJu/releases/tag/v1.0.17-release",
-          "pre": false,
-          "assets": [
-            {
-              "file": "iDuanJu-1.0.17-release-macos-arm64.dmg",
-              "size": 63043975,
-              "kind": "磁盘映像",
-              "url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.17-release/iDuanJu-1.0.17-release-macos-arm64.dmg",
-              "mirror": "",
-              "mirrorSize": 0,
-              "sha256": "",
-              "hits": 17
-            },
-            {
-              "file": "iDuanJu-1.0.17-release-windows-x64.zip",
-              "size": 53562591,
-              "kind": "压缩包",
-              "url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.17-release/iDuanJu-1.0.17-release-windows-x64.zip",
-              "mirror": "",
-              "mirrorSize": 0,
-              "sha256": "",
-              "hits": 66
-            },
-            {
-              "file": "STV-1.0.17b18-unsigned.ipa",
-              "size": 60658759,
-              "kind": "iOS 安装包",
-              "url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.17-release/STV-1.0.17b18-unsigned.ipa",
-              "mirror": "",
-              "mirrorSize": 0,
-              "sha256": "",
-              "hits": 116
-            }
-          ]
-        },
-        {
-          "tag": "v1.0.16-release-android",
-          "name": "i短剧 Android 1.0.16 (v1.0.16-release-android)",
-          "date": "2026-12-07",
-          "body": "### i短剧 v1.0.16",
-          "url": "https://github.com/my-name-is-alan/iDuanJu/releases/tag/v1.0.16-release-android",
-          "pre": false,
-          "assets": [
-            {
-              "file": "iDuanJu-1.0.16-release-android.apk",
-              "size": 63372199,
-              "kind": "安卓安装包",
-              "url": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.16-release-android/iDuanJu-1.0.16-release-android.apk",
-              "mirror": "",
-              "mirrorSize": 0,
-              "sha256": "",
-              "hits": 358
+              "hits": 533
             }
           ]
         }
@@ -1332,7 +1532,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 9054
+              "hits": 9348
             },
             {
               "file": "app-armeabi-v7a-release.apk",
@@ -1342,7 +1542,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 908
+              "hits": 944
             },
             {
               "file": "fqapp-macos-arm64.zip",
@@ -1352,7 +1552,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 260
+              "hits": 272
             },
             {
               "file": "fqapp-macos-x64.zip",
@@ -1362,7 +1562,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 224
+              "hits": 238
             },
             {
               "file": "fqapp-windows-v1.0.207.zip",
@@ -1372,7 +1572,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 1941
+              "hits": 2012
             }
           ]
         }
@@ -1394,7 +1594,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 395
+              "hits": 492
             },
             {
               "file": "app-armeabi-v7a-release.apk",
@@ -1404,7 +1604,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 47
+              "hits": 52
             },
             {
               "file": "fqapp-ios-v1.0.207-unsigned.ipa",
@@ -1414,7 +1614,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 42
+              "hits": 67
             },
             {
               "file": "fqapp-windows-v1.0.207.zip",
@@ -1424,7 +1624,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 85
+              "hits": 121
             }
           ]
         },
@@ -1444,7 +1644,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 9054
+              "hits": 9348
             },
             {
               "file": "app-armeabi-v7a-release.apk",
@@ -1454,7 +1654,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 908
+              "hits": 944
             },
             {
               "file": "fqapp-macos-arm64.zip",
@@ -1464,7 +1664,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 260
+              "hits": 272
             },
             {
               "file": "fqapp-macos-x64.zip",
@@ -1474,7 +1674,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 224
+              "hits": 238
             },
             {
               "file": "fqapp-windows-v1.0.207.zip",
@@ -1484,7 +1684,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 1941
+              "hits": 2012
             }
           ]
         },
@@ -1504,7 +1704,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 1327
+              "hits": 1333
             },
             {
               "file": "app-armeabi-v7a-release.apk",
@@ -1514,7 +1714,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 110
+              "hits": 113
             },
             {
               "file": "fqapp-macos-arm64.zip",
@@ -1524,7 +1724,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 27
+              "hits": 28
             },
             {
               "file": "fqapp-macos-x64.zip",
@@ -1564,7 +1764,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 7283
+              "hits": 7293
             },
             {
               "file": "app-armeabi-v7a-release.apk",
@@ -1574,7 +1774,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 560
+              "hits": 561
             },
             {
               "file": "fqapp-windows-v1.0.205.zip",
@@ -1584,7 +1784,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 1637
+              "hits": 1642
             }
           ]
         },
@@ -1604,7 +1804,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 4405
+              "hits": 4408
             },
             {
               "file": "app-armeabi-v7a-release.apk",
@@ -1754,7 +1954,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 4835
+              "hits": 4837
             },
             {
               "file": "app-armeabi-v7a-release.apk",
@@ -1764,7 +1964,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 553
+              "hits": 556
             },
             {
               "file": "fqapp-windows-v1.0.200.zip",
@@ -1774,7 +1974,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 1289
+              "hits": 1296
             }
           ]
         },
@@ -1794,7 +1994,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 6279
+              "hits": 6288
             }
           ]
         },
@@ -2730,7 +2930,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 1688
+              "hits": 1857
             },
             {
               "file": "AVBox_1.4.3_win-x64.zip",
@@ -2740,7 +2940,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 450
+              "hits": 552
             }
           ]
         }
@@ -2762,7 +2962,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 1688
+              "hits": 1857
             },
             {
               "file": "AVBox_1.4.3_win-x64.zip",
@@ -2772,7 +2972,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 450
+              "hits": 552
             }
           ]
         },
@@ -2792,7 +2992,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 1793
+              "hits": 1797
             },
             {
               "file": "AVBox_1.4.2_win-x64.zip",
@@ -2822,7 +3022,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 1796
+              "hits": 1797
             }
           ]
         },
@@ -2842,7 +3042,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 2360
+              "hits": 2361
             },
             {
               "file": "AVBox_1.4.0_win-x64.zip",
@@ -2852,7 +3052,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 1383
+              "hits": 1403
             }
           ]
         }
@@ -2890,7 +3090,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 40257
+              "hits": 41305
             },
             {
               "file": "gkd-v1.13.2.win-x86_64.zip",
@@ -2900,7 +3100,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 1004
+              "hits": 1029
             }
           ]
         }
@@ -2922,7 +3122,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 40257
+              "hits": 41305
             },
             {
               "file": "gkd-v1.13.2.win-x86_64.zip",
@@ -2932,7 +3132,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 1004
+              "hits": 1029
             }
           ]
         },
@@ -2952,7 +3152,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 4333
+              "hits": 4341
             },
             {
               "file": "gkd-v1.13.1.win-x86_64.zip",
@@ -2982,7 +3182,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 12300
+              "hits": 12310
             },
             {
               "file": "gkd-v1.13.0.win-x86_64.zip",
@@ -3012,7 +3212,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 1178
+              "hits": 1180
             },
             {
               "file": "gkd-v1.13.0-beta-7.win-x86_64.zip",
@@ -3042,7 +3242,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 976
+              "hits": 978
             },
             {
               "file": "gkd-v1.13.0-beta-5.win-x86_64.zip",
@@ -3192,7 +3392,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 87665
+              "hits": 87669
             },
             {
               "file": "outputs-v1.12.1.zip",
@@ -3202,7 +3402,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 3147
+              "hits": 3148
             }
           ]
         },
@@ -3252,7 +3452,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 1724
+              "hits": 1725
             },
             {
               "file": "outputs-v1.12.0-beta.9.zip",
@@ -3402,7 +3602,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 133
+              "hits": 134
             },
             {
               "file": "outputs-v1.12.0-beta.4.zip",
@@ -3528,44 +3728,84 @@ window.GHDATA = {
       "featured": [
         {
           "line": "通用",
-          "tag": "v1.2.36",
-          "date": "2026-12-03",
-          "url": "https://github.com/yangbin1322/hongguo-player/releases/tag/v1.2.36",
+          "tag": "v1.2.37",
+          "date": "2026-12-15",
+          "url": "https://github.com/yangbin1322/hongguo-player/releases/tag/v1.2.37",
           "assets": [
             {
-              "file": "hongguo-v1.2.36-macos-universal.zip",
-              "size": 27877116,
+              "file": "hongguo-v1.2.37-macos-universal.zip",
+              "size": 27911095,
               "kind": "压缩包",
-              "url": "https://github.com/yangbin1322/hongguo-player/releases/download/v1.2.36/hongguo-v1.2.36-macos-universal.zip",
+              "url": "https://github.com/yangbin1322/hongguo-player/releases/download/v1.2.37/hongguo-v1.2.37-macos-universal.zip",
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 13159
+              "hits": 363
             },
             {
-              "file": "hongguo-v1.2.36-windows-amd64.exe",
-              "size": 32955392,
+              "file": "hongguo-v1.2.37-windows-amd64.exe",
+              "size": 33005056,
               "kind": "安装程序",
-              "url": "https://github.com/yangbin1322/hongguo-player/releases/download/v1.2.36/hongguo-v1.2.36-windows-amd64.exe",
+              "url": "https://github.com/yangbin1322/hongguo-player/releases/download/v1.2.37/hongguo-v1.2.37-windows-amd64.exe",
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 30016
+              "hits": 1477
             },
             {
-              "file": "hongguo-v1.2.36-windows-amd64.zip",
-              "size": 19892741,
+              "file": "hongguo-v1.2.37-windows-amd64.zip",
+              "size": 19916492,
               "kind": "压缩包",
-              "url": "https://github.com/yangbin1322/hongguo-player/releases/download/v1.2.36/hongguo-v1.2.36-windows-amd64.zip",
+              "url": "https://github.com/yangbin1322/hongguo-player/releases/download/v1.2.37/hongguo-v1.2.37-windows-amd64.zip",
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 87032
+              "hits": 2071
             }
           ]
         }
       ],
       "releases": [
+        {
+          "tag": "v1.2.37",
+          "name": "短剧播放器 v1.2.37",
+          "date": "2026-12-15",
+          "body": "短剧播放器 (红果短剧非官方第三方电脑客户端) 完全免费，无广告。如果觉得好用，欢迎分享给身边爱看短剧的朋友 🙏",
+          "url": "https://github.com/yangbin1322/hongguo-player/releases/tag/v1.2.37",
+          "pre": false,
+          "assets": [
+            {
+              "file": "hongguo-v1.2.37-macos-universal.zip",
+              "size": 27911095,
+              "kind": "压缩包",
+              "url": "https://github.com/yangbin1322/hongguo-player/releases/download/v1.2.37/hongguo-v1.2.37-macos-universal.zip",
+              "mirror": "",
+              "mirrorSize": 0,
+              "sha256": "",
+              "hits": 363
+            },
+            {
+              "file": "hongguo-v1.2.37-windows-amd64.exe",
+              "size": 33005056,
+              "kind": "安装程序",
+              "url": "https://github.com/yangbin1322/hongguo-player/releases/download/v1.2.37/hongguo-v1.2.37-windows-amd64.exe",
+              "mirror": "",
+              "mirrorSize": 0,
+              "sha256": "",
+              "hits": 1477
+            },
+            {
+              "file": "hongguo-v1.2.37-windows-amd64.zip",
+              "size": 19916492,
+              "kind": "压缩包",
+              "url": "https://github.com/yangbin1322/hongguo-player/releases/download/v1.2.37/hongguo-v1.2.37-windows-amd64.zip",
+              "mirror": "",
+              "mirrorSize": 0,
+              "sha256": "",
+              "hits": 2071
+            }
+          ]
+        },
         {
           "tag": "v1.2.36",
           "name": "短剧播放器 v1.2.36",
@@ -3582,7 +3822,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 13159
+              "hits": 14101
             },
             {
               "file": "hongguo-v1.2.36-windows-amd64.exe",
@@ -3592,7 +3832,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 30016
+              "hits": 31832
             },
             {
               "file": "hongguo-v1.2.36-windows-amd64.zip",
@@ -3602,7 +3842,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 87032
+              "hits": 93912
             }
           ]
         },
@@ -3622,7 +3862,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 1888
+              "hits": 1897
             },
             {
               "file": "hongguo-v1.2.35-windows-amd64.exe",
@@ -3632,7 +3872,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 4995
+              "hits": 5022
             },
             {
               "file": "hongguo-v1.2.35-windows-amd64.zip",
@@ -3642,7 +3882,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 12774
+              "hits": 12805
             }
           ]
         },
@@ -3662,7 +3902,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 4132
+              "hits": 4134
             },
             {
               "file": "hongguo-v1.2.34-windows-amd64.exe",
@@ -3672,7 +3912,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 10331
+              "hits": 10353
             },
             {
               "file": "hongguo-v1.2.34-windows-amd64.zip",
@@ -3682,7 +3922,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 26856
+              "hits": 26901
             }
           ]
         },
@@ -3702,7 +3942,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 3819
+              "hits": 3821
             },
             {
               "file": "hongguo-v1.2.33-windows-amd64.exe",
@@ -3712,7 +3952,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 5975
+              "hits": 5982
             },
             {
               "file": "hongguo-v1.2.33-windows-amd64.zip",
@@ -3722,7 +3962,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 39175
+              "hits": 39182
             }
           ]
         },
@@ -3752,7 +3992,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 11929
+              "hits": 11932
             },
             {
               "file": "hongguo-v1.2.32-windows-amd64.zip",
@@ -3762,7 +4002,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 38003
+              "hits": 38014
             }
           ]
         },
@@ -3782,7 +4022,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 3772
+              "hits": 3773
             },
             {
               "file": "hongguo-v1.2.31-windows-amd64.exe",
@@ -3792,7 +4032,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 13601
+              "hits": 13603
             },
             {
               "file": "hongguo-v1.2.31-windows-amd64.zip",
@@ -3802,7 +4042,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 27206
+              "hits": 27210
             }
           ]
         },
@@ -3822,7 +4062,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 231
+              "hits": 233
             },
             {
               "file": "hongguo-v1.2.30-windows-amd64.exe",
@@ -3832,7 +4072,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 1008
+              "hits": 1009
             },
             {
               "file": "hongguo-v1.2.30-windows-amd64.zip",
@@ -3842,7 +4082,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 1578
+              "hits": 1580
             }
           ]
         },
@@ -3862,7 +4102,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 5176
+              "hits": 5259
             },
             {
               "file": "hongguo-v1.2.29-macos-universal.zip",
@@ -3892,7 +4132,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 43072
+              "hits": 43079
             }
           ]
         },
@@ -3912,7 +4152,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 2662
+              "hits": 2671
             },
             {
               "file": "hongguo-v1.2.28-windows-amd64.exe",
@@ -3922,7 +4162,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 7388
+              "hits": 7389
             },
             {
               "file": "hongguo-v1.2.28-windows-amd64.zip",
@@ -3952,7 +4192,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 1250
+              "hits": 1280
             }
           ]
         },
@@ -3972,7 +4212,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 4744
+              "hits": 4745
             },
             {
               "file": "hongguo-v1.2.27-windows-amd64.exe",
@@ -3982,7 +4222,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 14919
+              "hits": 14925
             },
             {
               "file": "hongguo-v1.2.27-windows-amd64.zip",
@@ -3992,7 +4232,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 67306
+              "hits": 67316
             }
           ]
         },
@@ -4022,7 +4262,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 3705
+              "hits": 3708
             },
             {
               "file": "hongguo-v1.2.26-windows-amd64.zip",
@@ -4032,7 +4272,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 8162
+              "hits": 8169
             }
           ]
         },
@@ -4072,7 +4312,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 22821
+              "hits": 22822
             }
           ]
         },
@@ -4092,7 +4332,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 1101
+              "hits": 1102
             },
             {
               "file": "hongguo-v1.2.24-windows-amd64.exe",
@@ -4102,7 +4342,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 3291
+              "hits": 3292
             },
             {
               "file": "hongguo-v1.2.24-windows-amd64.zip",
@@ -4172,7 +4412,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 1601
+              "hits": 1605
             },
             {
               "file": "hongguo-v1.2.22-windows-amd64.exe",
@@ -4192,7 +4432,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 30529
+              "hits": 30530
             }
           ]
         },
@@ -4313,46 +4553,6 @@ window.GHDATA = {
               "mirrorSize": 0,
               "sha256": "",
               "hits": 1383
-            }
-          ]
-        },
-        {
-          "tag": "v1.2.18",
-          "name": "红果短剧 v1.2.18",
-          "date": "2026-11-01",
-          "body": "红果短剧电脑版完全免费，无广告。如果觉得好用，欢迎分享给身边爱看短剧的朋友 🙏",
-          "url": "https://github.com/yangbin1322/hongguo-player/releases/tag/v1.2.18",
-          "pre": false,
-          "assets": [
-            {
-              "file": "hongguo-v1.2.18-macos-universal.zip",
-              "size": 19886462,
-              "kind": "压缩包",
-              "url": "https://github.com/yangbin1322/hongguo-player/releases/download/v1.2.18/hongguo-v1.2.18-macos-universal.zip",
-              "mirror": "",
-              "mirrorSize": 0,
-              "sha256": "",
-              "hits": 506
-            },
-            {
-              "file": "hongguo-v1.2.18-windows-amd64.exe",
-              "size": 26756608,
-              "kind": "安装程序",
-              "url": "https://github.com/yangbin1322/hongguo-player/releases/download/v1.2.18/hongguo-v1.2.18-windows-amd64.exe",
-              "mirror": "",
-              "mirrorSize": 0,
-              "sha256": "",
-              "hits": 1399
-            },
-            {
-              "file": "hongguo-v1.2.18-windows-amd64.zip",
-              "size": 16639886,
-              "kind": "压缩包",
-              "url": "https://github.com/yangbin1322/hongguo-player/releases/download/v1.2.18/hongguo-v1.2.18-windows-amd64.zip",
-              "mirror": "",
-              "mirrorSize": 0,
-              "sha256": "",
-              "hits": 4239
             }
           ]
         }
