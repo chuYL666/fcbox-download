@@ -1,15 +1,15 @@
 {
-  "version": "1.3.59",
-  "notes": "1.3.59 — 2026-12-16\r\n\r\n- 修「固定到桌面后还是什么都看不到」的真正根因：组件页里数据看板卡、监控画面卡创建时忘了把卡片节点挂进页面（设备卡挂了，这两类漏挂），卡片其实已经算好、画在内存里，却从没出现在桌面上。这一版把两类卡片挂进页面，并补上窗口从隐藏转为显示时重新绘制卡片。\r\n- 1.3.58 的窗口层级修正保留：组件窗口仍位于桌面窗口正上方、其它窗口下方。",
-  "pub_date": "2026-12-15T18:25:09.365Z",
+  "version": "1.4.3",
+  "notes": "1.4.3 — 2026-12-16\n\n- 摄像头连接改为「局域网优先、失败自动切远程」：单独打开摄像头页也走同一套策略（此前单路页在云清单有中继时优先连远程，导致同一 WiFi 下的摄像头没用上局域网直连）。同一网段的摄像机先尝试局域网直连，局域网握手失败或 1.2 秒内没连上就立即并行启动中继/打洞，谁先连通用谁，不会再一直卡在局域网等待上。\n- 局域网会话中途断流或认证失败后，60 秒内重连优先走远程中继，避免反复卡在已失效的局域网路径；远程也失败时下一次会重新尝试局域网。异地私有网段（如老家的 192.168.x.x）不再无谓等待本地超时，直接走远程连接。\n- 局域网 CS2 握手重发间隔从 1 秒缩短到 0.3 秒，提高同一 WiFi 下首次连接速度。",
+  "pub_date": "2026-12-16T08:51:37.358Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://fcbox-apk-center.app.workbuddy.host/gh/mijia-desktop-v1.3.59-windows-x64-setup.exe?sharecode=53XWPMSNJ2",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTFNOTmZJMnFMdTFrYW5YUGR3TmQvOTBFRThHRFRHem9OajBvc0d0V09ZVnNaL0ZqanJYa2NGZVE3MnFSMmRPUEk3akQyS3FIUGVHRXpoZmR1OG85OGJQMm9WeThjelE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzU5MDI5CWZpbGU6bWlqaWEtZGVza3RvcC12MS4zLjU5LXdpbmRvd3MteDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMy41OQpIbHVWREVzZmdEOVFiSUtZaVhCcldaVHF2dEYyVzkza0s0RlA2SDRYdTdWK3NSaC9tcHdWSFJFUEU5THpLUHBibTZOcGNJOURYUjZwaU00Q1RzM3JCZz09Cg=="
+      "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.4.3/MiHome-win-v1.4.3-windows-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTFNOTmZJMnFMdTN3K0xtNXNzMXY5UFJzUEF3dm5YTDllMWpweXNZSGoyeXJFa1QzekVOZVFpYzg5K0ZtTURRSGtvSVc0MHcyU0xYWkhDcFZqVUo3R0I0NnNlWnBuTXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDExMDY2CWZpbGU6TWlIb21lLXdpbi12MS40LjMtd2luZG93cy14NjQtc2V0dXAuZXhlCXZlcnNpb246MS40LjMKSGlJY2JPcUV5bnYxRlpSL0NQWjYzdGhURlVsUkI5OElpejYwY21vSm81WWY1dlQ1c3Vwckw4UlNPWVJ2TWxDUjN0WEdpbjlCdFc0K21Sc3JGMzhTQmc9PQo="
     },
     "windows-x86_64-portable": {
-      "url": "https://fcbox-apk-center.app.workbuddy.host/gh/mijia-desktop-v1.3.59-windows-x64-portable.zip?sharecode=53XWPMSNJ2",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTFNOTmZJMnFMdXlWS2NaKzdWR3NUUEhWY014eWpONjlDWUVWNG1Pb2tvSFJYS21XbFFiRnlFWkh5TElXSGdKUkZETWpISXlhc2pPNDVXN0ZSR0tHTmhMS3Y1eTZZY3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzU5MDMwCWZpbGU6bWlqaWEtZGVza3RvcC12MS4zLjU5LXdpbmRvd3MteDY0LXBvcnRhYmxlLnppcAl2ZXJzaW9uOjEuMy41OQpWK2pzMWkyYXVwYUI1d0NVeDlMb0hqSEg0Q2prUzVGMmNRVnVsUW94OEJvSUJlYlp6Q2Q5b1c3eE0xOG1Za2dPRDhzUWw3TFcvMFlmSDVyOUZnMkVBdz09Cg=="
+      "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.4.3/MiHome-win-v1.4.3-windows-x64-portable.zip",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTFNOTmZJMnFMdTdwbGZEV2Y3Wm11Y2hhNldoSzV2ZmJpdnA0YllZWmFlalVjMS9tTm1iRHRaamg0M2ZqSExNMDZ2VUpRT0dCOUxLWjZ3bSsvMERvTCtlcnByTHM4ZEFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDExMDY3CWZpbGU6TWlIb21lLXdpbi12MS40LjMtd2luZG93cy14NjQtcG9ydGFibGUuemlwCXZlcnNpb246MS40LjMKeEhjYXVKZjZuZ2FHdHI5MXZjZFdpRUw1dlA2WVQ2eW5NeTNBVTdzMFFMRzI3cjJhRnc4a0lJUUxVQXBGcUxNR2pvWkRhOFhreWphZVFUei9jMEdXQlE9PQo="
     }
   }
 }
