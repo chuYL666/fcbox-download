@@ -1,15 +1,15 @@
 {
-  "version": "1.4.3",
-  "notes": "1.4.3 — 2026-12-16\n\n- 摄像头连接改为「局域网优先、失败自动切远程」：单独打开摄像头页也走同一套策略（此前单路页在云清单有中继时优先连远程，导致同一 WiFi 下的摄像头没用上局域网直连）。同一网段的摄像机先尝试局域网直连，局域网握手失败或 1.2 秒内没连上就立即并行启动中继/打洞，谁先连通用谁，不会再一直卡在局域网等待上。\n- 局域网会话中途断流或认证失败后，60 秒内重连优先走远程中继，避免反复卡在已失效的局域网路径；远程也失败时下一次会重新尝试局域网。异地私有网段（如老家的 192.168.x.x）不再无谓等待本地超时，直接走远程连接。\n- 局域网 CS2 握手重发间隔从 1 秒缩短到 0.3 秒，提高同一 WiFi 下首次连接速度。",
-  "pub_date": "2026-12-16T08:51:37.358Z",
+  "version": "1.6.16",
+  "notes": "1.6.16 — 2026-12-19\n\n- 首页右上角问候条新增一行：显示今天的农历日期（如「冬月初十」），以及按当前电脑出口 IP 定位到的城市天气（实况温度与天气现象，每 30 分钟刷新一次）。\n- 看板温度、湿度卡片改用与温湿度计详情页一致的波浪曲线：蓝线渐变面积、最高/最低白点标注、虚线刻度网格、悬浮显示具体读数，并统一改为展示近 24 小时（每小时一个点）的走势。\n- 洗衣机卡片只在洗涤进行中显示「剩余时间」，工作完成、待机、预约或关机后不再把过期的剩余时间留在状态文字里。",
+  "pub_date": "2026-12-18T17:05:04.720Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.4.3/MiHome-win-v1.4.3-windows-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTFNOTmZJMnFMdTN3K0xtNXNzMXY5UFJzUEF3dm5YTDllMWpweXNZSGoyeXJFa1QzekVOZVFpYzg5K0ZtTURRSGtvSVc0MHcyU0xYWkhDcFZqVUo3R0I0NnNlWnBuTXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDExMDY2CWZpbGU6TWlIb21lLXdpbi12MS40LjMtd2luZG93cy14NjQtc2V0dXAuZXhlCXZlcnNpb246MS40LjMKSGlJY2JPcUV5bnYxRlpSL0NQWjYzdGhURlVsUkI5OElpejYwY21vSm81WWY1dlQ1c3Vwckw4UlNPWVJ2TWxDUjN0WEdpbjlCdFc0K21Sc3JGMzhTQmc9PQo="
+      "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.6.16/MiHome-win-v1.6.16-windows-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTFNOTmZJMnFMdTRkT0E2OVlIRjRvRklnYklxN1Q5Z1RSVjZCaGJ4WXJuRDFOOUVmTlJzU1pIbzNEWTg4dmJiQlhRdVdNYlFKT001QmtzTHd0SjRoL3FvRXovSVpJRHcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjEzNDc0CWZpbGU6TWlIb21lLXdpbi12MS42LjE2LXdpbmRvd3MteDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuNi4xNgprcUtldU9mSzdLN1UyUnFaZ2N1VHYvVGVNMlRTWEs1Nnc1ZFBCZWc5eEVYVXNHL1dKRFpNK09HUlJrVkZMcHpVYStGZzJoVGZURHM1WURka3dnbzhBdz09Cg=="
     },
     "windows-x86_64-portable": {
-      "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.4.3/MiHome-win-v1.4.3-windows-x64-portable.zip",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTFNOTmZJMnFMdTdwbGZEV2Y3Wm11Y2hhNldoSzV2ZmJpdnA0YllZWmFlalVjMS9tTm1iRHRaamg0M2ZqSExNMDZ2VUpRT0dCOUxLWjZ3bSsvMERvTCtlcnByTHM4ZEFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDExMDY3CWZpbGU6TWlIb21lLXdpbi12MS40LjMtd2luZG93cy14NjQtcG9ydGFibGUuemlwCXZlcnNpb246MS40LjMKeEhjYXVKZjZuZ2FHdHI5MXZjZFdpRUw1dlA2WVQ2eW5NeTNBVTdzMFFMRzI3cjJhRnc4a0lJUUxVQXBGcUxNR2pvWkRhOFhreWphZVFUei9jMEdXQlE9PQo="
+      "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.6.16/MiHome-win-v1.6.16-windows-x64-portable.zip",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTFNOTmZJMnFMdXhOdE5QenlGZ25iNE4yaFFxNHlkbkJaM2RGaGhWR3lSd1FXQ1hmZG1RcHVxM09SK09HMGM1VG5JdmdOQkMxU3BRMUJyMFpFMXR0cXA2OVJpeDZiR3dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjEzNDc0CWZpbGU6TWlIb21lLXdpbi12MS42LjE2LXdpbmRvd3MteDY0LXBvcnRhYmxlLnppcAl2ZXJzaW9uOjEuNi4xNgo3ZnV6a2VVL25aM3JUTE4zVm9uWG84QmhuRjlqM0pHeDMweGs2V1BzK2I0M3c0a3VRcCtiRHZUOVB3YWJDM1hQdzNwelM3ekQ0bkdUNzZyOE5OSEFCUT09Cg=="
     }
   }
 }
