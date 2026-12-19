@@ -1,15 +1,15 @@
 {
-  "version": "1.6.18",
-  "notes": "1.6.18 — 2026-12-19\n\n- 适配电箱智能开关（`iot.switch.padw2p`）的计量能力：这类设备的功能集是「开关」而不是「插座」，之前被功率和用电统计的类别判断挡住，卡片只显示开关状态、看不到实时功率，用电统计里也经常找不到它。现在开关类设备只要带标准的用电计量服务（kWh 累计 + 瓦特实时功率），卡片会直接显示当前功率，用电统计也能正常收录；没有计量服务的普通墙壁开关仍然保持原样，不会多出功率。",
-  "pub_date": "2026-12-19T06:17:02.353Z",
+  "version": "1.6.19",
+  "notes": "1.6.19 — 2026-12-19\n\n- 用电统计卡可以切换数据源：右上角下拉在「全部设备」和任意一台用电设备之间切换，选定后记住；切到单台时，当前功率、今日、本月和近 14 天趋势只算那一台，切回全部就是全屋合计。单台没有日用电记录时提示「还没有这台设备的日用电记录」，不画别的设备的数据；那台设备不在了（换家庭、拆掉）自动退回全部设备。\n- 每台用电设备补了各自近 14 天的日用电曲线，供单台视图使用。",
+  "pub_date": "2026-12-19T08:09:28.312Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.6.18/MiHome-win-v1.6.18-windows-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTFNOTmZJMnFMdTh4TVdqeDJIc2RqTkQ3QldpSUVEOTFZQ0dFbW5IR05EaFJadVhIRDdITFVFTjk0WmVFWmpiVjNibjZ0Y1VSMFUyeXh0MlMwemsvSXI5SllZSWhHdlFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjYwOTg4CWZpbGU6TWlIb21lLXdpbi12MS42LjE4LXdpbmRvd3MteDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuNi4xOApLSFNuOEd6ZXBYVTZJbHVwTWhHWVdJTmVnc2p4dmMwT3EwZ1lCdTF0Y0JOU0xNYjFyM1YyM2ZIMVRWMUFiQ3JYeWp2OEp4T3dncDBCdC9tTTRReFZDdz09Cg=="
+      "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.6.19/MiHome-win-v1.6.19-windows-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTFNOTmZJMnFMdTNHQzlLQkt1NWZlbGpkVHorMUtnWm9uMGxLblFtL3NhN3RObG1CMEV1QnQzbEdyd1Q1RThMK0U5S1g2cXhNVnRSb3hVOGRoS3lZUERwWDNFRnFMa3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjY3NzM3CWZpbGU6TWlIb21lLXdpbi12MS42LjE5LXdpbmRvd3MteDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuNi4xOQpxeVVBK1k1RDFUaDl1RlYxY1lKclF4SWRtQ1B6a241ckZxbHdtVHZXV1BnZUJFekZzRzQyWDlRbHlQTHpsY2Q1STF6b2VuK0NyZDdFc3RPQVJCWmZBUT09Cg=="
     },
     "windows-x86_64-portable": {
-      "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.6.18/MiHome-win-v1.6.18-windows-x64-portable.zip",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTFNOTmZJMnFMdXpwYVFpZElTcXduSnFVYndpdk80R3pDYzloUjl1OG9zMzJkRlBPUUVFRzNHSHQ0RWdiaitiVzJOME1PNnpqYXpoYUNwQW9BUk9hWllkYTRBTTFpMGcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjYwOTg5CWZpbGU6TWlIb21lLXdpbi12MS42LjE4LXdpbmRvd3MteDY0LXBvcnRhYmxlLnppcAl2ZXJzaW9uOjEuNi4xOApWbE4vOGR1NkR0eFhiU3ZJR1h0cU53ZjJQK2FRcVBaYS8xcWtnUGhGTS9lT2J0Z1NYRmFTK3Y2eFpLU0NJQlA0TlhOWEdCb0pKWGNPeVIvdExHWElCdz09Cg=="
+      "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.6.19/MiHome-win-v1.6.19-windows-x64-portable.zip",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTFNOTmZJMnFMdTUwczZLUzdNZzBGQ2ZNaWsxaHhqL1BWcVJaYlBNVG5XeDVBQmY0ZDFQNnNXY3U4dHZ6TW1PMXRVRkordm4xbVQrZDlFeFIrL0lFT2dBVExEOE9mY2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjY3NzM3CWZpbGU6TWlIb21lLXdpbi12MS42LjE5LXdpbmRvd3MteDY0LXBvcnRhYmxlLnppcAl2ZXJzaW9uOjEuNi4xOQpjNFYzUE5oQ0lvNlkxWXcwVEdEbjRFT0ZkWmpUeUdIeWYvdGRJRjNYMjl3cWFPbXcxWXVxRStLU0dqeWszdUVhamhyenNRR0c4SHpSRC9yUTFsOWVEQT09Cg=="
     }
   }
 }
