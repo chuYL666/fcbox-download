@@ -1,7 +1,7 @@
 /* 由 scripts/sync_gh.py 自动生成，请勿手工编辑 */
 window.GHDATA = {
   "user": "chuYL666",
-  "updatedAt": "2026-12-19 21:00",
+  "updatedAt": "2026-12-19 21:51",
   "excluded": [
     "Mihome-PC",
     "OES-NPU"
@@ -31,28 +31,28 @@ window.GHDATA = {
       "featured": [
         {
           "line": "通用",
-          "tag": "v1.6.21",
+          "tag": "v1.6.22",
           "date": "2026-12-19",
-          "url": "https://github.com/chuYL666/MiHome-win/releases/tag/v1.6.21",
+          "url": "https://github.com/chuYL666/MiHome-win/releases/tag/v1.6.22",
           "assets": [
             {
-              "file": "MiHome-win-v1.6.21-windows-x64-portable.zip",
-              "size": 43368937,
+              "file": "MiHome-win-v1.6.22-windows-x64-portable.zip",
+              "size": 43367656,
               "kind": "压缩包",
-              "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.6.21/MiHome-win-v1.6.21-windows-x64-portable.zip",
-              "mirror": "gh/MiHome-win-v1.6.21-windows-x64-portable.zip",
-              "mirrorSize": 43368937,
-              "sha256": "5bbf26919726b8664d3a2dfe58183972e5dcb6a64161be9284247803c6bdaa16",
+              "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.6.22/MiHome-win-v1.6.22-windows-x64-portable.zip",
+              "mirror": "gh/MiHome-win-v1.6.22-windows-x64-portable.zip",
+              "mirrorSize": 43367656,
+              "sha256": "b1992ba8f0b13c8df7ba1b1e86a424ae3390cc3a1961a31131c56b8fb823e06d",
               "hits": 0
             },
             {
-              "file": "MiHome-win-v1.6.21-windows-x64-setup.exe",
-              "size": 38796845,
+              "file": "MiHome-win-v1.6.22-windows-x64-setup.exe",
+              "size": 38794865,
               "kind": "安装程序",
-              "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.6.21/MiHome-win-v1.6.21-windows-x64-setup.exe",
-              "mirror": "gh/MiHome-win-v1.6.21-windows-x64-setup.exe",
-              "mirrorSize": 38796845,
-              "sha256": "1012d9c7d5288161a42596f269d168fd2b06d5bb198bfa6a8ac47d84771fd1f3",
+              "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.6.22/MiHome-win-v1.6.22-windows-x64-setup.exe",
+              "mirror": "gh/MiHome-win-v1.6.22-windows-x64-setup.exe",
+              "mirrorSize": 38794865,
+              "sha256": "224f8bd277992cd586473e223165351eb49357f2bcb91f520d8feceaf53a7439",
               "hits": 0
             }
           ]
@@ -71,12 +71,42 @@ window.GHDATA = {
               "mirror": "gh/mijia-android-1.3.38-arm64.apk",
               "mirrorSize": 13011244,
               "sha256": "02eddc2dc946e6c3bfb6716c4e34ca61d0faf7da7d7e7f507716666b342fda24",
-              "hits": 8
+              "hits": 0
             }
           ]
         }
       ],
       "releases": [
+        {
+          "tag": "v1.6.22",
+          "name": "MiHome-win v1.6.22",
+          "date": "2026-12-19",
+          "body": "## 1.6.22 — 2026-12-19",
+          "url": "https://github.com/chuYL666/MiHome-win/releases/tag/v1.6.22",
+          "pre": false,
+          "assets": [
+            {
+              "file": "MiHome-win-v1.6.22-windows-x64-portable.zip",
+              "size": 43367656,
+              "kind": "压缩包",
+              "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.6.22/MiHome-win-v1.6.22-windows-x64-portable.zip",
+              "mirror": "gh/MiHome-win-v1.6.22-windows-x64-portable.zip",
+              "mirrorSize": 43367656,
+              "sha256": "b1992ba8f0b13c8df7ba1b1e86a424ae3390cc3a1961a31131c56b8fb823e06d",
+              "hits": 0
+            },
+            {
+              "file": "MiHome-win-v1.6.22-windows-x64-setup.exe",
+              "size": 38794865,
+              "kind": "安装程序",
+              "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.6.22/MiHome-win-v1.6.22-windows-x64-setup.exe",
+              "mirror": "gh/MiHome-win-v1.6.22-windows-x64-setup.exe",
+              "mirrorSize": 38794865,
+              "sha256": "224f8bd277992cd586473e223165351eb49357f2bcb91f520d8feceaf53a7439",
+              "hits": 0
+            }
+          ]
+        },
         {
           "tag": "v1.6.21",
           "name": "MiHome-win v1.6.21",
@@ -90,20 +120,20 @@ window.GHDATA = {
               "size": 43368937,
               "kind": "压缩包",
               "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.6.21/MiHome-win-v1.6.21-windows-x64-portable.zip",
-              "mirror": "gh/MiHome-win-v1.6.21-windows-x64-portable.zip",
-              "mirrorSize": 43368937,
-              "sha256": "5bbf26919726b8664d3a2dfe58183972e5dcb6a64161be9284247803c6bdaa16",
-              "hits": 0
+              "mirror": "",
+              "mirrorSize": 0,
+              "sha256": "",
+              "hits": 2
             },
             {
               "file": "MiHome-win-v1.6.21-windows-x64-setup.exe",
               "size": 38796845,
               "kind": "安装程序",
               "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.6.21/MiHome-win-v1.6.21-windows-x64-setup.exe",
-              "mirror": "gh/MiHome-win-v1.6.21-windows-x64-setup.exe",
-              "mirrorSize": 38796845,
-              "sha256": "1012d9c7d5288161a42596f269d168fd2b06d5bb198bfa6a8ac47d84771fd1f3",
-              "hits": 0
+              "mirror": "",
+              "mirrorSize": 0,
+              "sha256": "",
+              "hits": 4
             }
           ]
         },
@@ -123,7 +153,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 2
+              "hits": 3
             },
             {
               "file": "MiHome-win-v1.6.20-windows-x64-setup.exe",
@@ -133,67 +163,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 7
-            }
-          ]
-        },
-        {
-          "tag": "v1.6.19",
-          "name": "MiHome-win v1.6.19",
-          "date": "2026-12-19",
-          "body": "## 1.6.19 — 2026-12-19",
-          "url": "https://github.com/chuYL666/MiHome-win/releases/tag/v1.6.19",
-          "pre": false,
-          "assets": [
-            {
-              "file": "MiHome-win-v1.6.19-windows-x64-portable.zip",
-              "size": 43363544,
-              "kind": "压缩包",
-              "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.6.19/MiHome-win-v1.6.19-windows-x64-portable.zip",
-              "mirror": "",
-              "mirrorSize": 0,
-              "sha256": "",
-              "hits": 3
-            },
-            {
-              "file": "MiHome-win-v1.6.19-windows-x64-setup.exe",
-              "size": 38789321,
-              "kind": "安装程序",
-              "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.6.19/MiHome-win-v1.6.19-windows-x64-setup.exe",
-              "mirror": "",
-              "mirrorSize": 0,
-              "sha256": "",
-              "hits": 5
-            }
-          ]
-        },
-        {
-          "tag": "v1.6.17",
-          "name": "MiHome-win v1.6.17",
-          "date": "2026-12-19",
-          "body": "## 1.6.17 — 2026-12-19",
-          "url": "https://github.com/chuYL666/MiHome-win/releases/tag/v1.6.17",
-          "pre": false,
-          "assets": [
-            {
-              "file": "MiHome-win-v1.6.17-windows-x64-portable.zip",
-              "size": 43361283,
-              "kind": "压缩包",
-              "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.6.17/MiHome-win-v1.6.17-windows-x64-portable.zip",
-              "mirror": "",
-              "mirrorSize": 0,
-              "sha256": "",
-              "hits": 2
-            },
-            {
-              "file": "MiHome-win-v1.6.17-windows-x64-setup.exe",
-              "size": 38789414,
-              "kind": "安装程序",
-              "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.6.17/MiHome-win-v1.6.17-windows-x64-setup.exe",
-              "mirror": "",
-              "mirrorSize": 0,
-              "sha256": "",
-              "hits": 5
+              "hits": 8
             }
           ]
         },
@@ -213,7 +183,7 @@ window.GHDATA = {
               "mirror": "gh/mijia-android-1.3.38-arm64.apk",
               "mirrorSize": 13011244,
               "sha256": "02eddc2dc946e6c3bfb6716c4e34ca61d0faf7da7d7e7f507716666b342fda24",
-              "hits": 8
+              "hits": 0
             }
           ]
         },
@@ -233,7 +203,7 @@ window.GHDATA = {
               "mirror": "gh/mijia-android-1.3.37-arm64.apk",
               "mirrorSize": 13065592,
               "sha256": "66610b50473fb459f4203f4ae9885a115d78b0438f94205781365897c8028499",
-              "hits": 6
+              "hits": 0
             }
           ]
         },
@@ -253,7 +223,7 @@ window.GHDATA = {
               "mirror": "gh/mijia-android-1.3.35-arm64.apk",
               "mirrorSize": 12982136,
               "sha256": "5d51fe4bfea9dea7bc897ba20d098eb93d28fcc3ee85c52972ff97a2bb2957f5",
-              "hits": 9
+              "hits": 0
             }
           ]
         }
@@ -291,7 +261,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 2736
+              "hits": 2755
             },
             {
               "file": "iDuanJu-1.0.36-release-macos-arm64.dmg",
@@ -321,7 +291,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 369
+              "hits": 375
             },
             {
               "file": "iDuanJu-1.0.36-release-windows-x64.zip",
@@ -331,7 +301,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 219
+              "hits": 227
             },
             {
               "file": "STV-1.0.36b37-unsigned.ipa",
@@ -341,7 +311,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 998
+              "hits": 1020
             }
           ]
         },
@@ -411,7 +381,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 2736
+              "hits": 2755
             },
             {
               "file": "iDuanJu-1.0.36-release-macos-arm64.dmg",
@@ -441,7 +411,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 369
+              "hits": 375
             },
             {
               "file": "iDuanJu-1.0.36-release-windows-x64.zip",
@@ -451,7 +421,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 219
+              "hits": 227
             },
             {
               "file": "STV-1.0.36b37-unsigned.ipa",
@@ -461,7 +431,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 998
+              "hits": 1020
             }
           ]
         },
@@ -721,7 +691,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 169
+              "hits": 170
             },
             {
               "file": "iDuanJu-1.0.32-release-windows-x64.zip",
@@ -1461,7 +1431,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 3948
+              "hits": 3956
             }
           ]
         },
@@ -1630,7 +1600,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 11382
+              "hits": 11439
             },
             {
               "file": "app-armeabi-v7a-release.apk",
@@ -1640,7 +1610,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 1131
+              "hits": 1133
             },
             {
               "file": "fqapp-macos-arm64.zip",
@@ -1670,7 +1640,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 2438
+              "hits": 2444
             }
           ]
         }
@@ -1678,7 +1648,7 @@ window.GHDATA = {
       "releases": [
         {
           "tag": "preview",
-          "name": "最新预览版（1.0.207 @ ad3b79e）",
+          "name": "最新预览版（1.0.207 @ 91a5a0f）",
           "date": "2026-12-19",
           "body": "## 最新预览版（滚动更新）",
           "url": "https://github.com/ch6vip/novel-sound/releases/tag/preview",
@@ -1686,43 +1656,43 @@ window.GHDATA = {
           "assets": [
             {
               "file": "app-arm64-v8a-release.apk",
-              "size": 36730025,
+              "size": 36749506,
               "kind": "安卓安装包",
               "url": "https://github.com/ch6vip/novel-sound/releases/download/preview/app-arm64-v8a-release.apk",
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 262
+              "hits": 31
             },
             {
               "file": "app-armeabi-v7a-release.apk",
-              "size": 36544923,
+              "size": 36562648,
               "kind": "安卓安装包",
               "url": "https://github.com/ch6vip/novel-sound/releases/download/preview/app-armeabi-v7a-release.apk",
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 16
+              "hits": 4
             },
             {
               "file": "fqapp-ios-v1.0.207-unsigned.ipa",
-              "size": 39181390,
+              "size": 39199571,
               "kind": "iOS 安装包",
               "url": "https://github.com/ch6vip/novel-sound/releases/download/preview/fqapp-ios-v1.0.207-unsigned.ipa",
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 16
+              "hits": 2
             },
             {
               "file": "fqapp-windows-v1.0.207.zip",
-              "size": 57288528,
+              "size": 57312570,
               "kind": "压缩包",
               "url": "https://github.com/ch6vip/novel-sound/releases/download/preview/fqapp-windows-v1.0.207.zip",
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 30
+              "hits": 9
             }
           ]
         },
@@ -1742,7 +1712,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 11382
+              "hits": 11439
             },
             {
               "file": "app-armeabi-v7a-release.apk",
@@ -1752,7 +1722,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 1131
+              "hits": 1133
             },
             {
               "file": "fqapp-macos-arm64.zip",
@@ -1782,7 +1752,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 2438
+              "hits": 2444
             }
           ]
         },
@@ -1862,7 +1832,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 7350
+              "hits": 7351
             },
             {
               "file": "app-armeabi-v7a-release.apk",
@@ -2169,7 +2139,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 1061
+              "hits": 1115
             },
             {
               "file": "aerial-lite.apk",
@@ -2179,7 +2149,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 384
+              "hits": 402
             },
             {
               "file": "aerial-standard.apk",
@@ -2189,7 +2159,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 2935
+              "hits": 3062
             }
           ]
         }
@@ -2211,7 +2181,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 1061
+              "hits": 1115
             },
             {
               "file": "aerial-lite.apk",
@@ -2221,7 +2191,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 384
+              "hits": 402
             },
             {
               "file": "aerial-standard.apk",
@@ -2231,7 +2201,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 2935
+              "hits": 3062
             }
           ]
         },
@@ -2351,7 +2321,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 134
+              "hits": 135
             }
           ]
         },
@@ -2381,7 +2351,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 775
+              "hits": 780
             },
             {
               "file": "aerial-standard.apk",
@@ -2421,7 +2391,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 1226
+              "hits": 1227
             },
             {
               "file": "aerial-standard.apk",
@@ -2431,7 +2401,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 6220
+              "hits": 6224
             }
           ]
         },
@@ -2631,7 +2601,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 2456
+              "hits": 2457
             }
           ]
         },
@@ -3028,7 +2998,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 1012
+              "hits": 1026
             },
             {
               "file": "AVBox_1.4.4_win-x64.zip",
@@ -3038,7 +3008,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 231
+              "hits": 233
             }
           ]
         }
@@ -3060,7 +3030,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 1012
+              "hits": 1026
             },
             {
               "file": "AVBox_1.4.4_win-x64.zip",
@@ -3070,7 +3040,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 231
+              "hits": 233
             }
           ]
         },
@@ -3170,7 +3140,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 2396
+              "hits": 2397
             },
             {
               "file": "AVBox_1.4.0_win-x64.zip",
@@ -3218,7 +3188,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 45497
+              "hits": 45584
             },
             {
               "file": "gkd-v1.13.2.win-x86_64.zip",
@@ -3250,7 +3220,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 45497
+              "hits": 45584
             },
             {
               "file": "gkd-v1.13.2.win-x86_64.zip",
@@ -3868,7 +3838,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 2446
+              "hits": 2499
             },
             {
               "file": "hongguo-v1.2.38-windows-amd64.exe",
@@ -3878,7 +3848,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 5250
+              "hits": 5385
             },
             {
               "file": "hongguo-v1.2.38-windows-amd64.zip",
@@ -3888,7 +3858,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 15619
+              "hits": 16028
             }
           ]
         }
@@ -3910,7 +3880,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 2446
+              "hits": 2499
             },
             {
               "file": "hongguo-v1.2.38-windows-amd64.exe",
@@ -3920,7 +3890,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 5250
+              "hits": 5385
             },
             {
               "file": "hongguo-v1.2.38-windows-amd64.zip",
@@ -3930,7 +3900,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 15619
+              "hits": 16028
             }
           ]
         },
@@ -4020,7 +3990,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 14426
+              "hits": 14429
             },
             {
               "file": "hongguo-v1.2.36-windows-amd64.exe",
@@ -4030,7 +4000,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 32002
+              "hits": 32004
             },
             {
               "file": "hongguo-v1.2.36-windows-amd64.zip",
@@ -4040,7 +4010,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 99036
+              "hits": 99132
             }
           ]
         },
@@ -4230,7 +4200,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 13607
+              "hits": 13608
             },
             {
               "file": "hongguo-v1.2.31-windows-amd64.zip",
@@ -4240,7 +4210,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 27217
+              "hits": 27220
             }
           ]
         },
@@ -4280,7 +4250,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 1583
+              "hits": 1584
             }
           ]
         },
@@ -4300,7 +4270,7 @@ window.GHDATA = {
               "mirror": "",
               "mirrorSize": 0,
               "sha256": "",
-              "hits": 5526
+              "hits": 5531
             },
             {
               "file": "hongguo-v1.2.29-macos-universal.zip",

@@ -1,15 +1,15 @@
 {
-  "version": "1.6.21",
-  "notes": "1.6.21 — 2026-12-19\n\n- 只控灯的墙壁开关（如 `topwit.switch.iwnw0x`）现在计入看板「灯光」统计和灯光清单：这类设备的米家规格是「开关」而不是「灯」，之前只按规格判灯，看板上挂了四路灯却一台都不数，灯光一直是 0。现在灯具规格照旧算灯；开关规格只要设备名或分组名里是灯（灯 / light / lamp / bulb）也算灯；米家给灯类设备配的灯光图标同样算灯。热水器开关、插座这类不会被误收。灯光清单里可以直接点开关，工作台数跟着变。",
-  "pub_date": "2026-12-19T12:52:04.491Z",
+  "version": "1.6.22",
+  "notes": "1.6.22 — 2026-12-19\n\n- 重排「用电统计」卡片表头：数据源选择器（「全部设备」/单台设备）从原来被挤到行中间的位置挪到「用电统计」标题右侧紧挨着，右侧只留「N 台设备」的明细开关，中间不再留空档。\n- 选择器外观改成跟「N 台设备」同一套写法：去掉胶囊底色和描边，字号收到 10px，箭头换成同款小三角 ▾，卡片更清爽，也不再抢标题的视觉重心。",
+  "pub_date": "2026-12-19T13:49:10.289Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.6.21/MiHome-win-v1.6.21-windows-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTFNOTmZJMnFMdXdiemJiREdHdUhNejlTNExQWG9DNTl0QWlyYisyNDBzZi9vUGV0NlJ3L2E2Z1J2UjA4dGVNaU8wc0RqT3VPN0FSa2E5YVpCdXN6bkJRdCt5K1JGTHdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njg0Njk2CWZpbGU6TWlIb21lLXdpbi12MS42LjIxLXdpbmRvd3MteDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuNi4yMQp3SzQrMmZ5Q2ltQW45eDc1L1ZHdnNkN0tKZExtTHZkYlNCVWozRXd1azg3S0NXOUlmRG9NaFBSY3BhZ0RYM3RRamM5MFhkOTFodUpCN1AwNGdsOS9CQT09Cg=="
+      "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.6.22/MiHome-win-v1.6.22-windows-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTFNOTmZJMnFMdXc4dE9LZ2lBdnhNbUJEMmVaeDNCY2xaQTIyOU4rT3NXeENFL3d5MzFSQ2FQTEl4eG1kc1ErUlUzdjFBK3c1U1FxK1NhaFhXT3dPZVVqREhmUE0xSFFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njg4MTE5CWZpbGU6TWlIb21lLXdpbi12MS42LjIyLXdpbmRvd3MteDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuNi4yMgpJR3lWTDQ3M0hobFJOSEF0Y0Rsa3RkK01ndkt5QWFQd1FRQlRsZDB1ZFIrZDRFV0JQcDJybWVsN2luT1ZheS9qZm5LRkNjanYvVGQ2MENQMHNib0hDQT09Cg=="
     },
     "windows-x86_64-portable": {
-      "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.6.21/MiHome-win-v1.6.21-windows-x64-portable.zip",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTFNOTmZJMnFMdSt0VEJOdWdnZFphY1ZRemxxUU5lZURCUUJPZ3oxZDlZdkluR0pEMjZhV05LRmc3b3ErTUpiZ21GOUVIbXBRM2ZmT1gxWFZiTDNrVFdmWmNGMVNPclFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njg0Njk2CWZpbGU6TWlIb21lLXdpbi12MS42LjIxLXdpbmRvd3MteDY0LXBvcnRhYmxlLnppcAl2ZXJzaW9uOjEuNi4yMQo3aGhOSWVZdVBTSlZnNlU5S1VjeGJHTXdUYldYRjA1NDY5c2crWFlmSG5OekFBY2JKeHIrb0VhMUhGS2NqeDlBTjN6d3F0TnkvRmYycDlwNUFieWlEUT09Cg=="
+      "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.6.22/MiHome-win-v1.6.22-windows-x64-portable.zip",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTFNOTmZJMnFMdS80UnI1blVTa1lIR3h1UitsQVptY1M3QWhhUkNuajNPNXNjNjBrTjBKRG5IRkZSbGNTYTRkYVQrdkpiY0xraWcxek1vMnh0MEM2U29Sc1AzVW9ES1FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njg4MTE5CWZpbGU6TWlIb21lLXdpbi12MS42LjIyLXdpbmRvd3MteDY0LXBvcnRhYmxlLnppcAl2ZXJzaW9uOjEuNi4yMgp3RlhncmxFYU9OS2Z6WFU0VmxWc2ZQdTI4SjZwZFN6N3JaTXIxQWRMUnkwVnBvZUNvcUJBNVoyeElvK295OWx4SEJRT0c1QXNCcnZnRml1MHo1WCtDZz09Cg=="
     }
   }
 }
