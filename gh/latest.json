@@ -1,15 +1,15 @@
 {
-  "version": "1.6.16",
-  "notes": "1.6.16 — 2026-12-19\n\n- 首页右上角问候条新增一行：显示今天的农历日期（如「冬月初十」），以及按当前电脑出口 IP 定位到的城市天气（实况温度与天气现象，每 30 分钟刷新一次）。\n- 看板温度、湿度卡片改用与温湿度计详情页一致的波浪曲线：蓝线渐变面积、最高/最低白点标注、虚线刻度网格、悬浮显示具体读数，并统一改为展示近 24 小时（每小时一个点）的走势。\n- 洗衣机卡片只在洗涤进行中显示「剩余时间」，工作完成、待机、预约或关机后不再把过期的剩余时间留在状态文字里。",
-  "pub_date": "2026-12-18T17:05:04.720Z",
+  "version": "1.6.17",
+  "notes": "1.6.17 — 2026-12-19\n\n- 看板温度、湿度卡片改回上一版（1.6.15）的折线画法：撤掉波浪曲线那套虚线网格、右侧刻度和最高/最低气泡，四张卡片恢复等宽一行；采样口径也回到近 3 天、每 30 分钟一个点，0.1℃／1% 的细起伏仍然看得见。\n- 监控墙里走局域网直连的画面，在设备名右边挂一个绿点「局域网」标签；云端中继、离线、云端回放都不显示，避免误以为链路走内网。\n- 双摄摄像头在九宫格占两格、左右各显示一路画面时，右半幅也补上设备名标签，不再只有左半幅有名字。",
+  "pub_date": "2026-12-19T02:36:02.867Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.6.16/MiHome-win-v1.6.16-windows-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTFNOTmZJMnFMdTRkT0E2OVlIRjRvRklnYklxN1Q5Z1RSVjZCaGJ4WXJuRDFOOUVmTlJzU1pIbzNEWTg4dmJiQlhRdVdNYlFKT001QmtzTHd0SjRoL3FvRXovSVpJRHcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjEzNDc0CWZpbGU6TWlIb21lLXdpbi12MS42LjE2LXdpbmRvd3MteDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuNi4xNgprcUtldU9mSzdLN1UyUnFaZ2N1VHYvVGVNMlRTWEs1Nnc1ZFBCZWc5eEVYVXNHL1dKRFpNK09HUlJrVkZMcHpVYStGZzJoVGZURHM1WURka3dnbzhBdz09Cg=="
+      "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.6.17/MiHome-win-v1.6.17-windows-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTFNOTmZJMnFMdTFmUXBldmljYTlGR3RoaG9EbGlVb2F0ZWluUGMveGdpblVqS3ZoYVo4WkVMVjdRaHFoQmZxdVF4aFlXUDdvcTVqaUhva1ZHT0kyUjU3bVc0R25XOWdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjQ3NzMyCWZpbGU6TWlIb21lLXdpbi12MS42LjE3LXdpbmRvd3MteDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuNi4xNwphQmk1RFpWR3VtbXRYVk1oYkszalI3eUpxc3N4YXh2eTYrNXMxVmkveFVMOXdJSmFJY2d3ZlZFMDFGZWFBbFkzRU84TVNqYmVWY21mc3dBcHFqV3pCQT09Cg=="
     },
     "windows-x86_64-portable": {
-      "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.6.16/MiHome-win-v1.6.16-windows-x64-portable.zip",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTFNOTmZJMnFMdXhOdE5QenlGZ25iNE4yaFFxNHlkbkJaM2RGaGhWR3lSd1FXQ1hmZG1RcHVxM09SK09HMGM1VG5JdmdOQkMxU3BRMUJyMFpFMXR0cXA2OVJpeDZiR3dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjEzNDc0CWZpbGU6TWlIb21lLXdpbi12MS42LjE2LXdpbmRvd3MteDY0LXBvcnRhYmxlLnppcAl2ZXJzaW9uOjEuNi4xNgo3ZnV6a2VVL25aM3JUTE4zVm9uWG84QmhuRjlqM0pHeDMweGs2V1BzK2I0M3c0a3VRcCtiRHZUOVB3YWJDM1hQdzNwelM3ekQ0bkdUNzZyOE5OSEFCUT09Cg=="
+      "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.6.17/MiHome-win-v1.6.17-windows-x64-portable.zip",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTFNOTmZJMnFMdXpSV1JvSnZTRGRJcXdjNDltUzJLenFZb2g4dlRVa0tCSkovdENBeEVsSWM2OUh1cjZxVmtKVFg3aWk1bmYwVFpRRnJzemQvRDAyTWJ6V3U0WUh3MEEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjQ3NzMyCWZpbGU6TWlIb21lLXdpbi12MS42LjE3LXdpbmRvd3MteDY0LXBvcnRhYmxlLnppcAl2ZXJzaW9uOjEuNi4xNwpHR1ZVSHl6S1RUK1hEQzhVUWJZcVhSZmdQM1VjcVEyN29DQmFjcjBrSk50MXRjMlpsWFJrd3VpQUpuQmVZRHRtQWtTMExKcVNEUzdOK0tTNENPSjdCZz09Cg=="
     }
   }
 }
