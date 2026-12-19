@@ -1,15 +1,15 @@
 {
-  "version": "1.6.20",
-  "notes": "1.6.20 — 2026-12-19\n\n- 修复电箱智能开关（`iot.switch.padw2p`）在用电统计里时有时无的问题：之前排序关键词不认 `switch`，这类计量开关只能排在插座后面，而统计最多只收 6 台，名额一满它就不见，前面有设备读取失败空出名额才又冒出来。现在开关类和插座同档排序，收录上限提到 24 台，正常家庭不会再被名额截断。\n- 某台设备这次没读到（云端超时、设备离线、当天还没汇总）不再直接从统计里消失：先用上一次成功读到的电量、曲线，行里标一个「上次」，实时功率读到了就照常用新值；「当前功率合计」只累加本次真读到的功率，不会把上次读数当成此刻的耗电。",
-  "pub_date": "2026-12-19T09:55:04.203Z",
+  "version": "1.6.21",
+  "notes": "1.6.21 — 2026-12-19\n\n- 只控灯的墙壁开关（如 `topwit.switch.iwnw0x`）现在计入看板「灯光」统计和灯光清单：这类设备的米家规格是「开关」而不是「灯」，之前只按规格判灯，看板上挂了四路灯却一台都不数，灯光一直是 0。现在灯具规格照旧算灯；开关规格只要设备名或分组名里是灯（灯 / light / lamp / bulb）也算灯；米家给灯类设备配的灯光图标同样算灯。热水器开关、插座这类不会被误收。灯光清单里可以直接点开关，工作台数跟着变。",
+  "pub_date": "2026-12-19T12:52:04.491Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.6.20/MiHome-win-v1.6.20-windows-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTFNOTmZJMnFMdXhOeGNiaFJSSHhuTXhPUTVFTWxoVy8yc3I4aE04RWtwbU5ESUNENjVaa1kySTViUDZhc2hSeml4UUoyNklndVdtMmpDUmZJRGJZMHN0enBiM2NocHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njc0MDc1CWZpbGU6TWlIb21lLXdpbi12MS42LjIwLXdpbmRvd3MteDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuNi4yMApmMDc3MVZVSDl0UHZESk5XTU5UaTBISUFyNUI5NC81ZzVXWXZrZW13TTRscjdJTENrNGZVTGpCZ3JPcW9Td2VKeHo4Qmp5MTdtdnVlSXlkN2w3QTRCQT09Cg=="
+      "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.6.21/MiHome-win-v1.6.21-windows-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTFNOTmZJMnFMdXdiemJiREdHdUhNejlTNExQWG9DNTl0QWlyYisyNDBzZi9vUGV0NlJ3L2E2Z1J2UjA4dGVNaU8wc0RqT3VPN0FSa2E5YVpCdXN6bkJRdCt5K1JGTHdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njg0Njk2CWZpbGU6TWlIb21lLXdpbi12MS42LjIxLXdpbmRvd3MteDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuNi4yMQp3SzQrMmZ5Q2ltQW45eDc1L1ZHdnNkN0tKZExtTHZkYlNCVWozRXd1azg3S0NXOUlmRG9NaFBSY3BhZ0RYM3RRamM5MFhkOTFodUpCN1AwNGdsOS9CQT09Cg=="
     },
     "windows-x86_64-portable": {
-      "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.6.20/MiHome-win-v1.6.20-windows-x64-portable.zip",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTFNOTmZJMnFMdS9RMHFwSy9LQWhtVkNvZ3ZNbll0ZzN3Ritqanc4aTBtbGptdS80K2pScS9UbXkwT2Y0SW0xN09HQ2VjZ250cEp2Qm1zeWRPZTBSeWVpbnBURFd6Z1FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njc0MDc2CWZpbGU6TWlIb21lLXdpbi12MS42LjIwLXdpbmRvd3MteDY0LXBvcnRhYmxlLnppcAl2ZXJzaW9uOjEuNi4yMAoreDhISTlIR0hkdjYrV0hXZDNSYnV1aldXaVRWamk4ejhjWkhFSytXQjc5bUNXazhPcEtMZjV4S1dYT0N6MW1vL25ZV3ZUWjhidlVOQ3RUSzdCdGFBZz09Cg=="
+      "url": "https://github.com/chuYL666/MiHome-win/releases/download/v1.6.21/MiHome-win-v1.6.21-windows-x64-portable.zip",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTFNOTmZJMnFMdSt0VEJOdWdnZFphY1ZRemxxUU5lZURCUUJPZ3oxZDlZdkluR0pEMjZhV05LRmc3b3ErTUpiZ21GOUVIbXBRM2ZmT1gxWFZiTDNrVFdmWmNGMVNPclFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njg0Njk2CWZpbGU6TWlIb21lLXdpbi12MS42LjIxLXdpbmRvd3MteDY0LXBvcnRhYmxlLnppcAl2ZXJzaW9uOjEuNi4yMQo3aGhOSWVZdVBTSlZnNlU5S1VjeGJHTXdUYldYRjA1NDY5c2crWFlmSG5OekFBY2JKeHIrb0VhMUhGS2NqeDlBTjN6d3F0TnkvRmYycDlwNUFieWlEUT09Cg=="
     }
   }
 }
